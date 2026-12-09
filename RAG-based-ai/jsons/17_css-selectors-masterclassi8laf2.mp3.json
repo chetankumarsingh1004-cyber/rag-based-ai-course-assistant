@@ -1,0 +1,2462 @@
+{
+    "chunks": [
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 0.0,
+            "end": 8.700000000000001,
+            "text": " Guys, we talked about selectors in CSS and we said that selectors are used to select an element on which style is going to be applied."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 8.700000000000001,
+            "end": 14.3,
+            "text": " Now, what kind of elements can we apply style on and how can we select those elements?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 14.3,
+            "end": 20.0,
+            "text": " For example, element with an id, element with a class, we can target the element by its name."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 20.0,
+            "end": 27.2,
+            "text": " And we can also decide that if there is a particular type of element in a particular type of element, then only the styling is applied."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 27.2,
+            "end": 32.4,
+            "text": " I will explain the rules of applying this styling in this video and will explain selectors to you."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 32.4,
+            "end": 36.1,
+            "text": " If you are enjoying this course, then do write sigma patch opi in the comment section below."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 36.1,
+            "end": 38.9,
+            "text": " We have to maintain high energy throughout the course."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 38.9,
+            "end": 41.8,
+            "text": " I want to give you a heads up that this video is very important."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 41.8,
+            "end": 44.0,
+            "text": " This is a very important video of CSS."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 44.0,
+            "end": 45.6,
+            "text": " So increase your excitement."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 45.6,
+            "end": 47.1,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 47.1,
+            "end": 48.6,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 48.6,
+            "end": 62.7,
+            "text": " Alright guys, so I have come to my computer screen and the first thing I am going to do is to make a folder of video 17."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 62.7,
+            "end": 67.8,
+            "text": " And video 17 is one of the most important videos of CSS."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 67.8,
+            "end": 72.7,
+            "text": " Because if you understand how selectors work, then your work will be very easy."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 72.7,
+            "end": 75.8,
+            "text": " So I will make it here with the name video 17."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 76.0,
+            "end": 78.0,
+            "text": " I will make it here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 78.0,
+            "end": 81.5,
+            "text": " And I am going to use the internal CSS here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 81.5,
+            "end": 83.0,
+            "text": " I will not make it in the style sheet."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 83.0,
+            "end": 86.7,
+            "text": " So that you can see how I am doing whatever I am doing."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 86.7,
+            "end": 88.8,
+            "text": " And here I will do a lot of things."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 88.8,
+            "end": 90.0,
+            "text": " I will turn on Word Wrap."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 90.0,
+            "end": 91.2,
+            "text": " I will turn on Screencast Mode."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 91.2,
+            "end": 93.8,
+            "text": " So that whatever button I press, you will know."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 93.8,
+            "end": 97.0,
+            "text": " And I will write CSS selectors here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 97.0,
+            "end": 99.0,
+            "text": " And I will make a div here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 99.0,
+            "end": 101.0,
+            "text": " And I made a simple div here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 101.0,
+            "end": 103.0,
+            "text": " I wrote I am a div here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 103.2,
+            "end": 107.2,
+            "text": " Guys, if you have not accessed it yet, then do play the playlist of Sigma Web Development."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 107.2,
+            "end": 109.2,
+            "text": " And the source code is getting updated."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 109.2,
+            "end": 112.2,
+            "text": " So you should not have any tension in that regard."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 112.2,
+            "end": 115.7,
+            "text": " Now what I am going to do here is a very simple thing."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 115.7,
+            "end": 116.7,
+            "text": " I will preview it first."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 116.7,
+            "end": 119.7,
+            "text": " And I want to make the background of this div red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 119.7,
+            "end": 123.7,
+            "text": " Now you will say why do you want to make the background of this div red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 123.7,
+            "end": 125.7,
+            "text": " Because I want to know how much space this div is taking."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 125.7,
+            "end": 127.7,
+            "text": " That's why I want to make it red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 127.7,
+            "end": 132.7,
+            "text": " So because I want to make it red, I will simply give the background of this div red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 133.39999999999998,
+            "end": 135.39999999999998,
+            "text": " I will put a style tag here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 135.39999999999998,
+            "end": 142.39999999999998,
+            "text": " I will say that the background of the div should be red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 142.39999999999998,
+            "end": 145.39999999999998,
+            "text": " Now this is our property and value."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 145.39999999999998,
+            "end": 148.39999999999998,
+            "text": " I will tell you about other properties and values."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 148.39999999999998,
+            "end": 151.39999999999998,
+            "text": " But for now, you understand that this is a property and this is a value."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 151.39999999999998,
+            "end": 155.39999999999998,
+            "text": " So what I did here was an element selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 155.39999999999998,
+            "end": 158.39999999999998,
+            "text": " So I write here Element Selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 158.39999999999998,
+            "end": 160.39999999999998,
+            "text": " And I will comment it here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 161.1,
+            "end": 163.1,
+            "text": " So here I will write a comment."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 163.1,
+            "end": 165.1,
+            "text": " And then I will write a star and then a forward slash."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 165.1,
+            "end": 167.1,
+            "text": " And then I will write a comment."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 167.1,
+            "end": 169.1,
+            "text": " So I have put a CSS comment here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 169.1,
+            "end": 172.1,
+            "text": " So you will see that the background of this div is red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 172.1,
+            "end": 174.1,
+            "text": " This was our element selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 174.1,
+            "end": 176.1,
+            "text": " A very basic selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 176.1,
+            "end": 179.1,
+            "text": " Now what are the drawbacks of the element selector that I have made here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 179.1,
+            "end": 183.1,
+            "text": " The drawbacks are that the moment I add another div here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 183.1,
+            "end": 186.1,
+            "text": " So what will happen is that the background of this div will also turn red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 186.1,
+            "end": 190.1,
+            "text": " And it is possible that you do not want to make the background of this div red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 190.79999999999998,
+            "end": 194.79999999999998,
+            "text": " So if you do not want to make the background of this div red, then what will you do?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 194.79999999999998,
+            "end": 198.79999999999998,
+            "text": " Definitely you will use some other type of selector here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 198.79999999999998,
+            "end": 201.79999999999998,
+            "text": " And you will want to use a specific selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 201.79999999999998,
+            "end": 203.79999999999998,
+            "text": " So I can say that do one thing."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 203.79999999999998,
+            "end": 206.79999999999998,
+            "text": " Where the class is red, only the div should be red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 206.79999999999998,
+            "end": 208.79999999999998,
+            "text": " So I have made class is equal to red here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 208.79999999999998,
+            "end": 210.79999999999998,
+            "text": " Now because I have made class is equal to red here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 210.79999999999998,
+            "end": 213.79999999999998,
+            "text": " You will get to see here what?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 213.79999999999998,
+            "end": 216.79999999999998,
+            "text": " If I write here dot red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 217.5,
+            "end": 221.5,
+            "text": " And after this if I make the background color red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 221.5,
+            "end": 223.5,
+            "text": " Suppose I comment this out."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 223.5,
+            "end": 225.5,
+            "text": " I do not want the div to turn red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 225.5,
+            "end": 228.5,
+            "text": " So I will show you that only this div will be red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 228.5,
+            "end": 230.5,
+            "text": " As you can see here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 230.5,
+            "end": 233.5,
+            "text": " So that's why I used class selector here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 233.5,
+            "end": 235.5,
+            "text": " So this was our class selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 235.5,
+            "end": 237.5,
+            "text": " I will write here class selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 237.5,
+            "end": 241.5,
+            "text": " After this the next selector I am going to tell you is ID selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 241.5,
+            "end": 245.5,
+            "text": " And you must have guessed as soon as you heard ID selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 246.2,
+            "end": 250.2,
+            "text": " Let us say I want the ID which is hashtag red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 250.2,
+            "end": 252.2,
+            "text": " Or let's do one thing."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 252.2,
+            "end": 254.2,
+            "text": " Let's make an ID with hashtag green."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 254.2,
+            "end": 256.2,
+            "text": " And if I write here background color green."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 256.2,
+            "end": 259.2,
+            "text": " So wherever I will give ID green, it will be green."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 259.2,
+            "end": 262.2,
+            "text": " Now you can see here that our I am another div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 262.2,
+            "end": 264.2,
+            "text": " It has no color, no background color."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 264.2,
+            "end": 267.2,
+            "text": " But as soon as I give it ID green, I will show you."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 267.2,
+            "end": 269.2,
+            "text": " I will write here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 269.2,
+            "end": 271.2,
+            "text": " I will give ID to this only."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 271.2,
+            "end": 273.2,
+            "text": " Green."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 273.9,
+            "end": 275.9,
+            "text": " So I have given background color green in green ID."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 275.9,
+            "end": 277.9,
+            "text": " So it will be green."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 277.9,
+            "end": 279.9,
+            "text": " So this is our ID selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 279.9,
+            "end": 281.9,
+            "text": " It was very simple."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 281.9,
+            "end": 283.9,
+            "text": " Yes it is simple."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 283.9,
+            "end": 285.9,
+            "text": " Now I will tell you what is child selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 285.9,
+            "end": 287.9,
+            "text": " And the source code."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 287.9,
+            "end": 289.9,
+            "text": " This will work for your notes."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 289.9,
+            "end": 291.9,
+            "text": " So what is child selector?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 291.9,
+            "end": 293.9,
+            "text": " If I want the paragraph in the div to turn blue."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 293.9,
+            "end": 295.9,
+            "text": " So I say the color of the paragraph in the div should be blue."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 295.9,
+            "end": 297.9,
+            "text": " And the background color should be green."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 297.9,
+            "end": 299.9,
+            "text": " So I will write here child selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 299.9,
+            "end": 301.9,
+            "text": " And I will write here child selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 302.59999999999997,
+            "end": 304.59999999999997,
+            "text": " So if I want the paragraph in the div to turn blue."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 304.59999999999997,
+            "end": 306.59999999999997,
+            "text": " And the background color should be brown."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 306.59999999999997,
+            "end": 308.59999999999997,
+            "text": " So I want this."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 308.59999999999997,
+            "end": 310.59999999999997,
+            "text": " So if I put a paragraph in any div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 310.59999999999997,
+            "end": 312.59999999999997,
+            "text": " I am a para inside div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 312.59999999999997,
+            "end": 314.59999999999997,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 314.59999999999997,
+            "end": 316.59999999999997,
+            "text": " This child selector will be enabled."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 316.59999999999997,
+            "end": 318.59999999999997,
+            "text": " Because this is the child of div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 318.59999999999997,
+            "end": 320.59999999999997,
+            "text": " This paragraph is the child of div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 320.59999999999997,
+            "end": 322.59999999999997,
+            "text": " And I have said that if any paragraph of div is child."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 322.59999999999997,
+            "end": 324.59999999999997,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 324.59999999999997,
+            "end": 326.59999999999997,
+            "text": " So its background color will be brown."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 326.59999999999997,
+            "end": 328.59999999999997,
+            "text": " And it will be blue."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 328.59999999999997,
+            "end": 330.59999999999997,
+            "text": " So this is child selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 331.3,
+            "end": 333.3,
+            "text": " And the color will be blue."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 333.3,
+            "end": 335.3,
+            "text": " As simple as that."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 335.3,
+            "end": 337.3,
+            "text": " Now I will show you one thing."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 337.3,
+            "end": 339.3,
+            "text": " If I wrap this whole thing in a div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 339.3,
+            "end": 341.3,
+            "text": " Actually I will span this."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 341.3,
+            "end": 343.3,
+            "text": " I will not do div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 343.3,
+            "end": 345.3,
+            "text": " I will put it in main or some other element."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 345.3,
+            "end": 347.3,
+            "text": " Let us say I will use article tab."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 349.3,
+            "end": 351.3,
+            "text": " So now this paragraph is not inside div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 351.3,
+            "end": 353.3,
+            "text": " Now this paragraph is inside div and article."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 353.3,
+            "end": 355.3,
+            "text": " So this property will not be enabled."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 355.3,
+            "end": 357.3,
+            "text": " I will show you."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 357.3,
+            "end": 359.3,
+            "text": " Now this property is not enabled."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 360.0,
+            "end": 362.0,
+            "text": " So this selector means that if it is directly inside div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 362.0,
+            "end": 364.0,
+            "text": " Direct child."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 364.0,
+            "end": 366.0,
+            "text": " Then what will happen?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 366.0,
+            "end": 368.0,
+            "text": " This selector will be applied."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 368.0,
+            "end": 370.0,
+            "text": " Here this direct child is not there."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 370.0,
+            "end": 372.0,
+            "text": " There is article inside div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 372.0,
+            "end": 374.0,
+            "text": " Then there is p."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 374.0,
+            "end": 376.0,
+            "text": " But if I want this."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 376.0,
+            "end": 378.0,
+            "text": " If I want that if paragraph is a descendant of any div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 380.0,
+            "end": 382.0,
+            "text": " Then this property will be enabled."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 382.0,
+            "end": 384.0,
+            "text": " Then what will I do?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 384.0,
+            "end": 386.0,
+            "text": " Then I have another way."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 386.0,
+            "end": 388.0,
+            "text": " I will show you."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 388.7,
+            "end": 390.7,
+            "text": " I will use descendant selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 390.7,
+            "end": 392.7,
+            "text": " And what is descendant selector?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 392.7,
+            "end": 394.7,
+            "text": " Descendant selector is simply."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 394.7,
+            "end": 396.7,
+            "text": " We write something like this."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 396.7,
+            "end": 398.7,
+            "text": " That I will write div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 398.7,
+            "end": 400.7,
+            "text": " Then I will write space."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 400.7,
+            "end": 402.7,
+            "text": " Then I will write p."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 402.7,
+            "end": 404.7,
+            "text": " I am saying that p should be inside div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 404.7,
+            "end": 406.7,
+            "text": " No matter what it is."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 406.7,
+            "end": 408.7,
+            "text": " Whether it is inside div, article, main, footer."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 408.7,
+            "end": 410.7,
+            "text": " It should be inside div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 410.7,
+            "end": 412.7,
+            "text": " In some form."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 412.7,
+            "end": 414.7,
+            "text": " It should be descendant of div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 414.7,
+            "end": 416.7,
+            "text": " So you see here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 417.4,
+            "end": 419.4,
+            "text": " Now property is applied."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 419.4,
+            "end": 421.4,
+            "text": " But when I talk about child selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 421.4,
+            "end": 423.4,
+            "text": " Then child selector should be direct child."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 423.4,
+            "end": 425.4,
+            "text": " I hope you are getting it."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 425.4,
+            "end": 427.4,
+            "text": " Now there is another one."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 427.4,
+            "end": 429.4,
+            "text": " Universal selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 429.4,
+            "end": 431.4,
+            "text": " Means I want to give margin to all elements."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 431.4,
+            "end": 433.4,
+            "text": " Zero."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 433.4,
+            "end": 435.4,
+            "text": " And padding zero."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 435.4,
+            "end": 437.4,
+            "text": " If I write p zero."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 437.4,
+            "end": 439.4,
+            "text": " Then I can write padding zero."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 439.4,
+            "end": 441.4,
+            "text": " Means all elements have margin zero."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 441.4,
+            "end": 443.4,
+            "text": " And padding zero."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 443.4,
+            "end": 445.4,
+            "text": " Earlier margin and padding was there."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 446.09999999999997,
+            "end": 448.09999999999997,
+            "text": " But now margin and padding is gone."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 448.09999999999997,
+            "end": 450.09999999999997,
+            "text": " As you have seen."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 450.09999999999997,
+            "end": 452.09999999999997,
+            "text": " I hope you have understood."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 452.09999999999997,
+            "end": 454.09999999999997,
+            "text": " There are many types of selectors."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 454.09999999999997,
+            "end": 456.09999999999997,
+            "text": " But these are the most used selectors."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 456.09999999999997,
+            "end": 458.09999999999997,
+            "text": " Now I will tell you about other selectors."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 458.09999999999997,
+            "end": 460.09999999999997,
+            "text": " In the coming videos."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 460.09999999999997,
+            "end": 462.09999999999997,
+            "text": " But these are the ones."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 462.09999999999997,
+            "end": 464.09999999999997,
+            "text": " With which we will do web development."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 464.09999999999997,
+            "end": 466.09999999999997,
+            "text": " I don't want to confuse you."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 466.09999999999997,
+            "end": 468.09999999999997,
+            "text": " And you will not be able to learn."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 468.09999999999997,
+            "end": 470.09999999999997,
+            "text": " These main selectors."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 470.09999999999997,
+            "end": 472.09999999999997,
+            "text": " So I want you to pay attention."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 472.09999999999997,
+            "end": 474.09999999999997,
+            "text": " This is the most important."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 474.8,
+            "end": 476.8,
+            "text": " 99% of the websites are made with these."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 476.8,
+            "end": 478.8,
+            "text": " So let's focus on these."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 478.8,
+            "end": 480.8,
+            "text": " I hope you have understood."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 480.8,
+            "end": 482.8,
+            "text": " And you have understood it very well."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 482.8,
+            "end": 484.8,
+            "text": " There is one more selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 484.8,
+            "end": 486.8,
+            "text": " That is also important."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 486.8,
+            "end": 488.8,
+            "text": " And that is pseudo selectors."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 488.8,
+            "end": 490.8,
+            "text": " What is this pseudo selector?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 490.8,
+            "end": 492.8,
+            "text": " Suppose I have a link."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 492.8,
+            "end": 494.8,
+            "text": " I will write here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 494.8,
+            "end": 496.8,
+            "text": " Universal selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 496.8,
+            "end": 498.8,
+            "text": " Universal."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 498.8,
+            "end": 500.8,
+            "text": " Selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 500.8,
+            "end": 502.8,
+            "text": " Universal selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 503.5,
+            "end": 505.5,
+            "text": " What is this?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 505.5,
+            "end": 507.5,
+            "text": " Why is the comment not working?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 507.5,
+            "end": 509.5,
+            "text": " Now I will simply write."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 509.5,
+            "end": 511.5,
+            "text": " Pseudo."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 511.5,
+            "end": 513.5,
+            "text": " Pseudo."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 513.5,
+            "end": 515.5,
+            "text": " Yes I know."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 515.5,
+            "end": 517.5,
+            "text": " Don't write in the comment."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 517.5,
+            "end": 519.5,
+            "text": " Pseudo is not Pseudo."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 519.5,
+            "end": 521.5,
+            "text": " Pseudo is not pneumonia."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 521.5,
+            "end": 523.5,
+            "text": " P is silent."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 523.5,
+            "end": 525.5,
+            "text": " So why did you put it silent?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 525.5,
+            "end": 527.5,
+            "text": " Tell me in the comment section."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 527.5,
+            "end": 529.5,
+            "text": " If it was silent, then it would have been left like this."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 529.5,
+            "end": 531.5,
+            "text": " Tell me in the comment section."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 532.2,
+            "end": 534.2,
+            "text": " Now I will share the knowledge I have with you."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 534.2,
+            "end": 536.2,
+            "text": " And that is pseudo selectors."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 536.2,
+            "end": 538.2,
+            "text": " Suppose I have a link."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 538.2,
+            "end": 540.2,
+            "text": " I have a link."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 540.2,
+            "end": 542.2,
+            "text": " LINK"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 542.2,
+            "end": 544.2,
+            "text": " Now I will write here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 544.2,
+            "end": 546.2,
+            "text": " HTTPS www.google.com"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 546.2,
+            "end": 548.2,
+            "text": " And I will write here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 548.2,
+            "end": 550.2,
+            "text": " Go to Google."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 550.2,
+            "end": 552.2,
+            "text": " And."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 552.2,
+            "end": 554.2,
+            "text": " It is very good."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 554.2,
+            "end": 556.2,
+            "text": " You will go to Google."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 556.2,
+            "end": 558.2,
+            "text": " I want its color to be."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 558.2,
+            "end": 560.2,
+            "text": " Let us say white."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 560.9000000000001,
+            "end": 562.9000000000001,
+            "text": " As soon as I visit it."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 562.9000000000001,
+            "end": 564.9000000000001,
+            "text": " So I want."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 564.9000000000001,
+            "end": 566.9000000000001,
+            "text": " What is A visited?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 566.9000000000001,
+            "end": 568.9000000000001,
+            "text": " A visited."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 568.9000000000001,
+            "end": 570.9000000000001,
+            "text": " What is its color?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 570.9000000000001,
+            "end": 572.9000000000001,
+            "text": " Its color should be yellow."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 572.9000000000001,
+            "end": 574.9000000000001,
+            "text": " So let's say I make the color yellow."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 574.9000000000001,
+            "end": 576.9000000000001,
+            "text": " Will its color be yellow?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 576.9000000000001,
+            "end": 578.9000000000001,
+            "text": " Yes."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 578.9000000000001,
+            "end": 580.9000000000001,
+            "text": " If I want to see the anchor text yellow after visiting."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 580.9000000000001,
+            "end": 582.9000000000001,
+            "text": " Then I can use the pseudo selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 582.9000000000001,
+            "end": 584.9000000000001,
+            "text": " Okay."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 584.9000000000001,
+            "end": 586.9000000000001,
+            "text": " So here you can see its color changing."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 586.9000000000001,
+            "end": 588.9000000000001,
+            "text": " After this if you link A colon."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 589.6,
+            "end": 591.6,
+            "text": " Okay."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 591.6,
+            "end": 593.6,
+            "text": " That link which is not visited."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 593.6,
+            "end": 595.6,
+            "text": " And suppose you want its color to be green."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 595.6,
+            "end": 597.6,
+            "text": " So whatever link I put."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 597.6,
+            "end": 599.6,
+            "text": " What will be its color?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 599.6,
+            "end": 601.6,
+            "text": " Suppose I do it like this."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 601.6,
+            "end": 603.6,
+            "text": " Go to Facebook."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 603.6,
+            "end": 605.6,
+            "text": " And yes."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 605.6,
+            "end": 607.6,
+            "text": " Let's capitalize the G of Google."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 607.6,
+            "end": 609.6,
+            "text": " Will its color be green?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 609.6,
+            "end": 611.6,
+            "text": " No."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 611.6,
+            "end": 613.6,
+            "text": " I have already visited Google."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 613.6,
+            "end": 615.6,
+            "text": " So I have to write Facebook here too."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 615.6,
+            "end": 617.6,
+            "text": " Okay."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 618.3000000000001,
+            "end": 620.3000000000001,
+            "text": " What will happen if I do Facebook 2?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 620.3000000000001,
+            "end": 622.3000000000001,
+            "text": " Yes."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 622.3000000000001,
+            "end": 624.3000000000001,
+            "text": " I have already visited Facebook."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 624.3000000000001,
+            "end": 626.3000000000001,
+            "text": " If you remember."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 626.3000000000001,
+            "end": 628.3000000000001,
+            "text": " So that's why it is showing like this."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 628.3000000000001,
+            "end": 630.3000000000001,
+            "text": " Now I will tell you about two more."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 630.3000000000001,
+            "end": 632.3000000000001,
+            "text": " Selectors related to links."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 632.3000000000001,
+            "end": 634.3000000000001,
+            "text": " One is A active."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 634.3000000000001,
+            "end": 636.3000000000001,
+            "text": " And I will tell you."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 636.3000000000001,
+            "end": 638.3000000000001,
+            "text": " If you type any pseudo selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 638.3000000000001,
+            "end": 640.3000000000001,
+            "text": " It will show you the image."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 640.3000000000001,
+            "end": 642.3000000000001,
+            "text": " Now if I want."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 642.3000000000001,
+            "end": 644.3000000000001,
+            "text": " The background color of A active to be red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 644.3000000000001,
+            "end": 646.3000000000001,
+            "text": " So as soon as I click on any link."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 647.0,
+            "end": 649.0,
+            "text": " So here it is."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 649.0,
+            "end": 651.0,
+            "text": " As soon as I click."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 651.0,
+            "end": 653.0,
+            "text": " Its background will be red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 653.0,
+            "end": 655.0,
+            "text": " I know you don't want to use it."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 655.0,
+            "end": 657.0,
+            "text": " But that was just an example."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 657.0,
+            "end": 659.0,
+            "text": " To show you how it works."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 659.0,
+            "end": 661.0,
+            "text": " For me it is easy to make the background color red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 661.0,
+            "end": 663.0,
+            "text": " Because you will know it directly."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 663.0,
+            "end": 665.0,
+            "text": " Okay."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 665.0,
+            "end": 667.0,
+            "text": " Now what do we have other than anchor tag?"
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 667.0,
+            "end": 669.0,
+            "text": " Some pseudo selectors."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 669.0,
+            "end": 671.0,
+            "text": " The answer is yes."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 671.0,
+            "end": 673.0,
+            "text": " One is hover."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 673.0,
+            "end": 675.0,
+            "text": " If I want."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 675.7,
+            "end": 677.7,
+            "text": " If someone hovers on anchor tag."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 677.7,
+            "end": 679.7,
+            "text": " And I want its background color to be red."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 679.7,
+            "end": 681.7,
+            "text": " Or its background color to be yellow."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 681.7,
+            "end": 683.7,
+            "text": " I will make its background color yellow."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 683.7,
+            "end": 685.7,
+            "text": " If I hover."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 685.7,
+            "end": 687.7,
+            "text": " You can see here."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 687.7,
+            "end": 689.7,
+            "text": " Its background color is yellow."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 689.7,
+            "end": 691.7,
+            "text": " I have written A hover."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 691.7,
+            "end": 693.7,
+            "text": " And background color is yellow."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 693.7,
+            "end": 695.7,
+            "text": " So these were some pseudo selectors."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 695.7,
+            "end": 697.7,
+            "text": " Now I will tell you one more pseudo selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 697.7,
+            "end": 699.7,
+            "text": " And that will be."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 699.7,
+            "end": 701.7,
+            "text": " If I have a div."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 701.7,
+            "end": 703.7,
+            "text": " Whose class is."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 704.4000000000001,
+            "end": 706.4000000000001,
+            "text": " Selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 706.4000000000001,
+            "end": 708.4000000000001,
+            "text": " I will write I am selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 708.4000000000001,
+            "end": 710.4000000000001,
+            "text": " I will put its name as 1."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 710.4000000000001,
+            "end": 712.4000000000001,
+            "text": " So you don't get confused."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 712.4000000000001,
+            "end": 714.4000000000001,
+            "text": " Now I will tell you about first child pseudo selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 714.4000000000001,
+            "end": 716.4000000000001,
+            "text": " Which will be a little tricky."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 716.4000000000001,
+            "end": 718.4000000000001,
+            "text": " And whatever I am telling."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 718.4000000000001,
+            "end": 720.4000000000001,
+            "text": " These are pseudo selectors."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 720.4000000000001,
+            "end": 722.4000000000001,
+            "text": " So this pseudo selector."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 722.4000000000001,
+            "end": 724.4000000000001,
+            "text": " If I write P first child."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 724.4000000000001,
+            "end": 726.4000000000001,
+            "text": " Background color aqua."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 726.4000000000001,
+            "end": 728.4000000000001,
+            "text": " It means."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 728.4000000000001,
+            "end": 730.4000000000001,
+            "text": " Where P is first child."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 730.4000000000001,
+            "end": 732.4000000000001,
+            "text": " Its background color will be aqua."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 733.1,
+            "end": 735.1,
+            "text": " Like in this case."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 735.1,
+            "end": 737.1,
+            "text": " I have put main tag."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 737.1,
+            "end": 739.1,
+            "text": " And here it is written P I am first."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 739.1,
+            "end": 741.1,
+            "text": " And P I am second."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 741.1,
+            "end": 743.1,
+            "text": " So here you can see."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 743.1,
+            "end": 745.1,
+            "text": " Where main's first child P is."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 745.1,
+            "end": 747.1,
+            "text": " This P is."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 747.1,
+            "end": 749.1,
+            "text": " Its parent's first child."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 749.1,
+            "end": 751.1,
+            "text": " So this class will be applied."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 751.1,
+            "end": 753.1,
+            "text": " So you can see."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 753.1,
+            "end": 755.1,
+            "text": " Its background color is aqua."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 755.1,
+            "end": 757.1,
+            "text": " But I will tell you again."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 757.1,
+            "end": 759.1,
+            "text": " These things are very less used."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 759.1,
+            "end": 761.1,
+            "text": " When you do web development."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 761.8000000000001,
+            "end": 763.8000000000001,
+            "text": " I will put links in description."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 763.8000000000001,
+            "end": 765.8000000000001,
+            "text": " About these things."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 765.8000000000001,
+            "end": 767.8000000000001,
+            "text": " So if you want additional reading material."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 767.8000000000001,
+            "end": 769.8000000000001,
+            "text": " And pseudo classes."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 769.8000000000001,
+            "end": 771.8000000000001,
+            "text": " You can find its link in description."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 771.8000000000001,
+            "end": 773.8000000000001,
+            "text": " Maybe I will put it in pinned comment."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 773.8000000000001,
+            "end": 775.8000000000001,
+            "text": " And if I forget."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 775.8000000000001,
+            "end": 777.8000000000001,
+            "text": " You can remind me."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 777.8000000000001,
+            "end": 779.8000000000001,
+            "text": " That you have not given the link."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 779.8000000000001,
+            "end": 781.8000000000001,
+            "text": " So I will give all the links."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 781.8000000000001,
+            "end": 783.8000000000001,
+            "text": " From there you can read about these selectors."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 783.8000000000001,
+            "end": 785.8000000000001,
+            "text": " But now we will move ahead in this course."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 785.8000000000001,
+            "end": 787.8000000000001,
+            "text": " And we will read about main things."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 787.8000000000001,
+            "end": 789.8000000000001,
+            "text": " Because we have to come on projects very soon."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 790.5,
+            "end": 792.5,
+            "text": " And we have to make real world apps."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 792.5,
+            "end": 794.5,
+            "text": " And we have to do backend and database."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 794.5,
+            "end": 796.5,
+            "text": " So we have to build pace."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 796.5,
+            "end": 798.5,
+            "text": " I hope you are enjoying this course."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 798.5,
+            "end": 800.5,
+            "text": " If you have not bookmarked it."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 800.5,
+            "end": 802.5,
+            "text": " Click here and save it."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 802.5,
+            "end": 804.5,
+            "text": " So access the playlist."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 804.5,
+            "end": 806.5,
+            "text": " Access the github code."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 806.5,
+            "end": 808.5,
+            "text": " Like the video."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 808.5,
+            "end": 810.5,
+            "text": " Share it."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 810.5,
+            "end": 812.5,
+            "text": " And share your village and uncle's land."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 812.5,
+            "end": 814.5,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 814.5,
+            "end": 816.5,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "17",
+            "title": "css-selectors-masterclassi8laf2",
+            "start": 819.8,
+            "end": 822.5,
+            "text": " Outro Music."
+        }
+    ],
+    "text": " Guys, we talked about selectors in CSS and we said that selectors are used to select an element on which style is going to be applied. Now, what kind of elements can we apply style on and how can we select those elements? For example, element with an id, element with a class, we can target the element by its name. And we can also decide that if there is a particular type of element in a particular type of element, then only the styling is applied. I will explain the rules of applying this styling in this video and will explain selectors to you. If you are enjoying this course, then do write sigma patch opi in the comment section below. We have to maintain high energy throughout the course. I want to give you a heads up that this video is very important. This is a very important video of CSS. So increase your excitement. Let's go to the computer screen. Let's roll the intro. Alright guys, so I have come to my computer screen and the first thing I am going to do is to make a folder of video 17. And video 17 is one of the most important videos of CSS. Because if you understand how selectors work, then your work will be very easy. So I will make it here with the name video 17. I will make it here. And I am going to use the internal CSS here. I will not make it in the style sheet. So that you can see how I am doing whatever I am doing. And here I will do a lot of things. I will turn on Word Wrap. I will turn on Screencast Mode. So that whatever button I press, you will know. And I will write CSS selectors here. And I will make a div here. And I made a simple div here. I wrote I am a div here. Guys, if you have not accessed it yet, then do play the playlist of Sigma Web Development. And the source code is getting updated. So you should not have any tension in that regard. Now what I am going to do here is a very simple thing. I will preview it first. And I want to make the background of this div red. Now you will say why do you want to make the background of this div red. Because I want to know how much space this div is taking. That's why I want to make it red. So because I want to make it red, I will simply give the background of this div red. I will put a style tag here. I will say that the background of the div should be red. Now this is our property and value. I will tell you about other properties and values. But for now, you understand that this is a property and this is a value. So what I did here was an element selector. So I write here Element Selector. And I will comment it here. So here I will write a comment. And then I will write a star and then a forward slash. And then I will write a comment. So I have put a CSS comment here. So you will see that the background of this div is red. This was our element selector. A very basic selector. Now what are the drawbacks of the element selector that I have made here. The drawbacks are that the moment I add another div here. So what will happen is that the background of this div will also turn red. And it is possible that you do not want to make the background of this div red. So if you do not want to make the background of this div red, then what will you do? Definitely you will use some other type of selector here. And you will want to use a specific selector. So I can say that do one thing. Where the class is red, only the div should be red. So I have made class is equal to red here. Now because I have made class is equal to red here. You will get to see here what? If I write here dot red. And after this if I make the background color red. Suppose I comment this out. I do not want the div to turn red. So I will show you that only this div will be red. As you can see here. So that's why I used class selector here. So this was our class selector. I will write here class selector. After this the next selector I am going to tell you is ID selector. And you must have guessed as soon as you heard ID selector. Let us say I want the ID which is hashtag red. Or let's do one thing. Let's make an ID with hashtag green. And if I write here background color green. So wherever I will give ID green, it will be green. Now you can see here that our I am another div. It has no color, no background color. But as soon as I give it ID green, I will show you. I will write here. I will give ID to this only. Green. So I have given background color green in green ID. So it will be green. So this is our ID selector. It was very simple. Yes it is simple. Now I will tell you what is child selector. And the source code. This will work for your notes. So what is child selector? If I want the paragraph in the div to turn blue. So I say the color of the paragraph in the div should be blue. And the background color should be green. So I will write here child selector. And I will write here child selector. So if I want the paragraph in the div to turn blue. And the background color should be brown. So I want this. So if I put a paragraph in any div. I am a para inside div. So what will happen? This child selector will be enabled. Because this is the child of div. This paragraph is the child of div. And I have said that if any paragraph of div is child. So what will happen? So its background color will be brown. And it will be blue. So this is child selector. And the color will be blue. As simple as that. Now I will show you one thing. If I wrap this whole thing in a div. Actually I will span this. I will not do div. I will put it in main or some other element. Let us say I will use article tab. So now this paragraph is not inside div. Now this paragraph is inside div and article. So this property will not be enabled. I will show you. Now this property is not enabled. So this selector means that if it is directly inside div. Direct child. Then what will happen? This selector will be applied. Here this direct child is not there. There is article inside div. Then there is p. But if I want this. If I want that if paragraph is a descendant of any div. Then this property will be enabled. Then what will I do? Then I have another way. I will show you. I will use descendant selector. And what is descendant selector? Descendant selector is simply. We write something like this. That I will write div. Then I will write space. Then I will write p. I am saying that p should be inside div. No matter what it is. Whether it is inside div, article, main, footer. It should be inside div. In some form. It should be descendant of div. So you see here. Now property is applied. But when I talk about child selector. Then child selector should be direct child. I hope you are getting it. Now there is another one. Universal selector. Means I want to give margin to all elements. Zero. And padding zero. If I write p zero. Then I can write padding zero. Means all elements have margin zero. And padding zero. Earlier margin and padding was there. But now margin and padding is gone. As you have seen. I hope you have understood. There are many types of selectors. But these are the most used selectors. Now I will tell you about other selectors. In the coming videos. But these are the ones. With which we will do web development. I don't want to confuse you. And you will not be able to learn. These main selectors. So I want you to pay attention. This is the most important. 99% of the websites are made with these. So let's focus on these. I hope you have understood. And you have understood it very well. There is one more selector. That is also important. And that is pseudo selectors. What is this pseudo selector? Suppose I have a link. I will write here. Universal selector. Universal. Selector. Universal selector. What is this? Why is the comment not working? Now I will simply write. Pseudo. Pseudo. Yes I know. Don't write in the comment. Pseudo is not Pseudo. Pseudo is not pneumonia. P is silent. So why did you put it silent? Tell me in the comment section. If it was silent, then it would have been left like this. Tell me in the comment section. Now I will share the knowledge I have with you. And that is pseudo selectors. Suppose I have a link. I have a link. LINK Now I will write here. HTTPS www.google.com And I will write here. Go to Google. And. It is very good. You will go to Google. I want its color to be. Let us say white. As soon as I visit it. So I want. What is A visited? A visited. What is its color? Its color should be yellow. So let's say I make the color yellow. Will its color be yellow? Yes. If I want to see the anchor text yellow after visiting. Then I can use the pseudo selector. Okay. So here you can see its color changing. After this if you link A colon. Okay. That link which is not visited. And suppose you want its color to be green. So whatever link I put. What will be its color? Suppose I do it like this. Go to Facebook. And yes. Let's capitalize the G of Google. Will its color be green? No. I have already visited Google. So I have to write Facebook here too. Okay. What will happen if I do Facebook 2? Yes. I have already visited Facebook. If you remember. So that's why it is showing like this. Now I will tell you about two more. Selectors related to links. One is A active. And I will tell you. If you type any pseudo selector. It will show you the image. Now if I want. The background color of A active to be red. So as soon as I click on any link. So here it is. As soon as I click. Its background will be red. I know you don't want to use it. But that was just an example. To show you how it works. For me it is easy to make the background color red. Because you will know it directly. Okay. Now what do we have other than anchor tag? Some pseudo selectors. The answer is yes. One is hover. If I want. If someone hovers on anchor tag. And I want its background color to be red. Or its background color to be yellow. I will make its background color yellow. If I hover. You can see here. Its background color is yellow. I have written A hover. And background color is yellow. So these were some pseudo selectors. Now I will tell you one more pseudo selector. And that will be. If I have a div. Whose class is. Selector. I will write I am selector. I will put its name as 1. So you don't get confused. Now I will tell you about first child pseudo selector. Which will be a little tricky. And whatever I am telling. These are pseudo selectors. So this pseudo selector. If I write P first child. Background color aqua. It means. Where P is first child. Its background color will be aqua. Like in this case. I have put main tag. And here it is written P I am first. And P I am second. So here you can see. Where main's first child P is. This P is. Its parent's first child. So this class will be applied. So you can see. Its background color is aqua. But I will tell you again. These things are very less used. When you do web development. I will put links in description. About these things. So if you want additional reading material. And pseudo classes. You can find its link in description. Maybe I will put it in pinned comment. And if I forget. You can remind me. That you have not given the link. So I will give all the links. From there you can read about these selectors. But now we will move ahead in this course. And we will read about main things. Because we have to come on projects very soon. And we have to make real world apps. And we have to do backend and database. So we have to build pace. I hope you are enjoying this course. If you have not bookmarked it. Click here and save it. So access the playlist. Access the github code. Like the video. Share it. And share your village and uncle's land. Thank you so much for watching this video. And I will see you next time. Outro Music."
+}

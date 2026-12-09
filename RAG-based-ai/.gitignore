@@ -1,0 +1,70 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+ragai/
+project_env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.gguf
+*.bin
+
+# Vector database and embeddings
+chroma_db/
+chroma/
+vector_db/
+faiss_index/
+*.faiss
+
+# Downloaded documents and datasets
+# Uncomment if you don't want to upload these
+# data/
+# documents/
+# *.pdf
+# *.csv
+
+# Ollama and local model files
+models/
+ollama_models/
+
+# Logs
+*.log
+
+# Cache and temporary files
+.cache/
+temp/
+tmp/
+*.tmp
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build files
+build/
+dist/
+*.egg-info/

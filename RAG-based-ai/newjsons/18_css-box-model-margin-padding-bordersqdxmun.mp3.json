@@ -1,0 +1,642 @@
+{
+    "chunks": [
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 0.0,
+            "end": 24.0,
+            "text": " Guys, in today's video we are going to talk about the box model in CSS.  In any element, there is a content which is itself, then margin, then border and padding.  This border, margin and padding are the concept of box model in CSS.  In this video, we will understand all these things and see how margin, border, padding are set in CSS.  So let's go to the computer screen."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 24.0,
+            "end": 46.0,
+            "text": " I am really very excited.  Let's roll the intro.  So guys, I have come inside my computer screen.  And the first thing I will do here is show you this playlist.  And you guys don't even click on the star here and don't even click here to access it."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 46.0,
+            "end": 53.0,
+            "text": " You guys won't do that either.  Do it, man.  Click on the star here and click here to access it.  And I have also put the source code for you guys.  Access it too."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 53.0,
+            "end": 70.2,
+            "text": " I want you to enjoy it too.  Okay, so what do you guys do while enjoying it?  The way I made this folder here and what I will do by right-clicking shift, I will open it with code.  As you can see, and this VS code will open for me.  If your open with code option is not coming, which many people tell me that our open with code option is not coming."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 70.2,
+            "end": 87.4,
+            "text": " So I have a suggestion for you guys.  What do you do?  To install VS code again, run its setup again and see what options I have checked.  Now I will come in the video and here I will make a file by making an index.html file and keep a boilerplate template.  Here I will write CSS box model."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 87.4,
+            "end": 99.80000000000001,
+            "text": " After writing the CSS box model, I will make a style tag here.  With the help of which I will make you guys.  Oops, how did I make a style tag?  Is it too fast?  No, it's not fast."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 99.80000000000001,
+            "end": 112.60000000000001,
+            "text": " Okay, it will work.  So what will I do while making a style tag here?  I will put styles here and tell you how the box model works in CSS.  So first of all, let's understand the concept of box model in CSS.  What is the concept of box model in CSS?"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 112.8,
+            "end": 135.79999999999998,
+            "text": " Look, everything in CSS is a box.  Whatever elements we have made with HTML, they are all a box.  Whether we make a container, whether we make a div, whether we make a span, they are all a box in our CSS.  And there are some things in that box that I want to show you here.  So if you can see on the computer screen, you will see that here I have explained the concept of CSS box model."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 136.0,
+            "end": 157.0,
+            "text": " CSS box model means that there is padding outside your content, there is a border outside it, and there is a margin outside it.  Okay, so you should know this concept.  One more thing I want to tell you is that suppose I made a div.box here.  Okay, I made a box here, I will write I am a box.  And here if I show you its preview, then it has become my box by saying I am a box."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 157.0,
+            "end": 181.2,
+            "text": " There is already some margin and padding outside this box, which you will know when I put a background on it.  So what I will do is I will write dot box here, which means that I selected the class selector box and I will say background color is let us say aqua.  So the background color of this box will be aqua.  We can do the format document by doing it rightly, so that we will get good formatting.  Now you see here there is some margin padding already in it."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 181.2,
+            "end": 204.2,
+            "text": " What I will do is using a universal selector, it happens that our browser plays a little bit smart from its side.  It says that this developer does not have a brain, so I will put my brain.  And he puts his mind and adds margin padding little by little, adds many more styles.  And that's why we sometimes need to reset CSS.  So I wrote here M-0 by putting a star."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 204.2,
+            "end": 214.2,
+            "text": " Sorry, I wrote M colon 0, so margin became 0.  I wrote P colon 0, so padding became 0.  These were emmet shortcuts.  And what will happen by doing this, it will stick to the top.  Like spacing was coming here, it is not coming now."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 214.2,
+            "end": 235.2,
+            "text": " So I wrote I am a box, so let's do one thing.  Let's write I am a box and here I am writing div.box.  And here I can add multiple classes by doing box1 and box2.  So I did a box, a box1, and in this I did a box, a box2.  So whatever I will put the properties by selecting the box, it will also apply to this element and it will also apply to this."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 235.2,
+            "end": 248.2,
+            "text": " Because we can give multiple classes to one element.  I told you before that one element can be given multiple classes.  And here you can see I have given it a box and given it a box1.  I have given it a box and given it a box2.  And I will simply write here I am another box."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 248.2,
+            "end": 261.2,
+            "text": " This is our box2.  This was box1, this is our box2.  Now what I will do inside box2, I will say dot box2 and dot box1.  Now you understand what I did here.  See, I will write the property that I want to give to both the boxes."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 261.2,
+            "end": 281.2,
+            "text": " Or suppose I have ten boxes like this, then I would like to give it in the tenth of ten.  I will write it as dot box.  And some properties will be such that I would like to give individually in box1 and box2.  So what I will do is I will give box1 class to this and box2 class to this.  And if any element has to give more than one class, then we give space."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 281.2,
+            "end": 291.2,
+            "text": " Can we give more than one ID to any element?  Tell me in the comment section below, let me see how much understanding you have.  Make two way interaction and tell me in the comment section below.  Can we put more than one ID in one element?  By giving spaces."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 291.2,
+            "end": 301.2,
+            "text": " Tell me below in the comment section.  You can put classes by giving spaces.  I confirm this and tell you.  Everyone should have a comment, I don't know.  Now here you see I wrote dot box1."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 301.2,
+            "end": 313.2,
+            "text": " Now suppose I made the color yellow.  What will happen by making the color yellow?  By making the color yellow, I will make the color red.  The font color will be yellow and the font color will be red here.  I will show you."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 313.2,
+            "end": 329.2,
+            "text": " Here the font color is yellow and the font color is red here.  Now what does the box model say?  The box model says that the content of your CSS will be here.  Outside it will be padding, outside it will be border and outside it will be margin.  And the total height or width of any element will be added to all this."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 329.2,
+            "end": 343.2,
+            "text": " Total height and width means that whatever space it will cover.  So this thing should be told to you.  We have seen only this much in the CSS box model.  So I have put different classes here.  Now what will I do?"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 343.2,
+            "end": 357.2,
+            "text": " I will say that I will give padding inside box1.  And I want to give padding of 10 pixels.  If I give padding of 10 pixels, then padding of 10 pixels will come from all sides.  And to see this, you can inspect right click.  Look at this carefully."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 357.2,
+            "end": 367.2,
+            "text": " Look at this carefully.  You see here that I have inspected by right clicking.  So I hope you can see below.  I have removed my mask for a while.  I hope you can see here."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 367.2,
+            "end": 379.2,
+            "text": " Box and box1.  So here you can see box and box1.  If I hover over box1, then only this element is selected.  Look up.  Look up."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 379.2,
+            "end": 389.2,
+            "text": " If I hover over it, then only box2 is selected.  So by clicking on box1, this element is selected.  I can come here.  I have removed it.  Now I can see everything about it."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 389.2,
+            "end": 399.2,
+            "text": " Color yellow.  I can change this color temporarily.  I will change it only temporarily.  Because its source code is written here.  So what I will change here will be permanent."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 399.2,
+            "end": 409.2,
+            "text": " What I will change here will be temporary.  So now I will not do what I am telling you.  I can do temporary changes and preview.  How will it look if the color of my box is white?  If I reload it, then it will be fine again."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 409.2,
+            "end": 419.2,
+            "text": " And by selecting this box, I will come here again.  Now as soon as I come to the computer,  I can see a box.  And this box is exactly the same box that I have shown on codewithhari.com.  So by this kind of box, you will know"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 419.2,
+            "end": 429.2,
+            "text": " that the width and height of this particular element,  that is, box1,  is how much.  After this, how much padding is there in it.  I have given padding of 10 from all four sides."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 429.2,
+            "end": 439.2,
+            "text": " There is no border.  There is no margin.  So in this way, we have given all these things in this element.  Let's put a border in it.  So far I have put padding of 10."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 439.2,
+            "end": 449.2,
+            "text": " I am doing box1 only in work.  Remember, I am only working in box1.  Coming back a little,  what I will do here,  I will put a margin."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 449.2,
+            "end": 459.2,
+            "text": " I will put a margin of 5 pixels.  And as soon as I put a margin of 5 pixels,  what will happen is that it is outside the element.  So the background of the element  is not retained."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 459.2,
+            "end": 469.2,
+            "text": " What does this mean?  It means that if I put a pink color on you,  suppose I put a pink color on you,  then you will be pink.  But if I throw pink, pink, or anything around you,"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 469.2,
+            "end": 479.2,
+            "text": " then it will not be on you.  So this was a very strange example.  But let me tell you that padding is outside the content.  So if I give padding,  then the background color"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 479.2,
+            "end": 489.2,
+            "text": " comes in the padding area too.  Because padding is inside the content.  And margin is outside the content.  It is outside your element.  Content is inside the element."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 489.2,
+            "end": 499.2,
+            "text": " See, this is the whole element.  The content of the element is this.  So the background color will be in the padding area.  It will not be in the margin area.  You have to keep this in mind."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 499.2,
+            "end": 509.2,
+            "text": " So here I gave margin, so you see, margin of 5 came.  Now let me tell you how to add border.  If I write border here,  and I will tell you about the border later,  but for now, you understand"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 509.2,
+            "end": 519.2,
+            "text": " that if I write border 2 pixels solid blue,  then the border of 2 pixels came here.  And here you see that I have given  the border of 2 pixels here.  You can see that the border has come here."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 519.2,
+            "end": 529.2,
+            "text": " So this border is  visible to you here.  And you can see that this is my content  border. So what happens here is that  there is a DPI factor in our display,"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 529.2,
+            "end": 539.2,
+            "text": " because of which the actual border will be visible to you.  But this is pretty much how you  can see the margin, border and padding  of your element in real time.  So I hope you understood this thing."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 539.2,
+            "end": 549.2,
+            "text": " Now I tell you here  how your  element's width is calculated.  Now assume that I gave  its width, let's say,"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 549.2,
+            "end": 559.2,
+            "text": " or I give its height, let's say,  200 pixels of this element.  So I gave its height 200 pixels  and its height is 200 pixels. Now I  inspect you and show you one thing."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 559.2,
+            "end": 569.2,
+            "text": " And I take you to the computed values here.  So see its height is 200  pixels. And you see  as soon as I put an arrow on the content,  then it is showing the content, padding"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 569.2,
+            "end": 579.2,
+            "text": " is showing padding, border is showing border,  margin is showing margin.  Now here you see that  the actual height of the element  is 200 pixels."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 579.2,
+            "end": 589.2,
+            "text": " Then 10 will be added to it and 10  will be added from below, it will become 220.  Then the borders will be added, then the margin  will be added. So as soon as I  add all these things to it,"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 589.2,
+            "end": 599.2,
+            "text": " all this space will come out.  But how much is the height of a particular  element or how much is the width?  So the total width and total height is taken out  from this formula. What we do is"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 599.2,
+            "end": 609.2,
+            "text": " we will add padding to both left and right,  both border to both left and right, and both margin  to both left and right. This is the total width, that is,  how much space will be surrounded by the margin.  I hope you understand this thing."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 609.2,
+            "end": 619.2,
+            "text": " And if I talk about the element,  how much space is surrounding the border,  then you will add this whole thing.  But now I want to tell you one thing here  that if I put a CSS"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 619.2,
+            "end": 629.2,
+            "text": " property here, which I can directly  add from here, I can add it here in styles,  any CSS property. I will show you  this too, if I make the background red, then its background will turn red  temporarily until I reload."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 629.2,
+            "end": 639.2,
+            "text": " But I will put it here now.  What I will do here, I will write  box sizing and I will write  border box. As soon as I write  border box, you will see"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 639.2,
+            "end": 649.2,
+            "text": " here that its actual width  sorry height is 176.  176.8 is because  176.8  plus 20 is 196.8"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 649.2,
+            "end": 659.2,
+            "text": " and after that the border  will be added and the total will be 200.  We do not include margin here  because margin is outside.  Margin is not included"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 659.2,
+            "end": 669.2,
+            "text": " whenever we set a height and  give box sizing property here.  Try to understand. When I say  that its height is 200  or I say width is 200,"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 669.2,
+            "end": 679.2,
+            "text": " so with width 200, if I  do not put this box sizing border box, listen to this carefully.  Listen to this very carefully.  If I do not put box sizing border box,  then what will happen?"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 679.2,
+            "end": 689.2,
+            "text": " Then the actual content will be  only its height or if I talk about width,  it will be 200. I will explain you  from the example of height. 200  will be the height of its content."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 689.2,
+            "end": 699.2,
+            "text": " Then if you talk about the total space  that is surrounding it, then it will be added.  Padding will be added.  Then the border will be added above and below both.  But if I say box sizing border box,"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 699.2,
+            "end": 709.2,
+            "text": " then I am basically saying that the 200 height  I have told is by including  border and padding. It is not for margin.  It is not for margin. I am telling 200  by including this border and padding."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 709.2,
+            "end": 719.2,
+            "text": " Box sizing border box where I did it,  it means that the height of  my element, the height  I have written here, this height is  my border and padding."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 719.2,
+            "end": 729.2,
+            "text": " I have written both together.  That is, by combining these two,  content plus border plus padding should be 200.  When I say box sizing border box,  I am saying this. So everyone"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 729.2,
+            "end": 739.2,
+            "text": " tell me in the comment that if we  wrote box sizing border box, then what am I saying?  I am saying this to CSS.  Hey CSS God, the height I am giving you,  this height I am"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 739.2,
+            "end": 749.2,
+            "text": " adding padding and border  of both. That is, content plus  border plus padding.  That is 200. This is the meaning of my height.  So in a way, box sizing border box"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 749.2,
+            "end": 759.2,
+            "text": " changes the height definition.  What is the definition of the first height?  The definition of the first height is that  padding will not be included in this.  Border will not be included in this."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 759.2,
+            "end": 769.2,
+            "text": " This will be the height of this element only.  As you can see here, now this is 176.  I will remove it from here. By the way, I can also  remove it from here temporarily. If I uncheck  the box sizing border box, then see its height"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 769.2,
+            "end": 779.2,
+            "text": " will be 200. And then I added this to it.  Then I added this to it.  After combining both,  its total height will be 200  plus borders."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 779.2,
+            "end": 789.2,
+            "text": " All of its calculated are summed.  But here I want to tell you  one thing that if I said  box sizing border box, then what happens  that as soon as the box sizing border"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 789.2,
+            "end": 799.2,
+            "text": " box is written,  its height will be reduced from 200  and it will be adjusted in this way  that it will come 200 by combining padding and border.  Okay, I hope that makes a lot"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 799.2,
+            "end": 809.2,
+            "text": " of sense. I hope I explained it to you.  So this was a very important concept  that I wanted to tell you all.  And now the concept I am going to tell you  is going to be fun."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 809.2,
+            "end": 819.2,
+            "text": " You will enjoy it because  I will tell you all about  margin collapse.  And this concept, you should  definitely know. So I will take you"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 819.2,
+            "end": 829.2,
+            "text": " again to the computer screen. This was  our code. How much margin did I give here?  5 pixels margin. Assume that  I give exactly the same things in border 2.  Okay, and let's increase the margin a little."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 829.2,
+            "end": 839.2,
+            "text": " To make it fun, let's make it 25 pixels.  Margin so that the spacing increases.  And assume that I  keep the same things, just the color  of the other element, same to same"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 839.2,
+            "end": 849.2,
+            "text": " things and I will also make the border black.  So that it looks a little different.  The rest of the values are the same.  You can also see in this box.  Now you tell me honestly"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 849.2,
+            "end": 859.2,
+            "text": " that the margin around this box  is 10 10 10 10.  10 10 10 10.  So here we should have seen this space  double from this space or not?"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 859.2,
+            "end": 869.2,
+            "text": " Think again and tell me  that the margin around this  is 25 25 25.  If I select this element and show you,  then it is 25 25 25."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 869.2,
+            "end": 879.2,
+            "text": " Okay, 25 25 25.  Then this element is also around it.  25 25 25.  So this distance should be 50.  See 25 is this much."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 879.2,
+            "end": 889.2,
+            "text": " Look at my arrow above.  And this is also 25.  So this is also 25.  Why is it not 50? The upper element should also be there.  The lower element should also be there."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 889.2,
+            "end": 899.2,
+            "text": " Then comes the concept of margin collapse.  What is the concept of margin collapse?  The concept of margin collapse  says that if the margin of two elements  is overlapping,"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 899.2,
+            "end": 909.2,
+            "text": " then the maximum margin  will be applied only once.  Like if I have given a margin of 25 here  and a margin of 25 here,  then the maximum is 25."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 909.2,
+            "end": 919.2,
+            "text": " So the margin of 25 will be applied only once.  If I make one of them 35,  then the margin of 25 will be applied.  So this difference will be 35.  So this is called margin collapse."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 919.2,
+            "end": 929.2,
+            "text": " So if I show you a good example  of margin collapse  in images,  I hope I will get a good image  in which I can explain margin collapse."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 929.2,
+            "end": 939.2,
+            "text": " Basically what happens is  that if I have a box A  and a box B,  I think this image is very good to explain this concept.  Like suppose I have a box A"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 939.2,
+            "end": 949.2,
+            "text": " and a box B. I have given a margin of 30 pixels in box A  and 20 pixels in box B.  So it will not look like this, but it will look like this.  Because the maximum margin  will be applied only once."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 949.2,
+            "end": 959.2,
+            "text": " So this is how  the margin will be applied.  So this is called margin collapse.  So I hope you understood this concept.  What is margin collapse?"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 959.2,
+            "end": 969.2,
+            "text": " What is CSS box model?  How does the box model work?  And I tried to explain it  to you very well.  What is the concept of margin collapse?"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 969.2,
+            "end": 979.2,
+            "text": " Which troubles a lot of CSS developers.  I know a lot of people who  ask me that has CSS got  spoiled? What has happened?  Why is my margin looking wrong?"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 979.2,
+            "end": 989.2,
+            "text": " Without saying all these things,  understand the concept of margin collapse.  And once you understand the concept of margin collapse,  then you will enjoy it.  Then your development will be so smooth."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 989.2,
+            "end": 999.2,
+            "text": " When do you have to apply the box sizing border box?  What will happen if you apply it?  What will happen if you don't apply it?  You have to see all this. Especially when we  convert Figma files into HTML, CSS,"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 999.2,
+            "end": 1009.2,
+            "text": " JavaScript, then you will get a lot of work.  Whether to apply box sizing or not.  I hope you are enjoying this course.  And I hope you are  understanding all these things well."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 1009.2,
+            "end": 1019.2,
+            "text": " If you have not accessed this playlist yet,  then do access it.  Click here to bookmark and click here to save.  I am updating the source code.  So you will get the source code."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 1019.2,
+            "end": 1029.2,
+            "text": " I hope you are enjoying the source code.  It is being updated from time to time.  So like the video, access the playlist,  subscribe to the channel,  share the channel and"
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 1029.2,
+            "end": 1039.2,
+            "text": " share the video.  Now get ready to meet me  in the next video.  Thank you so much guys for watching this video  and I will see you next time."
+        },
+        {
+            "number": "18",
+            "title": "css-box-model-margin-padding-bordersqdxmun",
+            "start": 1059.2,
+            "end": 1064.2,
+            "text": " Reporter- Kumkum Yadav Script, Producer & Editor  Yadav Producer & Editor"
+        }
+    ],
+    "text": " Guys, in today's video we are going to talk about the box model in CSS. In any element, there is a content which is itself, then margin, then border and padding. This border, margin and padding are the concept of box model in CSS. In this video, we will understand all these things and see how margin, border, padding are set in CSS. So let's go to the computer screen. I am really very excited. Let's roll the intro. So guys, I have come inside my computer screen. And the first thing I will do here is show you this playlist. And you guys don't even click on the star here and don't even click here to access it. You guys won't do that either. Do it, man. Click on the star here and click here to access it. And I have also put the source code for you guys. Access it too. I want you to enjoy it too. Okay, so what do you guys do while enjoying it? The way I made this folder here and what I will do by right-clicking shift, I will open it with code. As you can see, and this VS code will open for me. If your open with code option is not coming, which many people tell me that our open with code option is not coming. So I have a suggestion for you guys. What do you do? To install VS code again, run its setup again and see what options I have checked. Now I will come in the video and here I will make a file by making an index.html file and keep a boilerplate template. Here I will write CSS box model. After writing the CSS box model, I will make a style tag here. With the help of which I will make you guys. Oops, how did I make a style tag? Is it too fast? No, it's not fast. Okay, it will work. So what will I do while making a style tag here? I will put styles here and tell you how the box model works in CSS. So first of all, let's understand the concept of box model in CSS. What is the concept of box model in CSS? Look, everything in CSS is a box. Whatever elements we have made with HTML, they are all a box. Whether we make a container, whether we make a div, whether we make a span, they are all a box in our CSS. And there are some things in that box that I want to show you here. So if you can see on the computer screen, you will see that here I have explained the concept of CSS box model. CSS box model means that there is padding outside your content, there is a border outside it, and there is a margin outside it. Okay, so you should know this concept. One more thing I want to tell you is that suppose I made a div.box here. Okay, I made a box here, I will write I am a box. And here if I show you its preview, then it has become my box by saying I am a box. There is already some margin and padding outside this box, which you will know when I put a background on it. So what I will do is I will write dot box here, which means that I selected the class selector box and I will say background color is let us say aqua. So the background color of this box will be aqua. We can do the format document by doing it rightly, so that we will get good formatting. Now you see here there is some margin padding already in it. What I will do is using a universal selector, it happens that our browser plays a little bit smart from its side. It says that this developer does not have a brain, so I will put my brain. And he puts his mind and adds margin padding little by little, adds many more styles. And that's why we sometimes need to reset CSS. So I wrote here M-0 by putting a star. Sorry, I wrote M colon 0, so margin became 0. I wrote P colon 0, so padding became 0. These were emmet shortcuts. And what will happen by doing this, it will stick to the top. Like spacing was coming here, it is not coming now. So I wrote I am a box, so let's do one thing. Let's write I am a box and here I am writing div.box. And here I can add multiple classes by doing box1 and box2. So I did a box, a box1, and in this I did a box, a box2. So whatever I will put the properties by selecting the box, it will also apply to this element and it will also apply to this. Because we can give multiple classes to one element. I told you before that one element can be given multiple classes. And here you can see I have given it a box and given it a box1. I have given it a box and given it a box2. And I will simply write here I am another box. This is our box2. This was box1, this is our box2. Now what I will do inside box2, I will say dot box2 and dot box1. Now you understand what I did here. See, I will write the property that I want to give to both the boxes. Or suppose I have ten boxes like this, then I would like to give it in the tenth of ten. I will write it as dot box. And some properties will be such that I would like to give individually in box1 and box2. So what I will do is I will give box1 class to this and box2 class to this. And if any element has to give more than one class, then we give space. Can we give more than one ID to any element? Tell me in the comment section below, let me see how much understanding you have. Make two way interaction and tell me in the comment section below. Can we put more than one ID in one element? By giving spaces. Tell me below in the comment section. You can put classes by giving spaces. I confirm this and tell you. Everyone should have a comment, I don't know. Now here you see I wrote dot box1. Now suppose I made the color yellow. What will happen by making the color yellow? By making the color yellow, I will make the color red. The font color will be yellow and the font color will be red here. I will show you. Here the font color is yellow and the font color is red here. Now what does the box model say? The box model says that the content of your CSS will be here. Outside it will be padding, outside it will be border and outside it will be margin. And the total height or width of any element will be added to all this. Total height and width means that whatever space it will cover. So this thing should be told to you. We have seen only this much in the CSS box model. So I have put different classes here. Now what will I do? I will say that I will give padding inside box1. And I want to give padding of 10 pixels. If I give padding of 10 pixels, then padding of 10 pixels will come from all sides. And to see this, you can inspect right click. Look at this carefully. Look at this carefully. You see here that I have inspected by right clicking. So I hope you can see below. I have removed my mask for a while. I hope you can see here. Box and box1. So here you can see box and box1. If I hover over box1, then only this element is selected. Look up. Look up. If I hover over it, then only box2 is selected. So by clicking on box1, this element is selected. I can come here. I have removed it. Now I can see everything about it. Color yellow. I can change this color temporarily. I will change it only temporarily. Because its source code is written here. So what I will change here will be permanent. What I will change here will be temporary. So now I will not do what I am telling you. I can do temporary changes and preview. How will it look if the color of my box is white? If I reload it, then it will be fine again. And by selecting this box, I will come here again. Now as soon as I come to the computer, I can see a box. And this box is exactly the same box that I have shown on codewithhari.com. So by this kind of box, you will know that the width and height of this particular element, that is, box1, is how much. After this, how much padding is there in it. I have given padding of 10 from all four sides. There is no border. There is no margin. So in this way, we have given all these things in this element. Let's put a border in it. So far I have put padding of 10. I am doing box1 only in work. Remember, I am only working in box1. Coming back a little, what I will do here, I will put a margin. I will put a margin of 5 pixels. And as soon as I put a margin of 5 pixels, what will happen is that it is outside the element. So the background of the element is not retained. What does this mean? It means that if I put a pink color on you, suppose I put a pink color on you, then you will be pink. But if I throw pink, pink, or anything around you, then it will not be on you. So this was a very strange example. But let me tell you that padding is outside the content. So if I give padding, then the background color comes in the padding area too. Because padding is inside the content. And margin is outside the content. It is outside your element. Content is inside the element. See, this is the whole element. The content of the element is this. So the background color will be in the padding area. It will not be in the margin area. You have to keep this in mind. So here I gave margin, so you see, margin of 5 came. Now let me tell you how to add border. If I write border here, and I will tell you about the border later, but for now, you understand that if I write border 2 pixels solid blue, then the border of 2 pixels came here. And here you see that I have given the border of 2 pixels here. You can see that the border has come here. So this border is visible to you here. And you can see that this is my content border. So what happens here is that there is a DPI factor in our display, because of which the actual border will be visible to you. But this is pretty much how you can see the margin, border and padding of your element in real time. So I hope you understood this thing. Now I tell you here how your element's width is calculated. Now assume that I gave its width, let's say, or I give its height, let's say, 200 pixels of this element. So I gave its height 200 pixels and its height is 200 pixels. Now I inspect you and show you one thing. And I take you to the computed values here. So see its height is 200 pixels. And you see as soon as I put an arrow on the content, then it is showing the content, padding is showing padding, border is showing border, margin is showing margin. Now here you see that the actual height of the element is 200 pixels. Then 10 will be added to it and 10 will be added from below, it will become 220. Then the borders will be added, then the margin will be added. So as soon as I add all these things to it, all this space will come out. But how much is the height of a particular element or how much is the width? So the total width and total height is taken out from this formula. What we do is we will add padding to both left and right, both border to both left and right, and both margin to both left and right. This is the total width, that is, how much space will be surrounded by the margin. I hope you understand this thing. And if I talk about the element, how much space is surrounding the border, then you will add this whole thing. But now I want to tell you one thing here that if I put a CSS property here, which I can directly add from here, I can add it here in styles, any CSS property. I will show you this too, if I make the background red, then its background will turn red temporarily until I reload. But I will put it here now. What I will do here, I will write box sizing and I will write border box. As soon as I write border box, you will see here that its actual width sorry height is 176. 176.8 is because 176.8 plus 20 is 196.8 and after that the border will be added and the total will be 200. We do not include margin here because margin is outside. Margin is not included whenever we set a height and give box sizing property here. Try to understand. When I say that its height is 200 or I say width is 200, so with width 200, if I do not put this box sizing border box, listen to this carefully. Listen to this very carefully. If I do not put box sizing border box, then what will happen? Then the actual content will be only its height or if I talk about width, it will be 200. I will explain you from the example of height. 200 will be the height of its content. Then if you talk about the total space that is surrounding it, then it will be added. Padding will be added. Then the border will be added above and below both. But if I say box sizing border box, then I am basically saying that the 200 height I have told is by including border and padding. It is not for margin. It is not for margin. I am telling 200 by including this border and padding. Box sizing border box where I did it, it means that the height of my element, the height I have written here, this height is my border and padding. I have written both together. That is, by combining these two, content plus border plus padding should be 200. When I say box sizing border box, I am saying this. So everyone tell me in the comment that if we wrote box sizing border box, then what am I saying? I am saying this to CSS. Hey CSS God, the height I am giving you, this height I am adding padding and border of both. That is, content plus border plus padding. That is 200. This is the meaning of my height. So in a way, box sizing border box changes the height definition. What is the definition of the first height? The definition of the first height is that padding will not be included in this. Border will not be included in this. This will be the height of this element only. As you can see here, now this is 176. I will remove it from here. By the way, I can also remove it from here temporarily. If I uncheck the box sizing border box, then see its height will be 200. And then I added this to it. Then I added this to it. After combining both, its total height will be 200 plus borders. All of its calculated are summed. But here I want to tell you one thing that if I said box sizing border box, then what happens that as soon as the box sizing border box is written, its height will be reduced from 200 and it will be adjusted in this way that it will come 200 by combining padding and border. Okay, I hope that makes a lot of sense. I hope I explained it to you. So this was a very important concept that I wanted to tell you all. And now the concept I am going to tell you is going to be fun. You will enjoy it because I will tell you all about margin collapse. And this concept, you should definitely know. So I will take you again to the computer screen. This was our code. How much margin did I give here? 5 pixels margin. Assume that I give exactly the same things in border 2. Okay, and let's increase the margin a little. To make it fun, let's make it 25 pixels. Margin so that the spacing increases. And assume that I keep the same things, just the color of the other element, same to same things and I will also make the border black. So that it looks a little different. The rest of the values are the same. You can also see in this box. Now you tell me honestly that the margin around this box is 10 10 10 10. 10 10 10 10. So here we should have seen this space double from this space or not? Think again and tell me that the margin around this is 25 25 25. If I select this element and show you, then it is 25 25 25. Okay, 25 25 25. Then this element is also around it. 25 25 25. So this distance should be 50. See 25 is this much. Look at my arrow above. And this is also 25. So this is also 25. Why is it not 50? The upper element should also be there. The lower element should also be there. Then comes the concept of margin collapse. What is the concept of margin collapse? The concept of margin collapse says that if the margin of two elements is overlapping, then the maximum margin will be applied only once. Like if I have given a margin of 25 here and a margin of 25 here, then the maximum is 25. So the margin of 25 will be applied only once. If I make one of them 35, then the margin of 25 will be applied. So this difference will be 35. So this is called margin collapse. So if I show you a good example of margin collapse in images, I hope I will get a good image in which I can explain margin collapse. Basically what happens is that if I have a box A and a box B, I think this image is very good to explain this concept. Like suppose I have a box A and a box B. I have given a margin of 30 pixels in box A and 20 pixels in box B. So it will not look like this, but it will look like this. Because the maximum margin will be applied only once. So this is how the margin will be applied. So this is called margin collapse. So I hope you understood this concept. What is margin collapse? What is CSS box model? How does the box model work? And I tried to explain it to you very well. What is the concept of margin collapse? Which troubles a lot of CSS developers. I know a lot of people who ask me that has CSS got spoiled? What has happened? Why is my margin looking wrong? Without saying all these things, understand the concept of margin collapse. And once you understand the concept of margin collapse, then you will enjoy it. Then your development will be so smooth. When do you have to apply the box sizing border box? What will happen if you apply it? What will happen if you don't apply it? You have to see all this. Especially when we convert Figma files into HTML, CSS, JavaScript, then you will get a lot of work. Whether to apply box sizing or not. I hope you are enjoying this course. And I hope you are understanding all these things well. If you have not accessed this playlist yet, then do access it. Click here to bookmark and click here to save. I am updating the source code. So you will get the source code. I hope you are enjoying the source code. It is being updated from time to time. So like the video, access the playlist, subscribe to the channel, share the channel and share the video. Now get ready to meet me in the next video. Thank you so much guys for watching this video and I will see you next time. Reporter- Kumkum Yadav Script, Producer & Editor Yadav Producer & Editor"
+}

@@ -1,0 +1,985 @@
+{
+    "chunks": [
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 0.0,
+            "end": 12.24,
+            "text": " In this video, we will see how images are made,  lists are made in HTML and tables are made.  So like the video.  I know very few people like videos on YouTube.  But if you do, thanks to your support,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 12.24,
+            "end": 31.84,
+            "text": " I get the motivation to bring such free courses.  So let's go to the computer screen  starting the 5th video of the Sigma Web Development course.  Let's roll the intro.  So guys, I have come to my computer screen."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 31.84,
+            "end": 41.2,
+            "text": " As you can see,  I want to tell you first  that bookmark getup.com slash code with Harry.  In fact, bookmark this repository  so that you get all the code."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 41.2,
+            "end": 50.68,
+            "text": " Second thing, click here and bookmark the playlist.  Click here and click on the star and click here to save.  This playlist will be yours.  Now the first thing I will tell you here  is about the image."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 50.68,
+            "end": 60.08,
+            "text": " What is the image in HTML?  So what we will do here is quickly make a folder.  In the name of video 5, new folder.  And here video 5.  So you must know this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 60.08,
+            "end": 71.72,
+            "text": " I will make it very fast by clicking on shift right and opening with code.  Because I have already told you.  But if you want you to not see this welcome page again and again,  uncheck the show welcome page on startup here.  And you will not see this again and again."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 71.72,
+            "end": 82.6,
+            "text": " But what are we doing?  We will make index.html,  zoom in by mouse wheeling a little control,  toggle the screencast port  so that you know which button I am pressing when and why."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 82.6,
+            "end": 96.04,
+            "text": " Now I will put an exclamation mark and bring the emmet abbreviation here.  And here I will do view word wrap.  You have to work hard.  You can see here that your word wrap is closed.  So what will happen here is that the horizontal scroll bar will not come."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 96.04,
+            "end": 105.92000000000002,
+            "text": " Now what I will do is write images here.  First of all I will write images here.  And what I will do here is that I will bring an image.  Now you can bring the image from the internet.  I will write here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 105.92000000000002,
+            "end": 114.96000000000001,
+            "text": " Let's say we want to bring an image of a train.  Okay, images of a train.  Because we have driven a lot of trains in this course.  So we will bring images of a train.  Why will we bring any other image?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 114.96000000000001,
+            "end": 122.11999999999999,
+            "text": " I will do save images.  And here in the Sigma web development course,  in the folder of video number 5,  there is a CMS file.  In fact, I do one thing."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 122.11999999999999,
+            "end": 129.72,
+            "text": " I cancel it.  I take its snip.  Because it is a CMS extension.  I go to PNG and take it.  So I pressed Windows, Shift and S here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 129.72,
+            "end": 140.44,
+            "text": " It is a shortcut for the snipping tool.  If you don't know,  then now you have come to know through this Sigma web development course  that if you press Windows, Shift and S,  then your snipping tool opens in Windows."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 140.44,
+            "end": 147.76,
+            "text": " Who did not know this in the comment section?  Tell me honestly.  Okay, now what we will do here?  I did Windows, Shift and S.  Then I got into talking."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 147.76,
+            "end": 158.12,
+            "text": " So here you click and save it here.  Here is the floppy disk option of save.  Click on it here.  And go to downloads,  go to the Sigma web development course,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 158.12,
+            "end": 165.2,
+            "text": " and save it in video 5.  Image.  Okay, saved in the name of image.  Now there is an IMG tag in HTML.  Now as soon as you put IMG,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 165.2,
+            "end": 173.96,
+            "text": " both SRC and Alt are its required attributes.  In fact, it will work even if you do not write Alt.  But it is recommended.  I will tell you what happens with these two attributes.  First of all, if you write in SRC,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 174.20000000000002,
+            "end": 180.24,
+            "text": " image.png  You can see this image is here.  So this image.png  And I put train image in Alt.  Okay?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 180.24,
+            "end": 190.0,
+            "text": " Now if I show it to you by previewing in the browser,  then see how it looks.  This is our page and this is the train image.  What happened by doing this?  Where did the Alt we wrote go?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 190.0,
+            "end": 196.20000000000002,
+            "text": " You can say.  I will tell you where it went,  which we put in Alt.  So see the thing we put in Alt,  we did not show it yet."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 196.20000000000002,
+            "end": 203.84,
+            "text": " Assume for some reason,  the server cannot show you the image.  Okay? Then what will happen?  Assume I wrote image2 by mistake.  Now there is no file named image2.png here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 204.08,
+            "end": 212.56,
+            "text": " So what will be the error?  What will happen? I'll show you what will happen.  So here Alt will be displayed.  And this kind of an error image will be displayed.  Which will tell that,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 212.56,
+            "end": 219.96,
+            "text": " the image you have put,  put it properly, you have done something wrong.  The URL of the server you have given  there is no image.  Okay?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 219.96,
+            "end": 225.96,
+            "text": " Such things are shown like this.  And Alt is visible there.  So the user knows  what is the purpose of this image.  Okay?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 225.96,
+            "end": 234.56,
+            "text": " And now if I come back here,  then you can put Alt in the image like this.  What will happen if I don't put Alt?  If I don't put Alt,  then the Alt text that was coming,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 234.56,
+            "end": 241.56,
+            "text": " will not come.  Nothing else will happen.  So you don't want that when your server has an error,  then the user sees this image.  You want that the scenario should be made like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 241.56,
+            "end": 246.56,
+            "text": " The user should see your image like this.  Train image is written here.  See it like this.  Okay?  I hope you understood this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 246.56,
+            "end": 252.76,
+            "text": " So the image is very straightforward.  It has two more attributes,  which are very important.  One is width.  Which is width in pixels."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 252.76,
+            "end": 259.76,
+            "text": " If I do 23, width is equal to,  then you can see.  In fact, I will correct the image first.  I wrote image2 by mistake.  Image.png is here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 259.76,
+            "end": 266.15999999999997,
+            "text": " So here you can see,  I have taken 23 pixels,  which is very small.  I will make it 230 pixels.  You don't need to write px in this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 266.15999999999997,
+            "end": 274.76,
+            "text": " When we write width in CSS,  then we will see that we need to write px there.  Here we just write width is equal to in double quotes.  As you can see.  Okay?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 274.76,
+            "end": 281.76,
+            "text": " So here if I bring it,  then you see,  that we have seen this small image.  If I give its height too.  I mean, I give its height too."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 281.76,
+            "end": 289.36,
+            "text": " I say if you keep its height 230,  then its aspect ratio will also go down.  So it will get a little stretched.  Because it has made its width 230,  and its height 230."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 289.36,
+            "end": 297.16,
+            "text": " As you can see.  Now if you want its height to be 230,  and its width to be automatically adjusted,  then you just use the height attribute.  Now remove the width one here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 297.16,
+            "end": 302.36,
+            "text": " So its height will be 230 pixels,  and as much as it can go in width,  it will go.  It will be automatically adjusted.  Now see,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 302.36,
+            "end": 310.96000000000004,
+            "text": " it was automatically adjusted in width.  And in height, it took this.  Now what happens is that  width and height can be adjusted through CSS.  And we will see in the CSS section,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 310.96000000000004,
+            "end": 320.96,
+            "text": " why should we always set this width and height?  We should always set one thing from width and height.  Such that,  when our page is loading,  then our image inside the page,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 320.96,
+            "end": 329.96,
+            "text": " does not come suddenly on the page.  I will tell you in the coming videos.  But now you understand that  these attributes of width and height,  I have heard many people saying that"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 329.96,
+            "end": 336.96,
+            "text": " they have been deprecated,  they should not be used now.  But I say they should be used for SEO purpose.  Why should they do it?  I will tell you in the coming videos,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 336.96,
+            "end": 344.16,
+            "text": " where I will tell you about Core Web Vitals and SEO.  For now, you understand that  width gives width to the image,  height gives height to the image.  If one of the two is applied,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 344.16,
+            "end": 353.36,
+            "text": " then the other one automatically gets set.  And these values are in pixels,  and you don't have to write px or pixel.  You just have to write this number.  And that's it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 353.36,
+            "end": 359.56,
+            "text": " This is an attribute,  height,  and an src attribute,  and an alt attribute.  You can also use style attribute in this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 359.56,
+            "end": 372.16,
+            "text": " In fact, you can use style attribute with almost all tags.  So this was about the image.  Now we will talk about tables in HTML.  Table tag is very useful in HTML.  I will tell you what happens with table tag."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 372.16,
+            "end": 380.15999999999997,
+            "text": " You get to see a table from table tag.  Now I copy this table from here.  And when I copy this table from here,  then you will see that  my page will look something like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 380.15999999999997,
+            "end": 389.15999999999997,
+            "text": " So this is the HTML table.  Where is my preview page?  Here is the name,  Harry Age 100.  Now if I put a lot of things here,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 389.15999999999997,
+            "end": 401.15999999999997,
+            "text": " let's say I put something like this.  Let's say I put the name,  and let's say I put the designation.  Let's say I put the Harry's designation as programmer.  And let's say I want to put more things."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 401.15999999999997,
+            "end": 413.16,
+            "text": " I will use Alt Shift Bottom Arrow.  I will use Alt Shift Bottom Arrow.  And let's say I want to write  Favorite Language.  And let's say I want to write JavaScript."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 413.16,
+            "end": 420.96000000000004,
+            "text": " And now you will see that  this table will be made like this.  Name, Destination, Favorite Language.  So what is this?  How does it work?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 420.96000000000004,
+            "end": 427.96000000000004,
+            "text": " I will tell you.  So here you see that we used a table tag.  Table tag has a TR tag.  Which is a table row.  What will come in this row?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 427.96000000000004,
+            "end": 437.36,
+            "text": " You will get to see this.  Now if you want to use this as a table heading.  You say that this is my table row.  This row is this.  In which name, destination,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 437.36,
+            "end": 445.36,
+            "text": " and your favorite language is written.  What will come in this row?  And what will happen?  Here you can see that it will be a heading.  So that's why I will use TH."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 445.36,
+            "end": 453.56,
+            "text": " TH means Table Heading.  And we will write it only once.  So in the first TR, we will write TH.  Once we put the heading on top,  then we will put the data after this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 453.56,
+            "end": 461.56,
+            "text": " So we will put TD in the table row.  Which stands for Table Data.  And here all the TRs you put  in this kind of rows,  what will happen?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 461.56,
+            "end": 469.56,
+            "text": " Your rows will keep adding.  So here, let's say I write SAM.  And this is also a programmer.  And let's say this is Java,  its favorite language."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 469.56,
+            "end": 476.36,
+            "text": " So these rows will keep adding  under the table.  You can see here that these rows  are adding, and are being added.  In CSS, we will see how"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 476.36,
+            "end": 483.36,
+            "text": " it can be given a border.  It can be styled.  But this is how it looks by default.  And yes, I know this is ugly.  But you guys just understand"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 483.36,
+            "end": 493.16,
+            "text": " that the table works like this.  Now there are row span and call span attributes.  Now you see here that  the meaning of row span is  how many rows will be spanned by your TD."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 493.16,
+            "end": 500.56,
+            "text": " For example, let's say I write here.  I want SAM and programmer.  Earlier, they were taking one cell.  SAM was taking one cell.  Programmer was taking one cell."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 500.56,
+            "end": 509.96000000000004,
+            "text": " I want to write SAM in two cells.  So I don't want to write programmer.  I just want to write SAM.  And I want to write here  that call span is equal to 2."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 509.96000000000004,
+            "end": 519.36,
+            "text": " So call span is equal to 2 means  that SAM will now take the place of two columns.  What does it mean?  SAM will now take the place of two columns.  That is, SAM will look like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 519.36,
+            "end": 527.36,
+            "text": " I'll show you.  Something like this.  So it took the place of this whole column.  So the call span means  how many columns will be surrounded."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 527.36,
+            "end": 534.36,
+            "text": " By default, only one column will be surrounded.  One cell.  But sometimes one cell will surround two columns.  To demonstrate this,  I explain to you from Excel."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 534.36,
+            "end": 542.36,
+            "text": " In Excel, you understand that  this is a table of our HTML.  Sometimes I would like  to span two columns, one data.  So here we use the merge cell."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 542.36,
+            "end": 549.16,
+            "text": " And let's say I write SAM here.  In HTML, this is done  by using call span.  Sometimes we also want  to merge vertically."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 549.16,
+            "end": 559.16,
+            "text": " Let's say I want to merge these two cells.  There we use row span.  And with whom will we use row span?  We will use row span  with TD, obviously."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 559.16,
+            "end": 567.56,
+            "text": " So with TD, we were using call span  and row span.  If we use row span,  it will span two rows like this.  So I hope you understood this thing."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 567.56,
+            "end": 574.56,
+            "text": " And when we make tables,  projects in HTML,  then you will understand better.  But I'll show you the row span here quickly.  What happens?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 574.56,
+            "end": 579.9599999999999,
+            "text": " So if I write here,  row span is equal to 2.  And after this,  I write another TR here.  So you will see"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 579.9599999999999,
+            "end": 587.76,
+            "text": " that my table is looking like this.  Now to explain it better,  I will put a CSS style here.  What will I do here?  I will add a style sheet."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 587.76,
+            "end": 595.3599999999999,
+            "text": " And I am going to name this style sheet  style.css.  So in style.css,  and you don't need to understand CSS now.  I will tell you already."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 595.3599999999999,
+            "end": 604.16,
+            "text": " I will write border 2px solid black in TD.  And I will tell you all this  how it works.  But for now, you understand  that I have put this"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 604.16,
+            "end": 613.16,
+            "text": " to explain to you.  So I said that this row  will have Harry, programmer and JavaScript.  Then I said that this Sam,  what will be its row span?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 613.16,
+            "end": 622.56,
+            "text": " Where did I give 2 rows span?  First I said that  my Java will have 2 rows span.  So how many rows will Java take?  Obviously 2 rows."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 622.56,
+            "end": 628.3599999999999,
+            "text": " Okay?  So here Java will take 2 rows.  So here you can see  that Java has taken 2 rows.  So when Java has taken 2 rows,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 628.3599999999999,
+            "end": 633.16,
+            "text": " it means that I don't want to write Java  in the next one.  Because its row has already been filled.  So I won't write Java in the next one.  Okay?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 633.16,
+            "end": 639.76,
+            "text": " So you see, I won't write Java here.  I have given its row span 2.  I have given its row span 2.  So what happened by doing this?  You can see that this was Harry,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 639.76,
+            "end": 649.1600000000001,
+            "text": " programmer and JavaScript.  Then I said that this Sam,  its row span is 2.  That means it will take 2 columns.  This Sam will also take 2 columns."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 649.1600000000001,
+            "end": 654.96,
+            "text": " And this Java will take 2 rows.  So you can see  that exactly the same thing happened here.  It took 2 rows.  It took 2 columns."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 654.96,
+            "end": 660.96,
+            "text": " So in this way,  the row span and the row span  can be used in HTML.  In the HTML table,  we can also add captions."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 660.96,
+            "end": 668.76,
+            "text": " And to add captions,  we can use a caption tag like this.  So I will show you that  if we use the caption in the table,  student details,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 668.76,
+            "end": 676.56,
+            "text": " or I say employee details,  then your page will look something like this.  You can see here  that the caption of employee details  will be added here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 676.56,
+            "end": 683.3599999999999,
+            "text": " Now it can also be changed with CSS.  Its font, its font size.  But for now, by default,  it looks something like this.  The caption comes up."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 683.3599999999999,
+            "end": 692.16,
+            "text": " You will see employee details like this.  Along with that,  you can also give header and footer.  You can give T head and T foot here.  Like if I put some content"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 692.16,
+            "end": 700.36,
+            "text": " in T head and T foot here.  Something like this.  If I put the header here  and if I put the footer here,  then you will get to see T head and T foot"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 700.36,
+            "end": 705.56,
+            "text": " in some way.  You see, the header has come here,  the footer has come here.  Now I will tell you about another tag  whose name is br tag,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 705.56,
+            "end": 710.76,
+            "text": " which adds line break.  So after the image,  a line break will come here.  You can see everything has come down.  So this is the header."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 710.76,
+            "end": 717.76,
+            "text": " And after this, I will obviously add the footer  below.  I will not add it here.  So I will add it after my entire table  at the end."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 717.76,
+            "end": 725.36,
+            "text": " So this is my table footer.  Now I can change it with CSS.  Now here I will give the content of my header and footer  in the same way.  So I can group it like this"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 725.36,
+            "end": 731.96,
+            "text": " with T head and T foot.  So what will be the header of my table?  This is what I have written here.  I can group it.  I can put it in T head."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 731.96,
+            "end": 739.36,
+            "text": " Along with that,  the content inside the table  will come inside the T body.  So what will come inside the T body?  Something like this,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 739.36,
+            "end": 745.36,
+            "text": " my table content will come.  As you can see.  And after this,  if I write T foot here  and I want to add some data"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 745.36,
+            "end": 752.36,
+            "text": " at the end.  So I will add another TR.  As you can see,  I will right click and document it.  If I document it,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 752.36,
+            "end": 760.36,
+            "text": " it will be a better format.  Assume that I want to put this kind of TR  and I want to group it in T foot.  So this is just a way to group.  That is, I have put it in T foot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 760.36,
+            "end": 767.36,
+            "text": " Some TRs,  I have put it in T body,  which is my main body.  And I have put it in T head.  Which was my table header."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 767.36,
+            "end": 773.36,
+            "text": " And obviously nothing will change.  I have just grouped it.  Look here,  I do one thing,  I write footer here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 773.36,
+            "end": 779.36,
+            "text": " So that you know  that it is a footer.  I write foot here.  And you can see here  that the last row is foot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 779.36,
+            "end": 787.36,
+            "text": " Now what is the point of doing this?  We have just done grouping  so that we can target beyond CSS.  So you will use this very little.  But you can do grouping like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 787.36,
+            "end": 793.36,
+            "text": " Your whole table,  head content will come here,  foot content will come here.  And body content, in fact,  comes in between head and foot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 793.36,
+            "end": 800.36,
+            "text": " But you can write it here  in any way.  But ideally,  head, body and then foot comes after that.  Okay."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 800.36,
+            "end": 811.36,
+            "text": " I hope you understood this.  So that's all about HTML tables.  You don't need to know more than this.  And now we will talk about list here.  List is very important in HTML."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 811.36,
+            "end": 819.36,
+            "text": " Because we will use list a lot.  There are three types of list in HTML.  One is ordered list,  one is unordered list  and one is definition list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 819.36,
+            "end": 826.36,
+            "text": " The most used are  unordered and ordered list.  First, let's look at unordered list.  Whenever we want  that we have unordered data."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 826.36,
+            "end": 834.36,
+            "text": " Like I write ul here.  So as soon as I write ul here,  it means that unordered list.  I can write ali in it.  And I can write harry."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 834.36,
+            "end": 843.36,
+            "text": " And after that I can write rohan.  Okay.  And after that I can write shubham.  Okay.  So when I write harry rohan shubham here,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 843.36,
+            "end": 849.36,
+            "text": " then when I do ul,  it will come like this.  This is unordered list.  Look, harry rohan shubham came here.  There is no order for them."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 849.36,
+            "end": 859.36,
+            "text": " One, two, three, four didn't come in this.  But if I want it to be ordered,  then I can write this thing with the help of ul.  So if I make its opening closing tag ul  and keep the rest the same,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 859.36,
+            "end": 865.36,
+            "text": " then it will be ordered list.  Okay.  So here it will come one, two, three.  You can do this one, two, three,  you can do ABC,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 865.36,
+            "end": 873.36,
+            "text": " you can do capital ABC,  you can do roman numbers,  you can do it with the help of CSS.  There are other ways to do it.  You can see here in this image"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 873.36,
+            "end": 879.36,
+            "text": " that if you write ali in ul,  then it came like this.  You can see in this image,  if you write ali in ul,  then it is one, two, three."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 879.36,
+            "end": 889.36,
+            "text": " This is an example of ordered list.  And this is an example of definition list.  Definition list comes in very little use.  It is previewed like this.  Here, first I put a heading,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 889.36,
+            "end": 899.36,
+            "text": " then I wrote dl.  dl means definition list.  After this dt and then dd.  So here the definition term is there.  And then the definition of its definition is there."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 899.36,
+            "end": 906.36,
+            "text": " So it comes like this.  And you can also change CSS.  It is very little used.  But you should know about it for interviews.  The interviewer asks"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 906.36,
+            "end": 912.36,
+            "text": " what is a definition list?  So this kind of code  is previewed like this.  I am also not showing it by writing  for the sake of time."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 912.36,
+            "end": 919.36,
+            "text": " But try it out.  Okay.  And here first of all  we will see the unordered list.  I have told you about the unordered list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 919.36,
+            "end": 927.36,
+            "text": " It is very simple and straightforward.  You can customize its bullet points  by using the type attribute.  For example, if I write type  equal to square here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 927.36,
+            "end": 934.36,
+            "text": " I will say here type is equal to  and let's say I write here square.  Okay.  So I wrote type is equal to square  in ul."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 934.36,
+            "end": 943.36,
+            "text": " So look, it has appeared like a square.  Similarly, I can circle  the type in ul.  I can square it.  I can do disc."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 943.36,
+            "end": 948.36,
+            "text": " Disc is by default.  That is, the ball that is seen  is seen by default.  Okay.  I can also square it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 948.36,
+            "end": 954.36,
+            "text": " I can also circle it.  Okay.  Along with that,  you can see any other list items  in the list items."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 954.36,
+            "end": 959.36,
+            "text": " You can add any other list items.  Now let's see the ordered list  with a little more precision.  In the ordered list,  if you write li here,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 959.36,
+            "end": 965.36,
+            "text": " it will come like this  one two three.  But you can use  type is equal to i.  When you use type is equal to i,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 965.36,
+            "end": 974.36,
+            "text": " you will get uppercase roman numbers.  If you type is equal to small i,  you will get lowercase roman numbers.  Type is equal to one is default.  You don't need to do this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 974.36,
+            "end": 980.36,
+            "text": " If you type small a,  you will get alphabetical.  And if you type capital a,  you will get uppercase alphabetical.  So let's do this once."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 980.36,
+            "end": 985.36,
+            "text": " So I will write here  that type is equal to.  I will do capital a.  You see,  VS Code is giving us"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 985.36,
+            "end": 993.36,
+            "text": " examples and suggestions.  And it becomes easy for us  to see the possible values of it.  So this is the benefit of VS Code.  And many people are using"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 993.36,
+            "end": 1000.36,
+            "text": " old editors which were used a long time ago.  If you know their correct plugins,  you have been set a lot in it,  then you can do it.  VS Code is modern."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1000.36,
+            "end": 1007.36,
+            "text": " Switch to VS Code.  Everyone uses VS Code.  You can see all the big developers  using VS Code.  If you want to do coding on mobile,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1007.36,
+            "end": 1013.36,
+            "text": " I recommend replit.  There is an app called replit.  And I would like to give a shoutout  to replit.com here.  Because I use it a lot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1013.36,
+            "end": 1020.36,
+            "text": " I think it's pretty good.  So you can use replit.com  on your mobile as well.  If your computer power  is not that much,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1020.36,
+            "end": 1027.3600000000001,
+            "text": " then you can use it.  You get templates in it.  We will cover it more in the coming videos.  But now I will stick to VS Code.  I hope you understood"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1027.3600000000001,
+            "end": 1032.3600000000001,
+            "text": " the ordered list,  unordered list,  and the definition list.  Now see, we have completed  5 videos in the"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1032.3600000000001,
+            "end": 1038.36,
+            "text": " Sigma Web Development series.  I want you to go to the first video  and put your comment  that how are you finding these codes.  I got 5 stars."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1038.36,
+            "end": 1044.36,
+            "text": " What is the initial review of this course?  You watched 5 videos.  According to that.  I know that my order  is a minute late."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1044.36,
+            "end": 1049.36,
+            "text": " But Swiggy Zomato Delivery  Director's  people who do this  don't comment  on YouTube much."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1049.36,
+            "end": 1054.36,
+            "text": " But still I want your comment  that you guys do it.  Comment below.  Tell me how is the course going.  Go to the first video."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1054.36,
+            "end": 1060.36,
+            "text": " And keep writing  Sigma batch OP in the comment.  You get a lot of motivation.  This way we will have  a two-way interaction."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1060.36,
+            "end": 1065.36,
+            "text": " If you guys keep commenting me,  I will keep watching.  I like it a lot.  It feels like a two-way interaction.  So I will give the source code"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1065.36,
+            "end": 1070.36,
+            "text": " in the description.  Access it.  Here is the playlist.  Access it.  Like the video."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1070.36,
+            "end": 1075.36,
+            "text": " Write Sigma batch OP in the comment.  And give your village land  in my name.  Thank you so much guys  for watching this video."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1075.36,
+            "end": 1100.36,
+            "text": " And I will see you  next time.  Music  Music"
+        }
+    ],
+    "text": " In this video, we will see how images are made, lists are made in HTML and tables are made. So like the video. I know very few people like videos on YouTube. But if you do, thanks to your support, I get the motivation to bring such free courses. So let's go to the computer screen starting the 5th video of the Sigma Web Development course. Let's roll the intro. So guys, I have come to my computer screen. As you can see, I want to tell you first that bookmark getup.com slash code with Harry. In fact, bookmark this repository so that you get all the code. Second thing, click here and bookmark the playlist. Click here and click on the star and click here to save. This playlist will be yours. Now the first thing I will tell you here is about the image. What is the image in HTML? So what we will do here is quickly make a folder. In the name of video 5, new folder. And here video 5. So you must know this. I will make it very fast by clicking on shift right and opening with code. Because I have already told you. But if you want you to not see this welcome page again and again, uncheck the show welcome page on startup here. And you will not see this again and again. But what are we doing? We will make index.html, zoom in by mouse wheeling a little control, toggle the screencast port so that you know which button I am pressing when and why. Now I will put an exclamation mark and bring the emmet abbreviation here. And here I will do view word wrap. You have to work hard. You can see here that your word wrap is closed. So what will happen here is that the horizontal scroll bar will not come. Now what I will do is write images here. First of all I will write images here. And what I will do here is that I will bring an image. Now you can bring the image from the internet. I will write here. Let's say we want to bring an image of a train. Okay, images of a train. Because we have driven a lot of trains in this course. So we will bring images of a train. Why will we bring any other image? I will do save images. And here in the Sigma web development course, in the folder of video number 5, there is a CMS file. In fact, I do one thing. I cancel it. I take its snip. Because it is a CMS extension. I go to PNG and take it. So I pressed Windows, Shift and S here. It is a shortcut for the snipping tool. If you don't know, then now you have come to know through this Sigma web development course that if you press Windows, Shift and S, then your snipping tool opens in Windows. Who did not know this in the comment section? Tell me honestly. Okay, now what we will do here? I did Windows, Shift and S. Then I got into talking. So here you click and save it here. Here is the floppy disk option of save. Click on it here. And go to downloads, go to the Sigma web development course, and save it in video 5. Image. Okay, saved in the name of image. Now there is an IMG tag in HTML. Now as soon as you put IMG, both SRC and Alt are its required attributes. In fact, it will work even if you do not write Alt. But it is recommended. I will tell you what happens with these two attributes. First of all, if you write in SRC, image.png You can see this image is here. So this image.png And I put train image in Alt. Okay? Now if I show it to you by previewing in the browser, then see how it looks. This is our page and this is the train image. What happened by doing this? Where did the Alt we wrote go? You can say. I will tell you where it went, which we put in Alt. So see the thing we put in Alt, we did not show it yet. Assume for some reason, the server cannot show you the image. Okay? Then what will happen? Assume I wrote image2 by mistake. Now there is no file named image2.png here. So what will be the error? What will happen? I'll show you what will happen. So here Alt will be displayed. And this kind of an error image will be displayed. Which will tell that, the image you have put, put it properly, you have done something wrong. The URL of the server you have given there is no image. Okay? Such things are shown like this. And Alt is visible there. So the user knows what is the purpose of this image. Okay? And now if I come back here, then you can put Alt in the image like this. What will happen if I don't put Alt? If I don't put Alt, then the Alt text that was coming, will not come. Nothing else will happen. So you don't want that when your server has an error, then the user sees this image. You want that the scenario should be made like this. The user should see your image like this. Train image is written here. See it like this. Okay? I hope you understood this. So the image is very straightforward. It has two more attributes, which are very important. One is width. Which is width in pixels. If I do 23, width is equal to, then you can see. In fact, I will correct the image first. I wrote image2 by mistake. Image.png is here. So here you can see, I have taken 23 pixels, which is very small. I will make it 230 pixels. You don't need to write px in this. When we write width in CSS, then we will see that we need to write px there. Here we just write width is equal to in double quotes. As you can see. Okay? So here if I bring it, then you see, that we have seen this small image. If I give its height too. I mean, I give its height too. I say if you keep its height 230, then its aspect ratio will also go down. So it will get a little stretched. Because it has made its width 230, and its height 230. As you can see. Now if you want its height to be 230, and its width to be automatically adjusted, then you just use the height attribute. Now remove the width one here. So its height will be 230 pixels, and as much as it can go in width, it will go. It will be automatically adjusted. Now see, it was automatically adjusted in width. And in height, it took this. Now what happens is that width and height can be adjusted through CSS. And we will see in the CSS section, why should we always set this width and height? We should always set one thing from width and height. Such that, when our page is loading, then our image inside the page, does not come suddenly on the page. I will tell you in the coming videos. But now you understand that these attributes of width and height, I have heard many people saying that they have been deprecated, they should not be used now. But I say they should be used for SEO purpose. Why should they do it? I will tell you in the coming videos, where I will tell you about Core Web Vitals and SEO. For now, you understand that width gives width to the image, height gives height to the image. If one of the two is applied, then the other one automatically gets set. And these values are in pixels, and you don't have to write px or pixel. You just have to write this number. And that's it. This is an attribute, height, and an src attribute, and an alt attribute. You can also use style attribute in this. In fact, you can use style attribute with almost all tags. So this was about the image. Now we will talk about tables in HTML. Table tag is very useful in HTML. I will tell you what happens with table tag. You get to see a table from table tag. Now I copy this table from here. And when I copy this table from here, then you will see that my page will look something like this. So this is the HTML table. Where is my preview page? Here is the name, Harry Age 100. Now if I put a lot of things here, let's say I put something like this. Let's say I put the name, and let's say I put the designation. Let's say I put the Harry's designation as programmer. And let's say I want to put more things. I will use Alt Shift Bottom Arrow. I will use Alt Shift Bottom Arrow. And let's say I want to write Favorite Language. And let's say I want to write JavaScript. And now you will see that this table will be made like this. Name, Destination, Favorite Language. So what is this? How does it work? I will tell you. So here you see that we used a table tag. Table tag has a TR tag. Which is a table row. What will come in this row? You will get to see this. Now if you want to use this as a table heading. You say that this is my table row. This row is this. In which name, destination, and your favorite language is written. What will come in this row? And what will happen? Here you can see that it will be a heading. So that's why I will use TH. TH means Table Heading. And we will write it only once. So in the first TR, we will write TH. Once we put the heading on top, then we will put the data after this. So we will put TD in the table row. Which stands for Table Data. And here all the TRs you put in this kind of rows, what will happen? Your rows will keep adding. So here, let's say I write SAM. And this is also a programmer. And let's say this is Java, its favorite language. So these rows will keep adding under the table. You can see here that these rows are adding, and are being added. In CSS, we will see how it can be given a border. It can be styled. But this is how it looks by default. And yes, I know this is ugly. But you guys just understand that the table works like this. Now there are row span and call span attributes. Now you see here that the meaning of row span is how many rows will be spanned by your TD. For example, let's say I write here. I want SAM and programmer. Earlier, they were taking one cell. SAM was taking one cell. Programmer was taking one cell. I want to write SAM in two cells. So I don't want to write programmer. I just want to write SAM. And I want to write here that call span is equal to 2. So call span is equal to 2 means that SAM will now take the place of two columns. What does it mean? SAM will now take the place of two columns. That is, SAM will look like this. I'll show you. Something like this. So it took the place of this whole column. So the call span means how many columns will be surrounded. By default, only one column will be surrounded. One cell. But sometimes one cell will surround two columns. To demonstrate this, I explain to you from Excel. In Excel, you understand that this is a table of our HTML. Sometimes I would like to span two columns, one data. So here we use the merge cell. And let's say I write SAM here. In HTML, this is done by using call span. Sometimes we also want to merge vertically. Let's say I want to merge these two cells. There we use row span. And with whom will we use row span? We will use row span with TD, obviously. So with TD, we were using call span and row span. If we use row span, it will span two rows like this. So I hope you understood this thing. And when we make tables, projects in HTML, then you will understand better. But I'll show you the row span here quickly. What happens? So if I write here, row span is equal to 2. And after this, I write another TR here. So you will see that my table is looking like this. Now to explain it better, I will put a CSS style here. What will I do here? I will add a style sheet. And I am going to name this style sheet style.css. So in style.css, and you don't need to understand CSS now. I will tell you already. I will write border 2px solid black in TD. And I will tell you all this how it works. But for now, you understand that I have put this to explain to you. So I said that this row will have Harry, programmer and JavaScript. Then I said that this Sam, what will be its row span? Where did I give 2 rows span? First I said that my Java will have 2 rows span. So how many rows will Java take? Obviously 2 rows. Okay? So here Java will take 2 rows. So here you can see that Java has taken 2 rows. So when Java has taken 2 rows, it means that I don't want to write Java in the next one. Because its row has already been filled. So I won't write Java in the next one. Okay? So you see, I won't write Java here. I have given its row span 2. I have given its row span 2. So what happened by doing this? You can see that this was Harry, programmer and JavaScript. Then I said that this Sam, its row span is 2. That means it will take 2 columns. This Sam will also take 2 columns. And this Java will take 2 rows. So you can see that exactly the same thing happened here. It took 2 rows. It took 2 columns. So in this way, the row span and the row span can be used in HTML. In the HTML table, we can also add captions. And to add captions, we can use a caption tag like this. So I will show you that if we use the caption in the table, student details, or I say employee details, then your page will look something like this. You can see here that the caption of employee details will be added here. Now it can also be changed with CSS. Its font, its font size. But for now, by default, it looks something like this. The caption comes up. You will see employee details like this. Along with that, you can also give header and footer. You can give T head and T foot here. Like if I put some content in T head and T foot here. Something like this. If I put the header here and if I put the footer here, then you will get to see T head and T foot in some way. You see, the header has come here, the footer has come here. Now I will tell you about another tag whose name is br tag, which adds line break. So after the image, a line break will come here. You can see everything has come down. So this is the header. And after this, I will obviously add the footer below. I will not add it here. So I will add it after my entire table at the end. So this is my table footer. Now I can change it with CSS. Now here I will give the content of my header and footer in the same way. So I can group it like this with T head and T foot. So what will be the header of my table? This is what I have written here. I can group it. I can put it in T head. Along with that, the content inside the table will come inside the T body. So what will come inside the T body? Something like this, my table content will come. As you can see. And after this, if I write T foot here and I want to add some data at the end. So I will add another TR. As you can see, I will right click and document it. If I document it, it will be a better format. Assume that I want to put this kind of TR and I want to group it in T foot. So this is just a way to group. That is, I have put it in T foot. Some TRs, I have put it in T body, which is my main body. And I have put it in T head. Which was my table header. And obviously nothing will change. I have just grouped it. Look here, I do one thing, I write footer here. So that you know that it is a footer. I write foot here. And you can see here that the last row is foot. Now what is the point of doing this? We have just done grouping so that we can target beyond CSS. So you will use this very little. But you can do grouping like this. Your whole table, head content will come here, foot content will come here. And body content, in fact, comes in between head and foot. But you can write it here in any way. But ideally, head, body and then foot comes after that. Okay. I hope you understood this. So that's all about HTML tables. You don't need to know more than this. And now we will talk about list here. List is very important in HTML. Because we will use list a lot. There are three types of list in HTML. One is ordered list, one is unordered list and one is definition list. The most used are unordered and ordered list. First, let's look at unordered list. Whenever we want that we have unordered data. Like I write ul here. So as soon as I write ul here, it means that unordered list. I can write ali in it. And I can write harry. And after that I can write rohan. Okay. And after that I can write shubham. Okay. So when I write harry rohan shubham here, then when I do ul, it will come like this. This is unordered list. Look, harry rohan shubham came here. There is no order for them. One, two, three, four didn't come in this. But if I want it to be ordered, then I can write this thing with the help of ul. So if I make its opening closing tag ul and keep the rest the same, then it will be ordered list. Okay. So here it will come one, two, three. You can do this one, two, three, you can do ABC, you can do capital ABC, you can do roman numbers, you can do it with the help of CSS. There are other ways to do it. You can see here in this image that if you write ali in ul, then it came like this. You can see in this image, if you write ali in ul, then it is one, two, three. This is an example of ordered list. And this is an example of definition list. Definition list comes in very little use. It is previewed like this. Here, first I put a heading, then I wrote dl. dl means definition list. After this dt and then dd. So here the definition term is there. And then the definition of its definition is there. So it comes like this. And you can also change CSS. It is very little used. But you should know about it for interviews. The interviewer asks what is a definition list? So this kind of code is previewed like this. I am also not showing it by writing for the sake of time. But try it out. Okay. And here first of all we will see the unordered list. I have told you about the unordered list. It is very simple and straightforward. You can customize its bullet points by using the type attribute. For example, if I write type equal to square here. I will say here type is equal to and let's say I write here square. Okay. So I wrote type is equal to square in ul. So look, it has appeared like a square. Similarly, I can circle the type in ul. I can square it. I can do disc. Disc is by default. That is, the ball that is seen is seen by default. Okay. I can also square it. I can also circle it. Okay. Along with that, you can see any other list items in the list items. You can add any other list items. Now let's see the ordered list with a little more precision. In the ordered list, if you write li here, it will come like this one two three. But you can use type is equal to i. When you use type is equal to i, you will get uppercase roman numbers. If you type is equal to small i, you will get lowercase roman numbers. Type is equal to one is default. You don't need to do this. If you type small a, you will get alphabetical. And if you type capital a, you will get uppercase alphabetical. So let's do this once. So I will write here that type is equal to. I will do capital a. You see, VS Code is giving us examples and suggestions. And it becomes easy for us to see the possible values of it. So this is the benefit of VS Code. And many people are using old editors which were used a long time ago. If you know their correct plugins, you have been set a lot in it, then you can do it. VS Code is modern. Switch to VS Code. Everyone uses VS Code. You can see all the big developers using VS Code. If you want to do coding on mobile, I recommend replit. There is an app called replit. And I would like to give a shoutout to replit.com here. Because I use it a lot. I think it's pretty good. So you can use replit.com on your mobile as well. If your computer power is not that much, then you can use it. You get templates in it. We will cover it more in the coming videos. But now I will stick to VS Code. I hope you understood the ordered list, unordered list, and the definition list. Now see, we have completed 5 videos in the Sigma Web Development series. I want you to go to the first video and put your comment that how are you finding these codes. I got 5 stars. What is the initial review of this course? You watched 5 videos. According to that. I know that my order is a minute late. But Swiggy Zomato Delivery Director's people who do this don't comment on YouTube much. But still I want your comment that you guys do it. Comment below. Tell me how is the course going. Go to the first video. And keep writing Sigma batch OP in the comment. You get a lot of motivation. This way we will have a two-way interaction. If you guys keep commenting me, I will keep watching. I like it a lot. It feels like a two-way interaction. So I will give the source code in the description. Access it. Here is the playlist. Access it. Like the video. Write Sigma batch OP in the comment. And give your village land in my name. Thank you so much guys for watching this video. And I will see you next time. Music Music"
+}

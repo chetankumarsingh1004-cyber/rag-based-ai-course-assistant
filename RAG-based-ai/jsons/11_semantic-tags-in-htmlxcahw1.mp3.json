@@ -1,0 +1,2112 @@
+{
+    "chunks": [
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 0.0,
+            "end": 3.68,
+            "text": " What's up guys, you are in the 11th video of the Sigma Web Development course."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 3.68,
+            "end": 5.68,
+            "text": " We have completed 10 videos."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 5.68,
+            "end": 8.32,
+            "text": " So one like is enough for the consistency of all of us."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 8.32,
+            "end": 10.96,
+            "text": " In today's video, we will see about Semantic Tags."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 10.96,
+            "end": 12.88,
+            "text": " Because they are very important for SEO."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 12.88,
+            "end": 15.44,
+            "text": " And to understand the structure of the overall website,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 15.44,
+            "end": 18.400000000000002,
+            "text": " search engines are very happy to see this structure."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 18.400000000000002,
+            "end": 22.72,
+            "text": " That is, overall SEO of your website is going to be very good if you use these tags."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 22.72,
+            "end": 24.8,
+            "text": " What are these tags? Why are these tags?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 24.8,
+            "end": 26.16,
+            "text": " How to use them?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 26.16,
+            "end": 28.16,
+            "text": " What is the benefit? We will see in this video."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 28.16,
+            "end": 29.68,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 29.759999999999998,
+            "end": 31.759999999999998,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 31.759999999999998,
+            "end": 40.24,
+            "text": " Intro"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 40.24,
+            "end": 43.44,
+            "text": " So guys, I would like to tell you what are Semantic Tags?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 43.44,
+            "end": 46.96,
+            "text": " Here you can see that I have made a folder named Video 11."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 46.96,
+            "end": 51.44,
+            "text": " And here I have set the title by putting a boilerplate template of an index."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 51.44,
+            "end": 55.68,
+            "text": " By putting an H1, I am going to set this image and preview it here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 55.76,
+            "end": 56.56,
+            "text": " So this is the image."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 56.56,
+            "end": 59.76,
+            "text": " To explain a little, I will tell you what are Semantic Tags?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 59.76,
+            "end": 63.12,
+            "text": " Semantic Tags are for browsers and web crawlers"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 63.12,
+            "end": 65.76,
+            "text": " who want to understand your website properly."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 65.76,
+            "end": 69.2,
+            "text": " They tell them what is the content of your website?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 69.2,
+            "end": 72.0,
+            "text": " And what is the purpose of which place and which tag?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 72.0,
+            "end": 76.0,
+            "text": " If you don't use Semantic Tags in HTML,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 76.0,
+            "end": 78.0,
+            "text": " then your work will be done."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 78.0,
+            "end": 81.76,
+            "text": " It's not like if you don't use Semantic Tags,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 81.76,
+            "end": 84.24000000000001,
+            "text": " then your website won't look good."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 84.32,
+            "end": 86.32,
+            "text": " You can do a good design."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 86.32,
+            "end": 90.8,
+            "text": " But we want to explain to Google and Bing search engines"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 90.8,
+            "end": 92.8,
+            "text": " about our website."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 92.8,
+            "end": 95.67999999999999,
+            "text": " And if we explain them about our website,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 95.67999999999999,
+            "end": 97.67999999999999,
+            "text": " then they will be able to understand our website."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 97.67999999999999,
+            "end": 101.36,
+            "text": " And they will rank our website on Google, Bing,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 101.36,
+            "end": 102.96,
+            "text": " and respective search engines."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 102.96,
+            "end": 105.67999999999999,
+            "text": " And we want the crawlers to understand our website."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 105.67999999999999,
+            "end": 108.88,
+            "text": " And we want whoever wants to understand our website,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 108.88,
+            "end": 110.08,
+            "text": " to understand it properly."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 110.08,
+            "end": 111.44,
+            "text": " That's why there are some special tags."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 111.44,
+            "end": 115.2,
+            "text": " Like header, nav, main, article, figure."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 115.2,
+            "end": 118.08,
+            "text": " All these are special tags in HTML"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 118.08,
+            "end": 121.44,
+            "text": " which help you to structure your website."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 121.44,
+            "end": 122.96,
+            "text": " Now if there is something in the header,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 122.96,
+            "end": 124.48,
+            "text": " then I know that it is a header."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 124.48,
+            "end": 125.6,
+            "text": " That is, it is at the top."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 125.6,
+            "end": 126.72,
+            "text": " If there is something in the footer,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 126.72,
+            "end": 129.28,
+            "text": " then I will understand that the website has started ending from here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 129.28,
+            "end": 130.8,
+            "text": " This footer started here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 130.8,
+            "end": 132.4,
+            "text": " This footer could also be div."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 132.4,
+            "end": 135.2,
+            "text": " But no, if I am using Semantic HTML,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 135.2,
+            "end": 137.36,
+            "text": " then I will use the footer tag."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 137.36,
+            "end": 140.72,
+            "text": " Along with that, where I am in the span tag,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 140.72,
+            "end": 142.72,
+            "text": " I was making my navigation bar."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 142.72,
+            "end": 145.52,
+            "text": " This time I will not make my navigation bar in the span tag."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 145.52,
+            "end": 148.16,
+            "text": " I will make my navigation bar in the nav tag."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 148.16,
+            "end": 150.07999999999998,
+            "text": " So these kinds of differences"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 150.07999999999998,
+            "end": 153.04,
+            "text": " explain our search engines very well"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 153.04,
+            "end": 154.8,
+            "text": " about what our website is about."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 154.8,
+            "end": 155.36,
+            "text": " Okay."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 155.36,
+            "end": 159.76,
+            "text": " So I will show you some examples of semantic tags here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 159.76,
+            "end": 162.64,
+            "text": " And I hope you have understood what semantic tags are."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 162.64,
+            "end": 165.04,
+            "text": " Now look, there are download folders like our computer."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 165.04,
+            "end": 167.6,
+            "text": " Many of you must have a download folder"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 167.6,
+            "end": 170.32,
+            "text": " that I don't know, I have come to the file of the whole world."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 170.4,
+            "end": 172.32,
+            "text": " 90% of the files of your computer"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 172.32,
+            "end": 174.64,
+            "text": " are in the download folder of many people."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 174.64,
+            "end": 176.07999999999998,
+            "text": " But we should not do this."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 176.07999999999998,
+            "end": 178.07999999999998,
+            "text": " Some people go to such an extent"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 178.07999999999998,
+            "end": 180.07999999999998,
+            "text": " that they start spreading files in their local disk C,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 180.07999999999998,
+            "end": 183.12,
+            "text": " in the windows folder."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 183.12,
+            "end": 187.28,
+            "text": " And some people keep files in system 32 too, friends."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 187.28,
+            "end": 191.84,
+            "text": " So if you spread your files in your entire computer,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 191.84,
+            "end": 194.16,
+            "text": " then definitely it is not arranged in one way."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 194.16,
+            "end": 196.16,
+            "text": " But if you arrange it in folders,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 196.16,
+            "end": 199.6,
+            "text": " that you have this file in one folder."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 199.6,
+            "end": 202.56,
+            "text": " If you want to keep a secret file in a folder,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 202.56,
+            "end": 204.0,
+            "text": " you put secret files."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 204.0,
+            "end": 206.96,
+            "text": " You can make a folder called do not open disk."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 206.96,
+            "end": 209.2,
+            "text": " If you can put some of your files in it,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 209.2,
+            "end": 211.2,
+            "text": " then it will be arranged in one way."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 211.2,
+            "end": 212.56,
+            "text": " You have arranged images in one way,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 212.56,
+            "end": 215.12,
+            "text": " you have arranged videos in one way,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 215.12,
+            "end": 217.76,
+            "text": " and let us say you have arranged e-books in one way."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 217.76,
+            "end": 219.76,
+            "text": " So whenever you go to find it, you will get it."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 219.76,
+            "end": 222.88,
+            "text": " So it will be much better for you to understand"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 222.88,
+            "end": 224.64,
+            "text": " that folder structure instead of"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 224.64,
+            "end": 227.68,
+            "text": " if you are spreading your files throughout the computer."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 227.76000000000002,
+            "end": 229.6,
+            "text": " You definitely don't want to spread your files"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 229.6,
+            "end": 231.6,
+            "text": " throughout the computer."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 231.6,
+            "end": 233.6,
+            "text": " So I hope you understood this thing"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 233.6,
+            "end": 235.6,
+            "text": " that why we use semantic tags."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 235.6,
+            "end": 237.6,
+            "text": " It is very good for our SEO."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 237.6,
+            "end": 240.0,
+            "text": " So SEO is a word, I have not used it yet."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 240.0,
+            "end": 243.84,
+            "text": " But SEO, a very important part of search engine optimization"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 243.84,
+            "end": 245.44,
+            "text": " is to use semantic tags."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 245.44,
+            "end": 246.32,
+            "text": " So what happens?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 246.32,
+            "end": 248.88,
+            "text": " Basically, I make your website the way you make it."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 248.88,
+            "end": 250.88,
+            "text": " You just use some special tags."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 250.88,
+            "end": 253.76000000000002,
+            "text": " For example, let us say I am making this website."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 253.76000000000002,
+            "end": 254.72,
+            "text": " What will I do now?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 254.72,
+            "end": 256.96000000000004,
+            "text": " I will comment this image here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 256.96,
+            "end": 259.52,
+            "text": " I will not comment this semantic tag."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 259.52,
+            "end": 261.91999999999996,
+            "text": " What I will do here is I will make a navbar."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 261.91999999999996,
+            "end": 262.96,
+            "text": " So what will I do?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 262.96,
+            "end": 264.96,
+            "text": " First of all, I will say that this is my website header."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 264.96,
+            "end": 266.32,
+            "text": " I have used a header tag."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 266.32,
+            "end": 267.68,
+            "text": " I will make a nav in it."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 267.68,
+            "end": 270.71999999999997,
+            "text": " In this, I will make an unordered list."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 270.71999999999997,
+            "end": 272.71999999999997,
+            "text": " I will make an li in it."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 272.71999999999997,
+            "end": 274.24,
+            "text": " And I will write home here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 274.24,
+            "end": 277.28,
+            "text": " And after this, let us say I am writing a lot like this."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 277.28,
+            "end": 279.59999999999997,
+            "text": " And this is my header like this."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 279.59999999999997,
+            "end": 281.76,
+            "text": " So anyone who comes to my website will understand"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 281.76,
+            "end": 283.03999999999996,
+            "text": " that this is my header."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 283.03999999999996,
+            "end": 285.84,
+            "text": " Home, about, contact, whatever I want to write,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 285.84,
+            "end": 287.11999999999995,
+            "text": " I can write it here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 287.11999999999995,
+            "end": 288.47999999999996,
+            "text": " So this is my header."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 288.47999999999996,
+            "end": 289.35999999999996,
+            "text": " This is my navbar."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 289.35999999999996,
+            "end": 292.79999999999995,
+            "text": " This is clearly visible because I have used header and nav tags."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 292.79999999999995,
+            "end": 294.32,
+            "text": " So I write about here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 294.32,
+            "end": 296.0,
+            "text": " And I write contact here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 296.0,
+            "end": 296.71999999999997,
+            "text": " Okay."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 296.71999999999997,
+            "end": 297.84,
+            "text": " So I wrote home here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 297.84,
+            "end": 298.71999999999997,
+            "text": " I wrote about here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 298.71999999999997,
+            "end": 299.84,
+            "text": " And I wrote contact here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 299.84,
+            "end": 300.47999999999996,
+            "text": " Okay."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 300.47999999999996,
+            "end": 302.47999999999996,
+            "text": " So I hope you understood this thing."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 302.47999999999996,
+            "end": 304.0,
+            "text": " Now if I want a footer,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 304.0,
+            "end": 305.28,
+            "text": " let us say I want to make a footer."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 305.28,
+            "end": 307.59999999999997,
+            "text": " Here my main content will come after the header."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 307.59999999999997,
+            "end": 309.59999999999997,
+            "text": " So I will use the main tag."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 309.59999999999997,
+            "end": 311.12,
+            "text": " And after this, my footer,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 311.84000000000003,
+            "end": 315.76,
+            "text": " in footer, let us say I write copyright CWH."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 315.76,
+            "end": 320.08,
+            "text": " And I write here all rights reserved."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 320.08,
+            "end": 320.72,
+            "text": " Okay."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 320.72,
+            "end": 322.0,
+            "text": " I can write like this."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 322.0,
+            "end": 325.04,
+            "text": " So here see copyright, all rights reserved,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 325.04,
+            "end": 326.24,
+            "text": " I wrote all this here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 326.24,
+            "end": 327.2,
+            "text": " Did I,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 327.2,
+            "end": 328.24,
+            "text": " this,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 328.24,
+            "end": 328.72,
+            "text": " yes."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 328.72,
+            "end": 330.32,
+            "text": " So what I will do is I will cut this."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 330.32,
+            "end": 331.44,
+            "text": " I will put this in the main."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 331.44,
+            "end": 332.56,
+            "text": " This is my main content."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 332.56,
+            "end": 334.0,
+            "text": " So first my header will come,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 334.0,
+            "end": 334.8,
+            "text": " then main content will come,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 334.8,
+            "end": 335.44,
+            "text": " then footer will come."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 335.44,
+            "end": 336.72,
+            "text": " As you can see here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 336.72,
+            "end": 337.6,
+            "text": " And here also you see,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 337.6,
+            "end": 338.48,
+            "text": " here is this header,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 338.48,
+            "end": 339.52,
+            "text": " this is my main content,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 339.52,
+            "end": 340.24,
+            "text": " this is footer."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 340.32,
+            "end": 341.92,
+            "text": " So what I did in one way is,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 341.92,
+            "end": 342.64,
+            "text": " I arranged it."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 342.64,
+            "end": 344.8,
+            "text": " In a way, the way you arrange your files,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 344.8,
+            "end": 346.0,
+            "text": " in different folders,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 346.0,
+            "end": 349.04,
+            "text": " I arranged my HTML tags here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 349.04,
+            "end": 350.64,
+            "text": " So we understood about the header tag,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 350.64,
+            "end": 353.2,
+            "text": " that it is used to represent the top section of a web page,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 353.2,
+            "end": 354.0,
+            "text": " which is the header."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 354.0,
+            "end": 355.12,
+            "text": " Then after this, we put nav,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 355.12,
+            "end": 357.12,
+            "text": " which is in the navigation menu on our page,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 357.12,
+            "end": 359.2,
+            "text": " so we will put that in the nav tag, ideally."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 359.2,
+            "end": 363.04,
+            "text": " Article indicates a self-containing piece of content,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 363.04,
+            "end": 364.56,
+            "text": " such as blog post or news article."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 364.56,
+            "end": 368.24,
+            "text": " If you put a particular self-contained piece of content,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 368.24,
+            "end": 369.36,
+            "text": " then put it in the article tag."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 369.36,
+            "end": 372.16,
+            "text": " Section represents a thematic grouping."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 372.16,
+            "end": 375.36,
+            "text": " Suppose one section is talking about one thing on your page,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 375.36,
+            "end": 377.36,
+            "text": " then the other section will talk about something else."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 377.36,
+            "end": 378.8,
+            "text": " Aside, aside means,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 378.8,
+            "end": 380.24,
+            "text": " if anything is lying on the side,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 380.24,
+            "end": 381.84000000000003,
+            "text": " then it is used as an aside tag."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 381.84000000000003,
+            "end": 382.72,
+            "text": " Here see,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 382.72,
+            "end": 384.64,
+            "text": " typically used for sidebars or content"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 384.64,
+            "end": 387.28000000000003,
+            "text": " that is tangentially related to the main content."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 387.28000000000003,
+            "end": 389.2,
+            "text": " Like what you can do on the aside tag,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 389.2,
+            "end": 391.2,
+            "text": " that you have to put a side note,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 391.2,
+            "end": 392.24,
+            "text": " you have to put about the author,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 392.24,
+            "end": 393.36,
+            "text": " you must have seen many blogs,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 393.36,
+            "end": 395.12,
+            "text": " in which side is also written about the author."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 395.12,
+            "end": 397.52000000000004,
+            "text": " So you can put such things in the aside tag."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 397.59999999999997,
+            "end": 399.52,
+            "text": " Then after this we have the footer tag,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 399.52,
+            "end": 400.79999999999995,
+            "text": " I told you about it,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 400.79999999999995,
+            "end": 403.28,
+            "text": " if you want to put copyright information,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 403.28,
+            "end": 406.88,
+            "text": " or if you want to put some important links of the website,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 406.88,
+            "end": 408.47999999999996,
+            "text": " then you can put that in the footer."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 408.47999999999996,
+            "end": 410.47999999999996,
+            "text": " Then after this, figure and fig caption."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 410.47999999999996,
+            "end": 412.15999999999997,
+            "text": " What is figure and fig caption?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 412.15999999999997,
+            "end": 414.0,
+            "text": " Whenever you want to use images, diagrams, charts,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 414.0,
+            "end": 415.28,
+            "text": " all these things,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 415.28,
+            "end": 417.52,
+            "text": " then you can use figure and fig caption."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 417.52,
+            "end": 419.12,
+            "text": " In the main, the main content area,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 419.12,
+            "end": 421.44,
+            "text": " like the main content area of our page was this,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 421.44,
+            "end": 423.2,
+            "text": " we put it in the main tag."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 423.2,
+            "end": 424.47999999999996,
+            "text": " Then there is also a time tag,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 424.47999999999996,
+            "end": 426.79999999999995,
+            "text": " used to represent time-related information."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 426.8,
+            "end": 428.40000000000003,
+            "text": " So you can use the time tag,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 428.40000000000003,
+            "end": 431.12,
+            "text": " you can put date, time or anything in it."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 431.12,
+            "end": 434.0,
+            "text": " Okay, so I hope you understood this thing now."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 434.0,
+            "end": 437.92,
+            "text": " Okay, so these are used to enhance SEO,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 437.92,
+            "end": 440.40000000000003,
+            "text": " are used to improve accessibility,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 440.40000000000003,
+            "end": 442.48,
+            "text": " and if browsers want to take a decision"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 442.48,
+            "end": 443.6,
+            "text": " about any of our pages,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 443.6,
+            "end": 444.8,
+            "text": " let's say there is a browser,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 444.8,
+            "end": 446.40000000000003,
+            "text": " it has a new feature,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 446.40000000000003,
+            "end": 448.88,
+            "text": " that it will read our content aloud."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 448.88,
+            "end": 450.24,
+            "text": " Okay, like there is a feature in Edge."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 450.24,
+            "end": 452.16,
+            "text": " So the browser can decide that"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 452.16,
+            "end": 453.92,
+            "text": " I am only reading the main content aloud."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 453.92,
+            "end": 454.48,
+            "text": " Now think about it,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 454.48,
+            "end": 455.92,
+            "text": " if someone has to read this page aloud,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 455.92,
+            "end": 457.12,
+            "text": " then how will he read aloud?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 457.12,
+            "end": 459.04,
+            "text": " Code with Harry, Home, Courses, Tutorial,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 459.04,
+            "end": 462.08000000000004,
+            "text": " you don't want to read aloud like this."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 462.08000000000004,
+            "end": 463.6,
+            "text": " You want the main content to be read,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 463.6,
+            "end": 465.44,
+            "text": " HTML, Semantic Tags,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 465.44,
+            "end": 468.48,
+            "text": " HTML5 Introduce, Arrange, Semantic Tags, etc."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 468.48,
+            "end": 471.04,
+            "text": " The first versions of our HTML,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 471.04,
+            "end": 472.48,
+            "text": " they did not have semantic tags."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 472.48,
+            "end": 475.6,
+            "text": " Semantic tags were introduced from HTML5."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 475.6,
+            "end": 478.64,
+            "text": " And the most important reason to introduce"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 478.64,
+            "end": 480.40000000000003,
+            "text": " semantic tags in HTML5 is"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 480.40000000000003,
+            "end": 482.16,
+            "text": " to arrange things."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 482.16,
+            "end": 483.68,
+            "text": " So that the browsers,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 483.68,
+            "end": 485.52000000000004,
+            "text": " or whatever content is being parsed,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 485.59999999999997,
+            "end": 487.76,
+            "text": " whoever is looking at the code of our content,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 487.76,
+            "end": 489.52,
+            "text": " whether it is a browser, crawler,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 489.52,
+            "end": 491.84,
+            "text": " Google, Bing, search engines,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 491.84,
+            "end": 493.59999999999997,
+            "text": " or anyone wants to generate a preview,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 493.59999999999997,
+            "end": 494.96,
+            "text": " like you put a URL on Twitter,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 494.96,
+            "end": 496.56,
+            "text": " so it wants to generate a preview."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 496.56,
+            "end": 498.08,
+            "text": " If there are such things,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 498.08,
+            "end": 501.03999999999996,
+            "text": " then you will want your content"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 501.03999999999996,
+            "end": 502.79999999999995,
+            "text": " to be understood properly."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 502.79999999999995,
+            "end": 504.24,
+            "text": " Okay, so if you want your content"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 504.24,
+            "end": 505.91999999999996,
+            "text": " to be understood properly,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 505.91999999999996,
+            "end": 508.08,
+            "text": " then you will use semantic tags."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 508.08,
+            "end": 510.0,
+            "text": " Here this image is explaining very well"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 510.0,
+            "end": 512.88,
+            "text": " that if you write HTML without semantic tags,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 512.88,
+            "end": 514.96,
+            "text": " then you will write semantic tags like this."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 514.96,
+            "end": 516.5600000000001,
+            "text": " This image you are seeing,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 516.5600000000001,
+            "end": 518.72,
+            "text": " this is a header, this is a nav, this is a side."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 518.72,
+            "end": 520.72,
+            "text": " How to throw one thing aside,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 520.72,
+            "end": 522.4000000000001,
+            "text": " we will do all this with CSS."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 522.4000000000001,
+            "end": 523.6,
+            "text": " Don't be confused,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 523.6,
+            "end": 525.2,
+            "text": " this is not used for styling."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 525.2,
+            "end": 526.48,
+            "text": " Because many people get confused"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 526.48,
+            "end": 527.9200000000001,
+            "text": " that it is not that aside tag"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 527.9200000000001,
+            "end": 529.84,
+            "text": " is used to assign things."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 529.84,
+            "end": 531.44,
+            "text": " No, it is not at all."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 531.44,
+            "end": 534.5600000000001,
+            "text": " You will have to style things with CSS."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 534.5600000000001,
+            "end": 536.64,
+            "text": " But here your content"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 536.64,
+            "end": 538.32,
+            "text": " can be understood properly,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 538.32,
+            "end": 539.6,
+            "text": " can be described,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 539.6,
+            "end": 540.5600000000001,
+            "text": " which is the main content,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 540.5600000000001,
+            "end": 541.6,
+            "text": " which is the header or footer."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 541.6,
+            "end": 543.44,
+            "text": " That's why semantic tags are made."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 543.5200000000001,
+            "end": 545.2,
+            "text": " So semantic tags do not do any magic."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 545.2,
+            "end": 546.4000000000001,
+            "text": " Semantic tags are made"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 546.4000000000001,
+            "end": 548.0,
+            "text": " only for accessibility"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 548.0,
+            "end": 549.2800000000001,
+            "text": " and to understand your page."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 549.2800000000001,
+            "end": 550.48,
+            "text": " Now here are some examples"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 550.48,
+            "end": 551.7600000000001,
+            "text": " that you can see."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 551.7600000000001,
+            "end": 554.32,
+            "text": " I have given the example of header and footer tag."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 554.32,
+            "end": 555.7600000000001,
+            "text": " What will happen inside the header?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 555.7600000000001,
+            "end": 557.84,
+            "text": " Here you see that you will ideally put"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 557.84,
+            "end": 559.44,
+            "text": " your navigation bar inside the header"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 559.44,
+            "end": 561.7600000000001,
+            "text": " and then style it with CSS."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 561.7600000000001,
+            "end": 564.5600000000001,
+            "text": " I will show you a very quick styling."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 564.5600000000001,
+            "end": 566.24,
+            "text": " Obviously, we will talk about styling later."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 566.24,
+            "end": 568.08,
+            "text": " But many people must be wondering"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 568.08,
+            "end": 570.5600000000001,
+            "text": " that how will this navigation bar be horizontal?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 570.5600000000001,
+            "end": 572.6400000000001,
+            "text": " So if you want to make the navigation bar horizontal,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 572.64,
+            "end": 574.4,
+            "text": " then I will write some CSS here."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 574.4,
+            "end": 575.6,
+            "text": " And I will tell you all this"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 575.6,
+            "end": 577.52,
+            "text": " that why does CSS work here?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 577.52,
+            "end": 579.12,
+            "text": " So you see, I have flexed the display,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 579.12,
+            "end": 580.48,
+            "text": " so it happened like this."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 580.48,
+            "end": 582.48,
+            "text": " So a lot is going to happen in the coming videos."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 582.48,
+            "end": 584.3199999999999,
+            "text": " So don't worry at all about this thing"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 584.3199999999999,
+            "end": 586.16,
+            "text": " that we didn't do this, we didn't do that."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 586.16,
+            "end": 588.0,
+            "text": " I will tell you everything."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 588.0,
+            "end": 590.4,
+            "text": " And what does this CSS I wrote here mean?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 590.4,
+            "end": 592.48,
+            "text": " Why did I inspect and write CSS?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 592.48,
+            "end": 593.36,
+            "text": " I will tell you about this too."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 593.36,
+            "end": 594.4,
+            "text": " I will reload, it went."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 594.4,
+            "end": 595.12,
+            "text": " Why did it go?"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 595.12,
+            "end": 597.12,
+            "text": " We are going to see all this in the CSS section."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 597.12,
+            "end": 598.88,
+            "text": " If you have not accessed this playlist yet,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 598.88,
+            "end": 599.52,
+            "text": " then do it."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 599.52,
+            "end": 600.96,
+            "text": " Bookmark the accesses."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 601.0400000000001,
+            "end": 602.72,
+            "text": " Click here and save it."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 602.72,
+            "end": 604.96,
+            "text": " And I am uploading all the code."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 604.96,
+            "end": 607.36,
+            "text": " So as you move forward in the videos,"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 607.36,
+            "end": 609.6,
+            "text": " you will get all the code here video-wise."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 609.6,
+            "end": 611.36,
+            "text": " Do start this repository"
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 611.36,
+            "end": 612.88,
+            "text": " if you have not done it yet."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 612.88,
+            "end": 614.64,
+            "text": " And also like the video."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 614.64,
+            "end": 616.8000000000001,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "11",
+            "title": "semantic-tags-in-htmlxcahw1",
+            "start": 616.8000000000001,
+            "end": 619.2800000000001,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " What's up guys, you are in the 11th video of the Sigma Web Development course. We have completed 10 videos. So one like is enough for the consistency of all of us. In today's video, we will see about Semantic Tags. Because they are very important for SEO. And to understand the structure of the overall website, search engines are very happy to see this structure. That is, overall SEO of your website is going to be very good if you use these tags. What are these tags? Why are these tags? How to use them? What is the benefit? We will see in this video. Let's go to the computer screen. Let's roll the intro. Intro So guys, I would like to tell you what are Semantic Tags? Here you can see that I have made a folder named Video 11. And here I have set the title by putting a boilerplate template of an index. By putting an H1, I am going to set this image and preview it here. So this is the image. To explain a little, I will tell you what are Semantic Tags? Semantic Tags are for browsers and web crawlers who want to understand your website properly. They tell them what is the content of your website? And what is the purpose of which place and which tag? If you don't use Semantic Tags in HTML, then your work will be done. It's not like if you don't use Semantic Tags, then your website won't look good. You can do a good design. But we want to explain to Google and Bing search engines about our website. And if we explain them about our website, then they will be able to understand our website. And they will rank our website on Google, Bing, and respective search engines. And we want the crawlers to understand our website. And we want whoever wants to understand our website, to understand it properly. That's why there are some special tags. Like header, nav, main, article, figure. All these are special tags in HTML which help you to structure your website. Now if there is something in the header, then I know that it is a header. That is, it is at the top. If there is something in the footer, then I will understand that the website has started ending from here. This footer started here. This footer could also be div. But no, if I am using Semantic HTML, then I will use the footer tag. Along with that, where I am in the span tag, I was making my navigation bar. This time I will not make my navigation bar in the span tag. I will make my navigation bar in the nav tag. So these kinds of differences explain our search engines very well about what our website is about. Okay. So I will show you some examples of semantic tags here. And I hope you have understood what semantic tags are. Now look, there are download folders like our computer. Many of you must have a download folder that I don't know, I have come to the file of the whole world. 90% of the files of your computer are in the download folder of many people. But we should not do this. Some people go to such an extent that they start spreading files in their local disk C, in the windows folder. And some people keep files in system 32 too, friends. So if you spread your files in your entire computer, then definitely it is not arranged in one way. But if you arrange it in folders, that you have this file in one folder. If you want to keep a secret file in a folder, you put secret files. You can make a folder called do not open disk. If you can put some of your files in it, then it will be arranged in one way. You have arranged images in one way, you have arranged videos in one way, and let us say you have arranged e-books in one way. So whenever you go to find it, you will get it. So it will be much better for you to understand that folder structure instead of if you are spreading your files throughout the computer. You definitely don't want to spread your files throughout the computer. So I hope you understood this thing that why we use semantic tags. It is very good for our SEO. So SEO is a word, I have not used it yet. But SEO, a very important part of search engine optimization is to use semantic tags. So what happens? Basically, I make your website the way you make it. You just use some special tags. For example, let us say I am making this website. What will I do now? I will comment this image here. I will not comment this semantic tag. What I will do here is I will make a navbar. So what will I do? First of all, I will say that this is my website header. I have used a header tag. I will make a nav in it. In this, I will make an unordered list. I will make an li in it. And I will write home here. And after this, let us say I am writing a lot like this. And this is my header like this. So anyone who comes to my website will understand that this is my header. Home, about, contact, whatever I want to write, I can write it here. So this is my header. This is my navbar. This is clearly visible because I have used header and nav tags. So I write about here. And I write contact here. Okay. So I wrote home here. I wrote about here. And I wrote contact here. Okay. So I hope you understood this thing. Now if I want a footer, let us say I want to make a footer. Here my main content will come after the header. So I will use the main tag. And after this, my footer, in footer, let us say I write copyright CWH. And I write here all rights reserved. Okay. I can write like this. So here see copyright, all rights reserved, I wrote all this here. Did I, this, yes. So what I will do is I will cut this. I will put this in the main. This is my main content. So first my header will come, then main content will come, then footer will come. As you can see here. And here also you see, here is this header, this is my main content, this is footer. So what I did in one way is, I arranged it. In a way, the way you arrange your files, in different folders, I arranged my HTML tags here. So we understood about the header tag, that it is used to represent the top section of a web page, which is the header. Then after this, we put nav, which is in the navigation menu on our page, so we will put that in the nav tag, ideally. Article indicates a self-containing piece of content, such as blog post or news article. If you put a particular self-contained piece of content, then put it in the article tag. Section represents a thematic grouping. Suppose one section is talking about one thing on your page, then the other section will talk about something else. Aside, aside means, if anything is lying on the side, then it is used as an aside tag. Here see, typically used for sidebars or content that is tangentially related to the main content. Like what you can do on the aside tag, that you have to put a side note, you have to put about the author, you must have seen many blogs, in which side is also written about the author. So you can put such things in the aside tag. Then after this we have the footer tag, I told you about it, if you want to put copyright information, or if you want to put some important links of the website, then you can put that in the footer. Then after this, figure and fig caption. What is figure and fig caption? Whenever you want to use images, diagrams, charts, all these things, then you can use figure and fig caption. In the main, the main content area, like the main content area of our page was this, we put it in the main tag. Then there is also a time tag, used to represent time-related information. So you can use the time tag, you can put date, time or anything in it. Okay, so I hope you understood this thing now. Okay, so these are used to enhance SEO, are used to improve accessibility, and if browsers want to take a decision about any of our pages, let's say there is a browser, it has a new feature, that it will read our content aloud. Okay, like there is a feature in Edge. So the browser can decide that I am only reading the main content aloud. Now think about it, if someone has to read this page aloud, then how will he read aloud? Code with Harry, Home, Courses, Tutorial, you don't want to read aloud like this. You want the main content to be read, HTML, Semantic Tags, HTML5 Introduce, Arrange, Semantic Tags, etc. The first versions of our HTML, they did not have semantic tags. Semantic tags were introduced from HTML5. And the most important reason to introduce semantic tags in HTML5 is to arrange things. So that the browsers, or whatever content is being parsed, whoever is looking at the code of our content, whether it is a browser, crawler, Google, Bing, search engines, or anyone wants to generate a preview, like you put a URL on Twitter, so it wants to generate a preview. If there are such things, then you will want your content to be understood properly. Okay, so if you want your content to be understood properly, then you will use semantic tags. Here this image is explaining very well that if you write HTML without semantic tags, then you will write semantic tags like this. This image you are seeing, this is a header, this is a nav, this is a side. How to throw one thing aside, we will do all this with CSS. Don't be confused, this is not used for styling. Because many people get confused that it is not that aside tag is used to assign things. No, it is not at all. You will have to style things with CSS. But here your content can be understood properly, can be described, which is the main content, which is the header or footer. That's why semantic tags are made. So semantic tags do not do any magic. Semantic tags are made only for accessibility and to understand your page. Now here are some examples that you can see. I have given the example of header and footer tag. What will happen inside the header? Here you see that you will ideally put your navigation bar inside the header and then style it with CSS. I will show you a very quick styling. Obviously, we will talk about styling later. But many people must be wondering that how will this navigation bar be horizontal? So if you want to make the navigation bar horizontal, then I will write some CSS here. And I will tell you all this that why does CSS work here? So you see, I have flexed the display, so it happened like this. So a lot is going to happen in the coming videos. So don't worry at all about this thing that we didn't do this, we didn't do that. I will tell you everything. And what does this CSS I wrote here mean? Why did I inspect and write CSS? I will tell you about this too. I will reload, it went. Why did it go? We are going to see all this in the CSS section. If you have not accessed this playlist yet, then do it. Bookmark the accesses. Click here and save it. And I am uploading all the code. So as you move forward in the videos, you will get all the code here video-wise. Do start this repository if you have not done it yet. And also like the video. Thank you so much guys for watching this video. And I will see you next time."
+}

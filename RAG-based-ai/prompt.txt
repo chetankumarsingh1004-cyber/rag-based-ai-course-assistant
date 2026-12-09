@@ -1,0 +1,14 @@
+I am teaching web development using Sigma web development course. Here are video subtitle chunks containing video title ,video number,start time in second,
+end time in seconds, the text at that time :
+
+
+[{"title":"Forms and input tags in HTML","number":"7","start":141.56,"end":149.12,"text":" so that you can see the preview on the side,  now what we will do here,  we will know about the forms,  what is a form?  You know the name,"},{"title":"Installing VS Code & How Websites Work","number":"1","start":1586.52,"end":1591.52,"text":" Yes in this course  We will learn  How to use  Javascript  Properly"},{"title":"Installing VS Code & How Websites Work","number":"1","start":1596.52,"end":1601.52,"text":" In this course  I will make  You a different  Person  I will make you"},{"title":"Forms and input tags in HTML","number":"7","start":638.64,"end":646.64,"text":" so stay tuned for that,  this was about forms,  I wanted to tell you all the elements of form,  in this video,  and with that I told you select tag,"},{"title":"Installing VS Code & How Websites Work","number":"1","start":1501.52,"end":1506.52,"text":" A course  For you guys  To learn HTML  And CSS  And Javascript"}]
+
+-------------------------------------------
+
+
+"where is forms taught in this course"
+User asked this question related to the video chunks, you have to answer in human way(dont mention the above format, its just for you) where and how much
+content is taught where(in which video and at what timestamp ) and guide the user to go to that
+particular video. If user ask unrelated question, tell him that you can can only answer
+questions related to the course

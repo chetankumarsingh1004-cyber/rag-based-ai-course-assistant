@@ -1,0 +1,2014 @@
+{
+    "chunks": [
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 0.0,
+            "end": 2.6,
+            "text": " Guys, we have seen almost everything in HTML."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 2.6,
+            "end": 5.2,
+            "text": " In today's video, we will conclude HTML"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 5.2,
+            "end": 7.4,
+            "text": " and talk about some miscellaneous things"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 7.4,
+            "end": 10.0,
+            "text": " which will help you a lot in your web development journey."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 10.0,
+            "end": 12.5,
+            "text": " After that, we will start CSS from the coming videos."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 12.5,
+            "end": 14.700000000000001,
+            "text": " I am very excited to conclude HTML."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 14.700000000000001,
+            "end": 18.900000000000002,
+            "text": " You guys like this video and write Sigma patch op in the comment section below."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 18.900000000000002,
+            "end": 20.2,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 20.2,
+            "end": 21.7,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 30.7,
+            "end": 33.5,
+            "text": " So guys, as you can see, I have come to my computer screen."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 33.5,
+            "end": 36.2,
+            "text": " And without wasting time, I will create a new folder here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 36.2,
+            "end": 37.9,
+            "text": " I will name it video 13."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 37.9,
+            "end": 40.7,
+            "text": " I will come in this, right click and open the VS code."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 40.7,
+            "end": 45.1,
+            "text": " And I will make a file index.html."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 45.1,
+            "end": 49.0,
+            "text": " Now here I have given the file index.html."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 49.0,
+            "end": 50.7,
+            "text": " Now I want to tell you one thing."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 50.7,
+            "end": 55.2,
+            "text": " There are many things in HTML that you have to explore yourself."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 55.2,
+            "end": 56.7,
+            "text": " I will tell you some things here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 56.7,
+            "end": 59.2,
+            "text": " And after this video, I will conclude HTML."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 59.400000000000006,
+            "end": 61.2,
+            "text": " If you want in HTML,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 61.2,
+            "end": 65.4,
+            "text": " I will turn on Word Wrap and toggle Screencast Mode."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 65.4,
+            "end": 67.5,
+            "text": " Suppose you want to write this in HTML,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 67.5,
+            "end": 69.10000000000001,
+            "text": " 3 is greater than 4."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 69.10000000000001,
+            "end": 70.5,
+            "text": " Suppose you want to write this."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 70.5,
+            "end": 72.7,
+            "text": " If you try to write this in HTML,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 72.7,
+            "end": 74.3,
+            "text": " I will show you the preview of this."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 74.3,
+            "end": 76.4,
+            "text": " So it came here by writing 3 is greater than 4."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 76.4,
+            "end": 78.30000000000001,
+            "text": " Now suppose I write here,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 78.30000000000001,
+            "end": 81.30000000000001,
+            "text": " This is the code for paragraph."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 81.30000000000001,
+            "end": 83.80000000000001,
+            "text": " And I write something like this."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 83.80000000000001,
+            "end": 85.4,
+            "text": " Now I have written this here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 85.4,
+            "end": 87.9,
+            "text": " I want it to appear."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 88.10000000000001,
+            "end": 90.7,
+            "text": " But you see here, it will not appear."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 90.7,
+            "end": 91.80000000000001,
+            "text": " Why not?"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 91.80000000000001,
+            "end": 94.60000000000001,
+            "text": " Because how will it know that I want to write the code for paragraph."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 94.60000000000001,
+            "end": 97.7,
+            "text": " Or I want to use this P tag as a syntax."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 97.7,
+            "end": 100.7,
+            "text": " So to avoid this thing, HTML entities are there."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 100.7,
+            "end": 102.4,
+            "text": " Now what are HTML entities?"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 102.4,
+            "end": 103.2,
+            "text": " I will tell you."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 103.2,
+            "end": 106.0,
+            "text": " If you write ampersand lt semicolon here,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 106.0,
+            "end": 107.30000000000001,
+            "text": " lt for less than."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 107.30000000000001,
+            "end": 110.30000000000001,
+            "text": " So you can write it as lt semicolon."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 110.30000000000001,
+            "end": 113.5,
+            "text": " Now if you write ampersand lt semicolon here,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 113.5,
+            "end": 116.5,
+            "text": " And you will replace it with ampersand lt semicolon."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 116.6,
+            "end": 120.5,
+            "text": " And you will replace the greater than with ampersand gt semicolon."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 120.5,
+            "end": 122.1,
+            "text": " I will show you this thing."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 122.1,
+            "end": 125.6,
+            "text": " If you replace this with ampersand gt semicolon,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 125.6,
+            "end": 127.0,
+            "text": " So what will happen?"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 127.0,
+            "end": 131.5,
+            "text": " That it will appear here as it is written."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 131.5,
+            "end": 133.5,
+            "text": " As you can see, I will zoom in and show you."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 133.5,
+            "end": 137.5,
+            "text": " So what happens is that HTML entities are used"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 137.5,
+            "end": 141.7,
+            "text": " To write those things that might collide with HTML syntax."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 141.7,
+            "end": 143.2,
+            "text": " What does it mean to collide?"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 144.2,
+            "end": 146.2,
+            "text": " If we write the code of paragraph tag here,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 146.2,
+            "end": 148.89999999999998,
+            "text": " How will HTML know that this is the code of paragraph tag?"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 148.89999999999998,
+            "end": 151.39999999999998,
+            "text": " Or you want to write this thing as it is."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 151.39999999999998,
+            "end": 153.2,
+            "text": " There is a pre tag for this."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 153.2,
+            "end": 155.2,
+            "text": " If you put anything in the pre tag,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 155.2,
+            "end": 156.2,
+            "text": " And you write here,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 156.2,
+            "end": 158.7,
+            "text": " Then p, this is a para."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 158.7,
+            "end": 161.0,
+            "text": " So if you write it like this,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 161.0,
+            "end": 162.5,
+            "text": " Then it will come here as it is."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 162.5,
+            "end": 163.5,
+            "text": " As you can see."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 163.5,
+            "end": 165.5,
+            "text": " It will come as it is."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 165.5,
+            "end": 167.2,
+            "text": " And along with that,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 167.2,
+            "end": 169.0,
+            "text": " If you write new lines here,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 169.0,
+            "end": 172.5,
+            "text": " This is after few new lines."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 172.8,
+            "end": 174.8,
+            "text": " And some more."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 174.8,
+            "end": 175.8,
+            "text": " If you write like this,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 175.8,
+            "end": 177.5,
+            "text": " Then it will come as it is."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 177.5,
+            "end": 179.0,
+            "text": " Keeping all the spaces intact."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 179.0,
+            "end": 180.8,
+            "text": " Keeping all the new lines intact."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 180.8,
+            "end": 182.8,
+            "text": " But it is not that tags will show up here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 182.8,
+            "end": 184.8,
+            "text": " For tags, we will have to use entities."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 184.8,
+            "end": 186.8,
+            "text": " This happens in pre tag HTML."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 186.8,
+            "end": 188.3,
+            "text": " So we have seen entities,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 188.3,
+            "end": 189.5,
+            "text": " We have seen pre tag."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 189.5,
+            "end": 191.0,
+            "text": " If you want to put a copyright symbol,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 191.0,
+            "end": 193.5,
+            "text": " Then you can write ampersand copy semicolon."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 193.5,
+            "end": 196.8,
+            "text": " And as you write ampersand copy semicolon here,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 196.8,
+            "end": 198.8,
+            "text": " Then you will get to see the copyright symbol here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 198.8,
+            "end": 199.8,
+            "text": " As you can see."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 200.10000000000002,
+            "end": 203.10000000000002,
+            "text": " So you can do such things with the help of HTML entities."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 203.10000000000002,
+            "end": 205.10000000000002,
+            "text": " So try out all these examples."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 205.10000000000002,
+            "end": 206.60000000000002,
+            "text": " Non-breaking spaces."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 206.60000000000002,
+            "end": 207.60000000000002,
+            "text": " Along with that,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 207.60000000000002,
+            "end": 209.60000000000002,
+            "text": " Special symbols like copyright,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 209.60000000000002,
+            "end": 213.60000000000002,
+            "text": " Ampersand nbsp is used for space."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 213.60000000000002,
+            "end": 215.10000000000002,
+            "text": " And it is very important."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 215.10000000000002,
+            "end": 216.10000000000002,
+            "text": " So if I write here,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 216.10000000000002,
+            "end": 217.10000000000002,
+            "text": " Copyright."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 217.10000000000002,
+            "end": 219.10000000000002,
+            "text": " I write here copyright."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 220.10000000000002,
+            "end": 222.10000000000002,
+            "text": " And suppose I want for some reason,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 222.10000000000002,
+            "end": 223.10000000000002,
+            "text": " After seeing a lot of spaces here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 223.10000000000002,
+            "end": 225.10000000000002,
+            "text": " And I write here code with Harry."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 225.10000000000002,
+            "end": 227.10000000000002,
+            "text": " So if I write copyright code with Harry,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 227.10000000000002,
+            "end": 229.10000000000002,
+            "text": " Then this space will be considered as a fake space."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 229.4,
+            "end": 231.4,
+            "text": " Because the extra spaces in HTML are ignored."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 231.4,
+            "end": 233.4,
+            "text": " So if you see here,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 233.4,
+            "end": 235.4,
+            "text": " The code with Harry came immediately after the copyright."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 235.4,
+            "end": 237.4,
+            "text": " But ideally we don't want that."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 237.4,
+            "end": 238.4,
+            "text": " What do we want?"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 238.4,
+            "end": 240.4,
+            "text": " We want that the spaces that I have put,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 240.4,
+            "end": 241.4,
+            "text": " They come."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 241.4,
+            "end": 242.4,
+            "text": " So don't put spaces."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 242.4,
+            "end": 244.4,
+            "text": " You put ampersand nbsp."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 244.4,
+            "end": 246.4,
+            "text": " The more you put ampersand nbsp,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 246.4,
+            "end": 247.4,
+            "text": " The more spaces will come."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 247.4,
+            "end": 248.4,
+            "text": " You see here,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 248.4,
+            "end": 249.4,
+            "text": " These spaces are coming."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 249.4,
+            "end": 251.4,
+            "text": " So whenever you want to put space in your HTML code,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 251.4,
+            "end": 255.4,
+            "text": " Ampersand nbsp is something you should go after."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 255.4,
+            "end": 256.4,
+            "text": " So here,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 256.7,
+            "end": 258.7,
+            "text": " How to put these breaking spaces,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 258.7,
+            "end": 259.7,
+            "text": " And along with that,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 259.7,
+            "end": 261.7,
+            "text": " The reserved characters in HTML,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 261.7,
+            "end": 262.7,
+            "text": " Like less than, greater than,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 262.7,
+            "end": 264.7,
+            "text": " You can do all this with HTML entities."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 264.7,
+            "end": 265.7,
+            "text": " After this,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 265.7,
+            "end": 266.7,
+            "text": " What is quotation tag?"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 266.7,
+            "end": 269.7,
+            "text": " Quotation tag helps you write quotation in this way."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 269.7,
+            "end": 272.7,
+            "text": " I will tell you the example of quotation tag here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 272.7,
+            "end": 274.7,
+            "text": " So quotation tag works like this."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 274.7,
+            "end": 275.7,
+            "text": " And as soon as you write,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 275.7,
+            "end": 276.7,
+            "text": " Here is the quotation text."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 276.7,
+            "end": 278.7,
+            "text": " So what will happen is that the search engines will know,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 278.7,
+            "end": 280.7,
+            "text": " That you are actually writing a quotation."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 280.7,
+            "end": 281.7,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 281.7,
+            "end": 283.7,
+            "text": " And you can also style it with CSS."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 284.0,
+            "end": 285.0,
+            "text": " Then here,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 285.0,
+            "end": 287.0,
+            "text": " If you want to cite anything,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 287.0,
+            "end": 289.0,
+            "text": " You can put its URL."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 289.0,
+            "end": 291.0,
+            "text": " Similarly, you can also use Q tag."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 291.0,
+            "end": 292.0,
+            "text": " Site is equal to,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 292.0,
+            "end": 293.0,
+            "text": " Put the URL here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 293.0,
+            "end": 295.0,
+            "text": " So if you want to cite any research article,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 295.0,
+            "end": 297.0,
+            "text": " Or there can be other reasons."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 297.0,
+            "end": 299.0,
+            "text": " If you want to cite Wikipedia,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 299.0,
+            "end": 300.0,
+            "text": " Then this tag is used."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 300.0,
+            "end": 301.0,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 301.0,
+            "end": 302.0,
+            "text": " And you can style it,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 302.0,
+            "end": 303.0,
+            "text": " Obviously with the help of CSS."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 303.0,
+            "end": 305.0,
+            "text": " So these are our quotation tags."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 305.0,
+            "end": 306.0,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 306.0,
+            "end": 307.0,
+            "text": " And HTML entities."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 307.0,
+            "end": 309.0,
+            "text": " Then there are some HTML tags,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 309.0,
+            "end": 310.0,
+            "text": " Which have become obsolete."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 310.0,
+            "end": 311.0,
+            "text": " Like font tag has become obsolete."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 311.0,
+            "end": 312.0,
+            "text": " Because with the help of CSS,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 312.3,
+            "end": 313.3,
+            "text": " We handle font."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 313.3,
+            "end": 315.3,
+            "text": " We don't use font tag."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 315.3,
+            "end": 317.3,
+            "text": " Font had many attributes,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 317.3,
+            "end": 319.3,
+            "text": " Like color, size."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 319.3,
+            "end": 320.3,
+            "text": " And like this,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 320.3,
+            "end": 322.3,
+            "text": " You can use font tag."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 322.3,
+            "end": 323.3,
+            "text": " But it's not recommended,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 323.3,
+            "end": 324.3,
+            "text": " That you use font tag."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 324.3,
+            "end": 325.3,
+            "text": " Then center tag,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 325.3,
+            "end": 327.3,
+            "text": " Was helpful in centering things."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 327.3,
+            "end": 329.3,
+            "text": " But now I will recommend you,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 329.3,
+            "end": 331.3,
+            "text": " That we will center with CSS."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 331.3,
+            "end": 332.3,
+            "text": " Flexbox grid etc."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 332.3,
+            "end": 333.3,
+            "text": " Which is modern CSS,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 333.3,
+            "end": 334.3,
+            "text": " We will learn."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 334.3,
+            "end": 335.3,
+            "text": " So all these tags are those,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 335.3,
+            "end": 337.3,
+            "text": " About which you should know."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 337.3,
+            "end": 338.3,
+            "text": " But you should also know,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 338.3,
+            "end": 340.3,
+            "text": " That you don't have to use them."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 340.3,
+            "end": 341.3,
+            "text": " Okay."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 341.6,
+            "end": 342.6,
+            "text": " Then code tag."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 342.6,
+            "end": 344.6,
+            "text": " The most important tag for coders."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 344.6,
+            "end": 346.6,
+            "text": " Like you are seeing this website,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 346.6,
+            "end": 347.6,
+            "text": " Codewithari.com."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 347.6,
+            "end": 348.6,
+            "text": " Here you are seeing,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 348.6,
+            "end": 350.6,
+            "text": " I have used the code tag."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 350.6,
+            "end": 353.6,
+            "text": " And if you are very excited about this,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 353.6,
+            "end": 354.6,
+            "text": " Then I will tell you,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 354.6,
+            "end": 356.6,
+            "text": " That I am using a library called Prism CSS."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 356.6,
+            "end": 358.6,
+            "text": " Many people ask me."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 358.6,
+            "end": 360.6,
+            "text": " And how to do all these things,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 360.6,
+            "end": 361.6,
+            "text": " I will tell you."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 361.6,
+            "end": 363.6,
+            "text": " Prism.js"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 363.6,
+            "end": 364.6,
+            "text": " Prism.js"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 364.6,
+            "end": 365.6,
+            "text": " What happens with this,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 365.6,
+            "end": 366.6,
+            "text": " Your code is highlighted like this."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 366.6,
+            "end": 368.6,
+            "text": " You can put code in your blog etc."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 368.6,
+            "end": 369.6,
+            "text": " So I am using this library."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 369.6,
+            "end": 370.6,
+            "text": " I will tell you how to do all this."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 370.90000000000003,
+            "end": 371.90000000000003,
+            "text": " I am using react also."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 371.90000000000003,
+            "end": 373.90000000000003,
+            "text": " So we will read all these things later."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 373.90000000000003,
+            "end": 374.90000000000003,
+            "text": " So don't take tension."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 374.90000000000003,
+            "end": 376.90000000000003,
+            "text": " But if you want to write code like this,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 376.90000000000003,
+            "end": 378.90000000000003,
+            "text": " You have to use code tag."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 378.90000000000003,
+            "end": 379.90000000000003,
+            "text": " If you go to its source code,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 379.90000000000003,
+            "end": 380.90000000000003,
+            "text": " By right clicking,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 380.90000000000003,
+            "end": 381.90000000000003,
+            "text": " Then you will see,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 381.90000000000003,
+            "end": 382.90000000000003,
+            "text": " That any code is written,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 382.90000000000003,
+            "end": 384.90000000000003,
+            "text": " That is written in pre and code tag."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 384.90000000000003,
+            "end": 386.90000000000003,
+            "text": " See I have put pre and code tag."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 386.90000000000003,
+            "end": 387.90000000000003,
+            "text": " If you see below."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 387.90000000000003,
+            "end": 388.90000000000003,
+            "text": " So any kind of code,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 388.90000000000003,
+            "end": 389.90000000000003,
+            "text": " If you will get on my site,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 389.90000000000003,
+            "end": 391.90000000000003,
+            "text": " It will be in code tag."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 391.90000000000003,
+            "end": 393.90000000000003,
+            "text": " So here you can copy this code."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 393.90000000000003,
+            "end": 395.90000000000003,
+            "text": " And then you can paste and run."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 395.90000000000003,
+            "end": 397.90000000000003,
+            "text": " So you can write your multi-line code here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 397.90000000000003,
+            "end": 398.90000000000003,
+            "text": " In pre."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 398.90000000000003,
+            "end": 399.90000000000003,
+            "text": " Why is pre put?"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 400.2,
+            "end": 401.2,
+            "text": " So that new lines will be intact."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 401.2,
+            "end": 402.2,
+            "text": " Like suppose,"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 402.2,
+            "end": 404.2,
+            "text": " I want to write a code here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 404.2,
+            "end": 406.2,
+            "text": " And suppose I want to write a python code."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 406.2,
+            "end": 407.2,
+            "text": " Ok."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 407.2,
+            "end": 409.2,
+            "text": " Or suppose I want to write html code."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 409.2,
+            "end": 410.2,
+            "text": " I will press ctrl n."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 410.2,
+            "end": 412.2,
+            "text": " And I will make it html."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 412.2,
+            "end": 415.2,
+            "text": " And I will enter by marking exclamation."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 415.2,
+            "end": 417.2,
+            "text": " And I will copy and paste here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 417.2,
+            "end": 419.2,
+            "text": " And I will write in h1."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 419.2,
+            "end": 421.2,
+            "text": " I will write in h1."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 421.2,
+            "end": 425.2,
+            "text": " This is html boilerplate code."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 425.2,
+            "end": 426.2,
+            "text": " Ok."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 426.2,
+            "end": 428.2,
+            "text": " So if I preview this."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 428.5,
+            "end": 430.5,
+            "text": " So here this is html boilerplate code."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 430.5,
+            "end": 432.5,
+            "text": " It is actually rendered."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 432.5,
+            "end": 434.5,
+            "text": " If I want to write code as it is."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 434.5,
+            "end": 435.5,
+            "text": " So what I have to do?"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 435.5,
+            "end": 437.5,
+            "text": " I have to replace this less than sign."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 437.5,
+            "end": 439.5,
+            "text": " I will change all occurrences by right click."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 439.5,
+            "end": 441.5,
+            "text": " And what I will do here?"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 441.5,
+            "end": 443.5,
+            "text": " ampersand lt semicolon."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 443.5,
+            "end": 445.5,
+            "text": " I told you lt semicolon."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 445.5,
+            "end": 447.5,
+            "text": " And with that greater than symbol."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 447.5,
+            "end": 449.5,
+            "text": " I will change all occurrences by right click."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 449.5,
+            "end": 451.5,
+            "text": " ampersand gt semicolon."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 451.5,
+            "end": 453.5,
+            "text": " Now I will paste this code there."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 453.5,
+            "end": 455.5,
+            "text": " I can't paste as it is."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 455.5,
+            "end": 456.5,
+            "text": " Ok."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 456.8,
+            "end": 458.8,
+            "text": " This is also very important."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 458.8,
+            "end": 460.8,
+            "text": " Now it will come here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 460.8,
+            "end": 462.8,
+            "text": " So here the code as it is has come."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 462.8,
+            "end": 464.8,
+            "text": " So anyone who wants to copy can do it."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 464.8,
+            "end": 465.8,
+            "text": " You have to note one thing."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 465.8,
+            "end": 467.8,
+            "text": " Because of pre tag these spaces are also coming."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 467.8,
+            "end": 469.8,
+            "text": " If you don't want these spaces to come."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 469.8,
+            "end": 470.8,
+            "text": " Then you select them."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 470.8,
+            "end": 471.8,
+            "text": " Press shift and tab."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 471.8,
+            "end": 472.8,
+            "text": " So what happens with shift tab?"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 472.8,
+            "end": 473.8,
+            "text": " One indent is reduced."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 473.8,
+            "end": 474.8,
+            "text": " Ok."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 474.8,
+            "end": 475.8,
+            "text": " So you can do this."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 475.8,
+            "end": 477.8,
+            "text": " And after that press backspace here."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 477.8,
+            "end": 479.8,
+            "text": " And I will remove extra space from here too."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 479.8,
+            "end": 481.8,
+            "text": " And you see your code has come as you want."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 481.8,
+            "end": 482.8,
+            "text": " Ok."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 482.8,
+            "end": 484.8,
+            "text": " And you can style it with CSS."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 485.1,
+            "end": 487.1,
+            "text": " I will tell you how to use these kinds of libraries."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 487.1,
+            "end": 489.1,
+            "text": " There will be a lot in the coming videos."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 489.1,
+            "end": 491.1,
+            "text": " I just wanted to tell you about some tags of HTML."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 491.1,
+            "end": 493.1,
+            "text": " About which you should know."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 493.1,
+            "end": 494.1,
+            "text": " Ok."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 494.1,
+            "end": 496.1,
+            "text": " After this character sets."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 496.1,
+            "end": 498.1,
+            "text": " Character sets means which characters you are using."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 498.1,
+            "end": 499.1,
+            "text": " In your page."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 499.1,
+            "end": 500.1,
+            "text": " Then canvas."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 500.1,
+            "end": 501.1,
+            "text": " What is canvas?"
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 501.1,
+            "end": 503.1,
+            "text": " Basically canvas is used mainly through JavaScript."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 503.1,
+            "end": 505.1,
+            "text": " But canvas you understand something like this."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 505.1,
+            "end": 507.1,
+            "text": " That there is an element in HTML."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 507.1,
+            "end": 509.1,
+            "text": " With which we make graphical shapes etc."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 509.1,
+            "end": 510.1,
+            "text": " Ok."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 510.1,
+            "end": 512.1,
+            "text": " I hope that you will get HTML in this video."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 512.1,
+            "end": 514.1,
+            "text": " And you will also get HTML in this video."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 514.4,
+            "end": 516.4,
+            "text": " In this video HTML is completely concluded."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 516.4,
+            "end": 518.4,
+            "text": " You must have understood it well."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 518.4,
+            "end": 520.4,
+            "text": " In the coming videos we will do CSS."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 520.4,
+            "end": 522.4,
+            "text": " HTML is concluded."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 522.4,
+            "end": 524.4,
+            "text": " I hope you are enjoying."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 524.4,
+            "end": 526.4,
+            "text": " All the source code is being uploaded on GitHub."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 526.4,
+            "end": 528.4,
+            "text": " So do access it."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 528.4,
+            "end": 530.4,
+            "text": " Along with that, this playlist is not being accessed."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 530.4,
+            "end": 532.4,
+            "text": " So click here and bookmark it."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 532.4,
+            "end": 534.4,
+            "text": " Or click and save it."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 534.4,
+            "end": 536.4,
+            "text": " That's all for now guys."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 536.4,
+            "end": 538.4,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 538.4,
+            "end": 540.4,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "13",
+            "title": "entities-code-tag-and-more-on-html8bqceb",
+            "start": 544.1,
+            "end": 546.4,
+            "text": " Thank you."
+        }
+    ],
+    "text": " Guys, we have seen almost everything in HTML. In today's video, we will conclude HTML and talk about some miscellaneous things which will help you a lot in your web development journey. After that, we will start CSS from the coming videos. I am very excited to conclude HTML. You guys like this video and write Sigma patch op in the comment section below. Let's go to the computer screen. Let's roll the intro. So guys, as you can see, I have come to my computer screen. And without wasting time, I will create a new folder here. I will name it video 13. I will come in this, right click and open the VS code. And I will make a file index.html. Now here I have given the file index.html. Now I want to tell you one thing. There are many things in HTML that you have to explore yourself. I will tell you some things here. And after this video, I will conclude HTML. If you want in HTML, I will turn on Word Wrap and toggle Screencast Mode. Suppose you want to write this in HTML, 3 is greater than 4. Suppose you want to write this. If you try to write this in HTML, I will show you the preview of this. So it came here by writing 3 is greater than 4. Now suppose I write here, This is the code for paragraph. And I write something like this. Now I have written this here. I want it to appear. But you see here, it will not appear. Why not? Because how will it know that I want to write the code for paragraph. Or I want to use this P tag as a syntax. So to avoid this thing, HTML entities are there. Now what are HTML entities? I will tell you. If you write ampersand lt semicolon here, lt for less than. So you can write it as lt semicolon. Now if you write ampersand lt semicolon here, And you will replace it with ampersand lt semicolon. And you will replace the greater than with ampersand gt semicolon. I will show you this thing. If you replace this with ampersand gt semicolon, So what will happen? That it will appear here as it is written. As you can see, I will zoom in and show you. So what happens is that HTML entities are used To write those things that might collide with HTML syntax. What does it mean to collide? If we write the code of paragraph tag here, How will HTML know that this is the code of paragraph tag? Or you want to write this thing as it is. There is a pre tag for this. If you put anything in the pre tag, And you write here, Then p, this is a para. So if you write it like this, Then it will come here as it is. As you can see. It will come as it is. And along with that, If you write new lines here, This is after few new lines. And some more. If you write like this, Then it will come as it is. Keeping all the spaces intact. Keeping all the new lines intact. But it is not that tags will show up here. For tags, we will have to use entities. This happens in pre tag HTML. So we have seen entities, We have seen pre tag. If you want to put a copyright symbol, Then you can write ampersand copy semicolon. And as you write ampersand copy semicolon here, Then you will get to see the copyright symbol here. As you can see. So you can do such things with the help of HTML entities. So try out all these examples. Non-breaking spaces. Along with that, Special symbols like copyright, Ampersand nbsp is used for space. And it is very important. So if I write here, Copyright. I write here copyright. And suppose I want for some reason, After seeing a lot of spaces here. And I write here code with Harry. So if I write copyright code with Harry, Then this space will be considered as a fake space. Because the extra spaces in HTML are ignored. So if you see here, The code with Harry came immediately after the copyright. But ideally we don't want that. What do we want? We want that the spaces that I have put, They come. So don't put spaces. You put ampersand nbsp. The more you put ampersand nbsp, The more spaces will come. You see here, These spaces are coming. So whenever you want to put space in your HTML code, Ampersand nbsp is something you should go after. So here, How to put these breaking spaces, And along with that, The reserved characters in HTML, Like less than, greater than, You can do all this with HTML entities. After this, What is quotation tag? Quotation tag helps you write quotation in this way. I will tell you the example of quotation tag here. So quotation tag works like this. And as soon as you write, Here is the quotation text. So what will happen is that the search engines will know, That you are actually writing a quotation. Okay. And you can also style it with CSS. Then here, If you want to cite anything, You can put its URL. Similarly, you can also use Q tag. Site is equal to, Put the URL here. So if you want to cite any research article, Or there can be other reasons. If you want to cite Wikipedia, Then this tag is used. Okay. And you can style it, Obviously with the help of CSS. So these are our quotation tags. Okay. And HTML entities. Then there are some HTML tags, Which have become obsolete. Like font tag has become obsolete. Because with the help of CSS, We handle font. We don't use font tag. Font had many attributes, Like color, size. And like this, You can use font tag. But it's not recommended, That you use font tag. Then center tag, Was helpful in centering things. But now I will recommend you, That we will center with CSS. Flexbox grid etc. Which is modern CSS, We will learn. So all these tags are those, About which you should know. But you should also know, That you don't have to use them. Okay. Then code tag. The most important tag for coders. Like you are seeing this website, Codewithari.com. Here you are seeing, I have used the code tag. And if you are very excited about this, Then I will tell you, That I am using a library called Prism CSS. Many people ask me. And how to do all these things, I will tell you. Prism.js Prism.js What happens with this, Your code is highlighted like this. You can put code in your blog etc. So I am using this library. I will tell you how to do all this. I am using react also. So we will read all these things later. So don't take tension. But if you want to write code like this, You have to use code tag. If you go to its source code, By right clicking, Then you will see, That any code is written, That is written in pre and code tag. See I have put pre and code tag. If you see below. So any kind of code, If you will get on my site, It will be in code tag. So here you can copy this code. And then you can paste and run. So you can write your multi-line code here. In pre. Why is pre put? So that new lines will be intact. Like suppose, I want to write a code here. And suppose I want to write a python code. Ok. Or suppose I want to write html code. I will press ctrl n. And I will make it html. And I will enter by marking exclamation. And I will copy and paste here. And I will write in h1. I will write in h1. This is html boilerplate code. Ok. So if I preview this. So here this is html boilerplate code. It is actually rendered. If I want to write code as it is. So what I have to do? I have to replace this less than sign. I will change all occurrences by right click. And what I will do here? ampersand lt semicolon. I told you lt semicolon. And with that greater than symbol. I will change all occurrences by right click. ampersand gt semicolon. Now I will paste this code there. I can't paste as it is. Ok. This is also very important. Now it will come here. So here the code as it is has come. So anyone who wants to copy can do it. You have to note one thing. Because of pre tag these spaces are also coming. If you don't want these spaces to come. Then you select them. Press shift and tab. So what happens with shift tab? One indent is reduced. Ok. So you can do this. And after that press backspace here. And I will remove extra space from here too. And you see your code has come as you want. Ok. And you can style it with CSS. I will tell you how to use these kinds of libraries. There will be a lot in the coming videos. I just wanted to tell you about some tags of HTML. About which you should know. Ok. After this character sets. Character sets means which characters you are using. In your page. Then canvas. What is canvas? Basically canvas is used mainly through JavaScript. But canvas you understand something like this. That there is an element in HTML. With which we make graphical shapes etc. Ok. I hope that you will get HTML in this video. And you will also get HTML in this video. In this video HTML is completely concluded. You must have understood it well. In the coming videos we will do CSS. HTML is concluded. I hope you are enjoying. All the source code is being uploaded on GitHub. So do access it. Along with that, this playlist is not being accessed. So click here and bookmark it. Or click and save it. That's all for now guys. Thank you so much guys for watching this video. And I will see you next time. Thank you."
+}

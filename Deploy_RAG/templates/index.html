@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Course Assistant</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <aside id="sidebar">
+    <button id="newChat" class="side-btn">+ New chat</button>
+    <div class="side-label">Recent chats</div>
+    <nav id="history"></nav>
+    <button id="clearAll" class="clear-btn">Clear all history</button>
+    <div class="side-foot">Answers come from the Sigma Web Development course videos.</div>
+  </aside>
+
+  <main>
+    <header>
+      <button id="menu" aria-label="Toggle sidebar">☰</button>
+      <span>Course Assistant</span>
+    </header>
+
+    <section id="chat">
+      <div id="welcome">
+        <h1>Find any topic in the course</h1>
+        <p class="lead">Ask a question and I'll point you to the exact video and timestamp.</p>
+        <div class="abilities">
+          <div><b>Locate a topic</b><span>Which video teaches forms, flexbox, JavaScript loops…</span></div>
+          <div><b>Give timestamps</b><span>The minute and second where the explanation starts.</span></div>
+          <div><b>Show the source</b><span>See the transcript lines each answer is based on.</span></div>
+          <div><b>Stay on course</b><span>Questions unrelated to the course are politely declined.</span></div>
+        </div>
+        <div class="chips">
+          <button class="chip">Where are forms taught in this course?</button>
+          <button class="chip">Which video explains the label tag?</button>
+          <button class="chip">Where do I learn CSS flexbox?</button>
+        </div>
+      </div>
+      <div id="messages"></div>
+    </section>
+
+    <form id="composer" autocomplete="off">
+      <textarea id="input" rows="1" placeholder="Ask about the course…" aria-label="Your question"></textarea>
+      <button id="send" type="submit" aria-label="Send">Send</button>
+    </form>
+  </main>
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+python 
+numpy
+pandas
+os module
+time module
+chunking -(whisper - large v2 model)
+vectorization of chunks - (ollama - bge-m3)
+inference - (llama3.2)
+Flask

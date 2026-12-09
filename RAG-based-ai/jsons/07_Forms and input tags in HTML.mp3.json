@@ -1,0 +1,3757 @@
+{
+    "chunks": [
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 0.0,
+            "end": 4.92,
+            "text": " In this video, we will know what are forms and what is the input tag in the form."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 4.92,
+            "end": 7.8,
+            "text": " Using the form is a very important element of some websites"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 7.8,
+            "end": 11.28,
+            "text": " because through the form, you submit data from client to server."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 11.28,
+            "end": 16.2,
+            "text": " These are the forms that you see on contact pages, Google forms or enquiry forms."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 16.2,
+            "end": 20.56,
+            "text": " On flight or railway ticket, the date and time, where to go and all these details we put,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 20.56,
+            "end": 23.0,
+            "text": " these are also submitted through the HTML forms."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 23.0,
+            "end": 24.72,
+            "text": " In the last video, very few people liked it."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 24.72,
+            "end": 28.16,
+            "text": " I will request you to like this video with high energy"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 28.16,
+            "end": 30.96,
+            "text": " so that we can maintain high energy throughout the course."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 30.96,
+            "end": 34.76,
+            "text": " So let's go to the computer screen, see about the forms, see about the input tags"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 34.76,
+            "end": 36.32,
+            "text": " and see some best practices."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 36.32,
+            "end": 37.64,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 37.64,
+            "end": 46.760000000000005,
+            "text": " Intro"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 46.760000000000005,
+            "end": 48.56,
+            "text": " So guys, I have come to my computer screen"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 48.56,
+            "end": 51.519999999999996,
+            "text": " and now see I am going to make a folder here quickly"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 51.519999999999996,
+            "end": 53.44,
+            "text": " whose name I am going to keep video 6"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 53.44,
+            "end": 56.8,
+            "text": " because this is the sixth video, I will do it separately, I will do open with code."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 57.12,
+            "end": 58.72,
+            "text": " I have already told you all this"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 58.72,
+            "end": 60.199999999999996,
+            "text": " and here I am going to make it quickly"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 60.199999999999996,
+            "end": 63.919999999999995,
+            "text": " index.html and by putting an exclamation mark in it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 63.919999999999995,
+            "end": 66.64,
+            "text": " what will I do, I will wrap the view word,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 66.64,
+            "end": 69.52,
+            "text": " I will turn on the screen cast mode and you will see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 69.52,
+            "end": 72.36,
+            "text": " I will write forms, let's learn it."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 72.36,
+            "end": 75.67999999999999,
+            "text": " Okay, so I have set the title of this page here."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 75.67999999999999,
+            "end": 77.2,
+            "text": " And what happened by setting the title,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 77.2,
+            "end": 80.12,
+            "text": " that the title will be visible in the actual on our page."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 80.12,
+            "end": 82.88,
+            "text": " Here I want to tell you a very important setting,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 82.88,
+            "end": 83.84,
+            "text": " the show preview one,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 83.84,
+            "end": 86.47999999999999,
+            "text": " now many of you have also pointed out to me in the comment"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 86.48,
+            "end": 88.16000000000001,
+            "text": " that you have to click so many times,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 88.16000000000001,
+            "end": 89.28,
+            "text": " can you do something?"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 89.28,
+            "end": 92.84,
+            "text": " Yes, you can click on the gear below, click on settings"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 92.84,
+            "end": 94.68,
+            "text": " and after clicking on settings,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 94.68,
+            "end": 96.04,
+            "text": " what you simply do,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 96.04,
+            "end": 98.0,
+            "text": " write live preview here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 98.0,
+            "end": 99.80000000000001,
+            "text": " live preview"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 99.80000000000001,
+            "end": 103.56,
+            "text": " and we can actually set it such that whenever we click,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 103.56,
+            "end": 105.92,
+            "text": " then what happens that it will open on the external browser."
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 105.92,
+            "end": 107.80000000000001,
+            "text": " Okay, so now see I will close everything,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 107.80000000000001,
+            "end": 110.96000000000001,
+            "text": " as soon as I click here, it will open on the external browser"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 110.96000000000001,
+            "end": 112.88000000000001,
+            "text": " and I come to my browser"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 112.88,
+            "end": 115.16,
+            "text": " and the playlist of the Sigma web development course"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 115.16,
+            "end": 117.44,
+            "text": " is being accessed by clicking on the star"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 117.44,
+            "end": 118.83999999999999,
+            "text": " and here on the bookmark,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 118.83999999999999,
+            "end": 121.72,
+            "text": " but now I want to tell you that as soon as we click here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 121.72,
+            "end": 122.84,
+            "text": " you see it opened,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 122.84,
+            "end": 124.56,
+            "text": " so if you want this, then do this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 124.56,
+            "end": 125.6,
+            "text": " but sometimes what happens is that"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 125.6,
+            "end": 127.52,
+            "text": " you will also prefer side by side view"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 127.52,
+            "end": 128.64,
+            "text": " and when would you like to do that?"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 128.64,
+            "end": 132.32,
+            "text": " When you are actually working on a design using HTML, CSS,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 132.32,
+            "end": 134.04,
+            "text": " so whenever you are working on design,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 134.04,
+            "end": 137.64,
+            "text": " definitely you will want to see live preview of it here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 137.64,
+            "end": 139.56,
+            "text": " which is why this extension was made"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 139.56,
+            "end": 141.56,
+            "text": " and it was made different from the live server"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 141.56,
+            "end": 144.12,
+            "text": " so that you can see the preview on the side,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 144.12,
+            "end": 145.68,
+            "text": " now what we will do here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 145.68,
+            "end": 146.72,
+            "text": " we will know about the forms,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 146.72,
+            "end": 148.24,
+            "text": " what is a form?"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 148.24,
+            "end": 149.12,
+            "text": " You know the name,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 149.12,
+            "end": 151.24,
+            "text": " form means like a railway form,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 151.24,
+            "end": 153.44,
+            "text": " we fill it and it becomes our reservation,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 153.44,
+            "end": 155.72,
+            "text": " along with that, we fill the form of IIT JEE,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 155.72,
+            "end": 156.6,
+            "text": " fill the form of NEET,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 156.6,
+            "end": 158.04,
+            "text": " fill the form of any exam,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 158.04,
+            "end": 161.28,
+            "text": " so that our data can reach those who want it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 161.28,
+            "end": 163.24,
+            "text": " okay, so this is the form,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 163.24,
+            "end": 164.68,
+            "text": " HTML is a form tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 164.68,
+            "end": 166.32,
+            "text": " now as soon as you write the form,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 166.32,
+            "end": 167.12,
+            "text": " you will hit enter,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 167.12,
+            "end": 168.6,
+            "text": " in this way, the first question will ask you,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 168.6,
+            "end": 169.76,
+            "text": " what is the action of your form,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 170.76,
+            "end": 174.07999999999998,
+            "text": " I will tell you a very quick difference between"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 174.07999999999998,
+            "end": 176.72,
+            "text": " GET request and POST request,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 176.72,
+            "end": 179.12,
+            "text": " GET request is a very simple request,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 179.12,
+            "end": 182.32,
+            "text": " and POST request is sent in most of the cases,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 182.32,
+            "end": 184.04,
+            "text": " when we have to give a lot of data,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 184.04,
+            "end": 185.88,
+            "text": " like whenever our form will be POST,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 185.88,
+            "end": 187.51999999999998,
+            "text": " then in most of the cases,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 187.51999999999998,
+            "end": 188.95999999999998,
+            "text": " we will use POST request,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 188.95999999999998,
+            "end": 191.84,
+            "text": " and GET request is a very simple request,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 191.84,
+            "end": 193.84,
+            "text": " that we just have to tell the server something,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 193.84,
+            "end": 195.32,
+            "text": " and that's it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 195.32,
+            "end": 197.32,
+            "text": " or we have to hit the server with a request,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 197.32,
+            "end": 198.16,
+            "text": " that's it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 198.16,
+            "end": 199.84,
+            "text": " but if you didn't understand this thing,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 199.84,
+            "end": 200.72,
+            "text": " that should be fine,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 200.72,
+            "end": 201.84,
+            "text": " there is no problem,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 201.84,
+            "end": 204.16,
+            "text": " because we are going to do this in detail further,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 204.16,
+            "end": 205.68,
+            "text": " so form action is equal to POST,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 205.68,
+            "end": 206.72,
+            "text": " I have written here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 206.72,
+            "end": 209.51999999999998,
+            "text": " now I can show some input tags in it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 209.51999999999998,
+            "end": 212.16,
+            "text": " I will tell you what are input tags,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 212.16,
+            "end": 215.51999999999998,
+            "text": " that what elements will come in your form,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 215.51999999999998,
+            "end": 216.96,
+            "text": " like you can put a date,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 216.96,
+            "end": 218.32,
+            "text": " you can put in the form,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 218.32,
+            "end": 219.56,
+            "text": " that tell the name,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 219.56,
+            "end": 220.8,
+            "text": " you can say,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 220.8,
+            "end": 221.51999999999998,
+            "text": " tell the phone number,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 221.51999999999998,
+            "end": 222.28,
+            "text": " you can say,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 222.28,
+            "end": 223.16,
+            "text": " what is your age,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 223.16,
+            "end": 224.64,
+            "text": " it can be just a number,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 224.64,
+            "end": 227.32,
+            "text": " you will want to put such things in the form,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 227.32,
+            "end": 229.07999999999998,
+            "text": " so I want to tell you,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 229.07999999999998,
+            "end": 232.04,
+            "text": " that the input tag that you put in the form,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 232.04,
+            "end": 233.23999999999998,
+            "text": " and there is a label tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 233.23999999999998,
+            "end": 235.72,
+            "text": " which is used to label that input,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 235.72,
+            "end": 236.48,
+            "text": " so what I will do here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 236.48,
+            "end": 237.0,
+            "text": " you see,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 237.0,
+            "end": 238.88,
+            "text": " the simplest input tag is,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 238.88,
+            "end": 240.0,
+            "text": " type is equal to text,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 240.0,
+            "end": 242.48,
+            "text": " so I will put the input type is equal to text here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 242.48,
+            "end": 243.28,
+            "text": " and you see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 243.28,
+            "end": 245.48,
+            "text": " if I zoom out and show you,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 245.48,
+            "end": 245.92,
+            "text": " so see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 245.92,
+            "end": 247.16,
+            "text": " input type is equal to text,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 247.16,
+            "end": 248.28,
+            "text": " name is equal to username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 248.28,
+            "end": 248.79999999999998,
+            "text": " placeholder,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 248.79999999999998,
+            "end": 249.88,
+            "text": " enter your username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 249.88,
+            "end": 251.72,
+            "text": " and it will look something like this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 251.72,
+            "end": 253.0,
+            "text": " that is, you can say here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 253.0,
+            "end": 254.12,
+            "text": " enter your username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 254.12,
+            "end": 255.84,
+            "text": " and the user in front of you,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 255.84,
+            "end": 257.52,
+            "text": " will have to enter the username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 257.52,
+            "end": 259.04,
+            "text": " I write an H1 here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 259.04,
+            "end": 260.2,
+            "text": " and I write here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 260.2,
+            "end": 261.28000000000003,
+            "text": " say,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 261.28000000000003,
+            "end": 265.44,
+            "text": " form to apply for TA,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 265.44,
+            "end": 267.6,
+            "text": " for Sigma web dev TA,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 267.6,
+            "end": 273.28000000000003,
+            "text": " Sigma web development course TA,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 273.28000000000003,
+            "end": 275.28000000000003,
+            "text": " suppose we are hiring teaching assistants,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 275.28000000000003,
+            "end": 276.84000000000003,
+            "text": " for the Sigma web development course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 276.84000000000003,
+            "end": 279.04,
+            "text": " so we can write something like this here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 279.04,
+            "end": 279.64,
+            "text": " by the way,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 279.64,
+            "end": 280.64,
+            "text": " I have put the subtitles,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 280.64,
+            "end": 281.84000000000003,
+            "text": " if you have not accessed the playlist,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 281.84000000000003,
+            "end": 283.04,
+            "text": " then do access it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 283.04,
+            "end": 284.24,
+            "text": " and along with that,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 284.24,
+            "end": 285.64,
+            "text": " I will show you one more thing,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 285.64,
+            "end": 287.24,
+            "text": " so these subtitles are quite funny,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 287.24,
+            "end": 287.84,
+            "text": " I will show you,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 287.84,
+            "end": 288.84,
+            "text": " write Sigma batch OP,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 288.84,
+            "end": 291.44,
+            "text": " and give your village land to me,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 291.44,
+            "end": 293.24,
+            "text": " means if any English person is watching this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 293.24,
+            "end": 294.44,
+            "text": " or if any person is watching,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 294.44,
+            "end": 295.64,
+            "text": " who does not know Hindi at all,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 295.64,
+            "end": 296.24,
+            "text": " he will say,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 296.24,
+            "end": 297.64,
+            "text": " what happened so far,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 297.64,
+            "end": 298.84,
+            "text": " and give your village land to me,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 298.84,
+            "end": 300.24,
+            "text": " I find it quite easy,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 300.24,
+            "end": 300.44,
+            "text": " anyway,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 300.44,
+            "end": 301.44,
+            "text": " now you can see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 301.44,
+            "end": 302.64,
+            "text": " I have put the H1 here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 302.64,
+            "end": 303.64,
+            "text": " which is our heading,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 303.64,
+            "end": 304.44,
+            "text": " this is our main heading,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 304.44,
+            "end": 305.44,
+            "text": " enter your username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 305.44,
+            "end": 306.64,
+            "text": " this is our input tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 306.64,
+            "end": 307.44,
+            "text": " along with the input tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 307.44,
+            "end": 309.03999999999996,
+            "text": " we use the label tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 309.03999999999996,
+            "end": 310.03999999999996,
+            "text": " now whose label is this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 310.03999999999996,
+            "end": 311.03999999999996,
+            "text": " so for is equal to,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 311.03999999999996,
+            "end": 312.03999999999996,
+            "text": " I will write its ID,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 312.03999999999996,
+            "end": 313.64,
+            "text": " means I will write its ID,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 313.64,
+            "end": 315.03999999999996,
+            "text": " username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 315.04,
+            "end": 316.44,
+            "text": " and for is equal to,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 316.44,
+            "end": 317.04,
+            "text": " what I will do,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 317.04,
+            "end": 319.04,
+            "text": " I will put its ID in for is equal to,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 319.84000000000003,
+            "end": 320.84000000000003,
+            "text": " now what is this ID,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 320.84000000000003,
+            "end": 322.04,
+            "text": " I will tell you this later,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 322.04,
+            "end": 322.44,
+            "text": " for now,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 322.44,
+            "end": 323.04,
+            "text": " you just understand this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 323.04,
+            "end": 324.64000000000004,
+            "text": " this is a unique identifier of an element,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 324.64000000000004,
+            "end": 327.44,
+            "text": " to identify this element uniquely,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 327.44,
+            "end": 328.64000000000004,
+            "text": " like your Aadhar number,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 328.64000000000004,
+            "end": 329.84000000000003,
+            "text": " it cannot be anyone else,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 329.84000000000003,
+            "end": 330.44,
+            "text": " in the same way,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 330.44,
+            "end": 331.84000000000003,
+            "text": " this ID username has been given to it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 331.84000000000003,
+            "end": 333.24,
+            "text": " now it cannot be given to anyone else,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 333.24,
+            "end": 334.24,
+            "text": " this is the ID,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 334.24,
+            "end": 335.44,
+            "text": " I will tell you more in detail later,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 335.44,
+            "end": 336.24,
+            "text": " but now understand this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 336.24,
+            "end": 338.04,
+            "text": " so I wrote label for is equal to username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 338.04,
+            "end": 338.64000000000004,
+            "text": " wrote input here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 338.64000000000004,
+            "end": 339.84000000000003,
+            "text": " and you can see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 339.84000000000003,
+            "end": 342.64000000000004,
+            "text": " that the label will come here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 342.64000000000004,
+            "end": 343.64000000000004,
+            "text": " so here I am seeing,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 343.64,
+            "end": 345.64,
+            "text": " I have not put anything in the label,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 345.64,
+            "end": 348.64,
+            "text": " so I will put enter your username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 348.64,
+            "end": 349.64,
+            "text": " and you can see,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 349.64,
+            "end": 350.64,
+            "text": " as soon as I put this here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 350.64,
+            "end": 351.64,
+            "text": " you will get to see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 351.64,
+            "end": 352.64,
+            "text": " enter your username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 352.64,
+            "end": 354.64,
+            "text": " after this you can enter your username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 354.64,
+            "end": 355.64,
+            "text": " along with that,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 355.64,
+            "end": 356.64,
+            "text": " you can put anything here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 356.64,
+            "end": 357.64,
+            "text": " enter your expertise,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 357.64,
+            "end": 358.64,
+            "text": " suppose I want to ask here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 358.64,
+            "end": 359.64,
+            "text": " what is your gender,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 359.64,
+            "end": 361.64,
+            "text": " so I can do something like this here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 361.64,
+            "end": 362.64,
+            "text": " and you see,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 362.64,
+            "end": 363.64,
+            "text": " enter your gender,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 363.64,
+            "end": 364.64,
+            "text": " and as soon as I did this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 364.64,
+            "end": 366.64,
+            "text": " here I can ask you from male or female,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 366.64,
+            "end": 367.64,
+            "text": " what is it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 367.64,
+            "end": 368.64,
+            "text": " now what happens here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 368.64,
+            "end": 370.64,
+            "text": " sometimes we wrap it in div,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 370.64,
+            "end": 371.64,
+            "text": " what is div,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 371.64,
+            "end": 372.64,
+            "text": " div is our,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 372.64,
+            "end": 373.64,
+            "text": " our block element,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 373.64,
+            "end": 376.64,
+            "text": " and what are inline and block elements,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 376.64,
+            "end": 378.64,
+            "text": " I have not told you in this course yet,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 378.64,
+            "end": 380.64,
+            "text": " but I will tell you in the coming videos,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 380.64,
+            "end": 381.64,
+            "text": " so for now you just understand this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 381.64,
+            "end": 382.64,
+            "text": " to give a new space,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 382.64,
+            "end": 383.64,
+            "text": " I am putting it in div,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 383.64,
+            "end": 385.64,
+            "text": " so as soon as I put it in div,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 385.64,
+            "end": 386.64,
+            "text": " it will come in new space,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 386.64,
+            "end": 388.64,
+            "text": " yes, there is also a br tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 388.64,
+            "end": 389.64,
+            "text": " there is also a br tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 389.64,
+            "end": 390.64,
+            "text": " with which line break comes,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 390.64,
+            "end": 391.64,
+            "text": " but I don't prefer br tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 391.64,
+            "end": 393.64,
+            "text": " and you will get to know why,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 393.64,
+            "end": 396.64,
+            "text": " why we don't want to bloat our html with br tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 396.64,
+            "end": 399.64,
+            "text": " you will get to know this in the coming videos,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 399.64,
+            "end": 400.64,
+            "text": " now you see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 400.64,
+            "end": 401.64,
+            "text": " enter your username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 401.64,
+            "end": 402.64,
+            "text": " here male or female,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 402.64,
+            "end": 403.64,
+            "text": " what is it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 403.64,
+            "end": 404.64,
+            "text": " now you see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 404.64,
+            "end": 405.64,
+            "text": " as soon as I click on female,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 405.64,
+            "end": 407.64,
+            "text": " this radio button is selected,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 407.64,
+            "end": 408.64,
+            "text": " I am clicking on male,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 408.64,
+            "end": 409.64,
+            "text": " this is selected,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 409.64,
+            "end": 410.64,
+            "text": " why is this happening,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 410.64,
+            "end": 411.64,
+            "text": " because the label of this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 411.64,
+            "end": 413.64,
+            "text": " I have made it for is equal to female,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 413.64,
+            "end": 414.64,
+            "text": " and here I have put id female,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 414.64,
+            "end": 415.64,
+            "text": " you see,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 415.64,
+            "end": 416.64,
+            "text": " and with that you see,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 416.64,
+            "end": 418.64,
+            "text": " I have put the same name of both of them,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 418.64,
+            "end": 419.64,
+            "text": " here name is equal to gender,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 419.64,
+            "end": 421.64,
+            "text": " I have also put this input tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 421.64,
+            "end": 422.64,
+            "text": " and name is equal to gender,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 422.64,
+            "end": 424.64,
+            "text": " I have also put this input radio tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 424.64,
+            "end": 427.64,
+            "text": " and as soon as we have written type is equal to radio,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 427.64,
+            "end": 428.64,
+            "text": " it means this is a radio button,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 428.64,
+            "end": 429.64,
+            "text": " and if we have made its name the same,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 429.64,
+            "end": 432.64,
+            "text": " then only one of these can be selected at a time,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 432.64,
+            "end": 433.64,
+            "text": " means if I select this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 433.64,
+            "end": 434.64,
+            "text": " then only this will happen,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 434.64,
+            "end": 435.64,
+            "text": " if I select this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 435.64,
+            "end": 436.64,
+            "text": " then only this will happen,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 436.64,
+            "end": 437.64,
+            "text": " now I will show you one thing,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 437.64,
+            "end": 439.64,
+            "text": " if I make a mistake in the id in the label form,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 439.64,
+            "end": 441.64,
+            "text": " and here also in the form id,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 441.64,
+            "end": 442.64,
+            "text": " means I don't make a mistake in the first one,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 442.64,
+            "end": 443.64,
+            "text": " I make a mistake in the second one,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 443.64,
+            "end": 446.64,
+            "text": " so when I click on the female of the second one,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 446.64,
+            "end": 447.64,
+            "text": " see it will not be selected,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 447.64,
+            "end": 448.64,
+            "text": " I am clicking,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 448.64,
+            "end": 449.64,
+            "text": " it is not being selected,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 449.64,
+            "end": 450.64,
+            "text": " I am clicking on male,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 450.64,
+            "end": 451.64,
+            "text": " it is being selected,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 451.64,
+            "end": 452.64,
+            "text": " so to select the female,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 452.64,
+            "end": 453.64,
+            "text": " I will have to click on it here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 453.64,
+            "end": 454.64,
+            "text": " you see,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 454.64,
+            "end": 455.64,
+            "text": " so what I should do,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 455.64,
+            "end": 456.64,
+            "text": " always for is equal to,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 456.64,
+            "end": 457.64,
+            "text": " the input tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 457.64,
+            "end": 458.64,
+            "text": " its id should be put,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 458.64,
+            "end": 459.64,
+            "text": " so you can see,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 459.64,
+            "end": 462.64,
+            "text": " here I have put the label for is equal to female,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 462.64,
+            "end": 464.64,
+            "text": " along with that we have an input tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 464.64,
+            "end": 466.64,
+            "text": " which is type is equal to check box,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 466.64,
+            "end": 467.64,
+            "text": " now see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 467.64,
+            "end": 469.64,
+            "text": " if I put the input of type is equal to check box,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 469.64,
+            "end": 471.64,
+            "text": " I will do this work by putting it in div,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 471.64,
+            "end": 472.64,
+            "text": " and by right clicking,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 472.64,
+            "end": 473.64,
+            "text": " as soon as I do the format document,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 473.64,
+            "end": 475.64,
+            "text": " our document will be very good,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 475.64,
+            "end": 476.64,
+            "text": " means its formatting,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 476.64,
+            "end": 478.64,
+            "text": " indents will be very good,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 478.64,
+            "end": 479.64,
+            "text": " now see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 479.64,
+            "end": 481.64,
+            "text": " here subscribe to newsletter,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 481.64,
+            "end": 482.64,
+            "text": " here I can check it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 482.64,
+            "end": 485.64,
+            "text": " and the difference between radio button and check box is,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 485.64,
+            "end": 487.64,
+            "text": " you can check the check box,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 487.64,
+            "end": 488.64,
+            "text": " here if you want,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 488.64,
+            "end": 489.64,
+            "text": " male or female,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 489.64,
+            "end": 490.64,
+            "text": " or any of the options,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 490.64,
+            "end": 492.64,
+            "text": " you can select it like this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 492.64,
+            "end": 494.64,
+            "text": " after this we have,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 494.64,
+            "end": 496.64,
+            "text": " text area and select tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 496.64,
+            "end": 498.64,
+            "text": " and I will show you what it is,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 498.64,
+            "end": 500.64,
+            "text": " so text area and select tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 500.64,
+            "end": 501.64,
+            "text": " it works like this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 501.64,
+            "end": 503.64,
+            "text": " as soon as you copy the text area,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 503.64,
+            "end": 505.64,
+            "text": " and I will show you by putting it here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 505.64,
+            "end": 506.64,
+            "text": " text area,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 506.64,
+            "end": 508.64,
+            "text": " so text area input type is equal to text,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 508.64,
+            "end": 510.64,
+            "text": " but it has rows and column attribute,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 510.64,
+            "end": 513.64,
+            "text": " which helps you to make its size small,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 513.64,
+            "end": 514.64,
+            "text": " now see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 514.64,
+            "end": 515.64,
+            "text": " the placeholder inside it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 515.64,
+            "end": 516.64,
+            "text": " I have given,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 516.64,
+            "end": 517.64,
+            "text": " enter your comment here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 517.64,
+            "end": 519.64,
+            "text": " so I have given enter your comment here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 519.64,
+            "end": 520.64,
+            "text": " ideally,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 520.64,
+            "end": 521.64,
+            "text": " we will keep it empty,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 521.64,
+            "end": 523.64,
+            "text": " or we will not give new line in it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 523.64,
+            "end": 524.64,
+            "text": " so I will paste it here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 524.64,
+            "end": 525.64,
+            "text": " enter your comment here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 525.64,
+            "end": 528.64,
+            "text": " and now it will reach to the left side,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 528.64,
+            "end": 529.64,
+            "text": " I will show you,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 529.64,
+            "end": 530.64,
+            "text": " so it has reached to the left side,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 530.64,
+            "end": 531.64,
+            "text": " enter your comment here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 531.64,
+            "end": 534.64,
+            "text": " and any user can put his comment here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 534.64,
+            "end": 537.64,
+            "text": " now see I have put the content of text area,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 537.64,
+            "end": 538.64,
+            "text": " enter your comment here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 538.64,
+            "end": 540.64,
+            "text": " so ideally you will not want to do this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 540.64,
+            "end": 542.64,
+            "text": " you will want to keep the text area empty,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 542.64,
+            "end": 543.64,
+            "text": " and you want to put a label,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 543.64,
+            "end": 544.64,
+            "text": " and you can say,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 544.64,
+            "end": 546.64,
+            "text": " label for is equal to comment,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 546.64,
+            "end": 548.64,
+            "text": " and definitely we will put id here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 548.64,
+            "end": 549.64,
+            "text": " whenever we put for,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 549.64,
+            "end": 550.64,
+            "text": " so inside for,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 550.64,
+            "end": 552.64,
+            "text": " the element for which it is,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 552.64,
+            "end": 553.64,
+            "text": " its id,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 553.64,
+            "end": 554.64,
+            "text": " now see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 554.64,
+            "end": 556.64,
+            "text": " enter your comment,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 556.64,
+            "end": 557.64,
+            "text": " if I write here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 557.64,
+            "end": 559.64,
+            "text": " so what will happen,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 559.64,
+            "end": 560.64,
+            "text": " enter your comment,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 560.64,
+            "end": 561.64,
+            "text": " if I write enter your comment,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 561.64,
+            "end": 562.64,
+            "text": " then enter your comment will come here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 562.64,
+            "end": 563.64,
+            "text": " now you will say,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 563.64,
+            "end": 564.64,
+            "text": " this is not styled properly,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 564.64,
+            "end": 566.64,
+            "text": " so this style is not properly,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 566.64,
+            "end": 568.64,
+            "text": " because we will style it with CSS later,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 568.64,
+            "end": 570.64,
+            "text": " for now I will just put br tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 570.64,
+            "end": 572.64,
+            "text": " but I don't recommend br tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 572.64,
+            "end": 573.64,
+            "text": " I am telling you again,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 573.64,
+            "end": 575.64,
+            "text": " I don't recommend br tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 575.64,
+            "end": 577.64,
+            "text": " because br tag has problems,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 577.64,
+            "end": 579.64,
+            "text": " by the way you should know br tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 579.64,
+            "end": 580.64,
+            "text": " it is a line break tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 580.64,
+            "end": 581.64,
+            "text": " it has a line break,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 581.64,
+            "end": 583.64,
+            "text": " now you will think everything is fine,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 583.64,
+            "end": 585.64,
+            "text": " you will say what is the problem in br tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 585.64,
+            "end": 586.64,
+            "text": " but I will tell you,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 586.64,
+            "end": 588.64,
+            "text": " br tag is something that I don't recommend,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 588.64,
+            "end": 589.64,
+            "text": " it is not like that,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 589.64,
+            "end": 590.64,
+            "text": " you don't have to use it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 590.64,
+            "end": 591.64,
+            "text": " but I don't recommend using it all the time,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 591.64,
+            "end": 592.64,
+            "text": " means what happens,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 592.64,
+            "end": 594.64,
+            "text": " people think the easiest thing is to put br tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 594.64,
+            "end": 596.64,
+            "text": " and keep adding new spaces,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 596.64,
+            "end": 598.64,
+            "text": " I oppose this thing a lot,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 598.64,
+            "end": 599.64,
+            "text": " so I will copy this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 599.64,
+            "end": 600.64,
+            "text": " I will show you select tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 600.64,
+            "end": 601.64,
+            "text": " something like this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 601.64,
+            "end": 602.64,
+            "text": " and you see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 602.64,
+            "end": 604.64,
+            "text": " as soon as I put select tag here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 604.64,
+            "end": 605.64,
+            "text": " I put it inside div,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 605.64,
+            "end": 607.64,
+            "text": " so what happens in select,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 607.64,
+            "end": 608.64,
+            "text": " you get some options,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 608.64,
+            "end": 610.64,
+            "text": " the syntax of select is something like this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 610.64,
+            "end": 611.64,
+            "text": " making apple,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 611.64,
+            "end": 614.64,
+            "text": " and you can use any one of the three,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 614.64,
+            "end": 615.64,
+            "text": " now you see here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 615.64,
+            "end": 617.64,
+            "text": " any one of the three can be used,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 617.64,
+            "end": 618.64,
+            "text": " and what I did here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 618.64,
+            "end": 619.64,
+            "text": " value is equal to apple,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 619.64,
+            "end": 620.64,
+            "text": " first I made select tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 620.64,
+            "end": 622.64,
+            "text": " gave name is equal to fruits,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 622.64,
+            "end": 624.64,
+            "text": " then option value is equal to apple,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 624.64,
+            "end": 625.64,
+            "text": " option value is equal to banana,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 625.64,
+            "end": 627.64,
+            "text": " option value is equal to cherry,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 627.64,
+            "end": 629.64,
+            "text": " when we will parse this form data,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 629.64,
+            "end": 631.64,
+            "text": " then I will tell you in javascript part,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 631.64,
+            "end": 634.64,
+            "text": " how to send this data to server,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 634.64,
+            "end": 635.64,
+            "text": " so about form,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 635.64,
+            "end": 637.64,
+            "text": " there are many things remaining,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 637.64,
+            "end": 638.64,
+            "text": " I will tell you,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 638.64,
+            "end": 639.64,
+            "text": " so stay tuned for that,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 639.64,
+            "end": 641.64,
+            "text": " this was about forms,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 641.64,
+            "end": 643.64,
+            "text": " I wanted to tell you all the elements of form,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 643.64,
+            "end": 644.64,
+            "text": " in this video,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 644.64,
+            "end": 646.64,
+            "text": " and with that I told you select tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 646.64,
+            "end": 647.64,
+            "text": " and all these things,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 647.64,
+            "end": 648.64,
+            "text": " about form,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 648.64,
+            "end": 650.64,
+            "text": " the rest of the attributes,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 650.64,
+            "end": 651.64,
+            "text": " like action,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 651.64,
+            "end": 654.64,
+            "text": " you can submit action on any page,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 654.64,
+            "end": 656.64,
+            "text": " where will the form handle,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 656.64,
+            "end": 657.64,
+            "text": " you can give that data here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 657.64,
+            "end": 659.64,
+            "text": " then method is get request or post request,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 659.64,
+            "end": 661.64,
+            "text": " I will tell you the difference in these two,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 661.64,
+            "end": 663.64,
+            "text": " but I told you in a very rough way,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 663.64,
+            "end": 665.64,
+            "text": " that get request is a very simple request,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 665.64,
+            "end": 667.64,
+            "text": " post request is used when,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 667.64,
+            "end": 669.64,
+            "text": " big data is to be sent to server,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 669.64,
+            "end": 670.64,
+            "text": " because get request has a limit,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 670.64,
+            "end": 672.64,
+            "text": " in post request you can send a lot of data,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 672.64,
+            "end": 675.64,
+            "text": " in get request we don't even send passwords,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 675.64,
+            "end": 677.64,
+            "text": " we send with the help of post request,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 677.64,
+            "end": 680.64,
+            "text": " now here I told you the method,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 680.64,
+            "end": 681.64,
+            "text": " what happens in name,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 681.64,
+            "end": 682.64,
+            "text": " name is equal to username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 682.64,
+            "end": 684.64,
+            "text": " means we mark it with name,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 684.64,
+            "end": 685.64,
+            "text": " if we mark with name,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 685.64,
+            "end": 686.64,
+            "text": " then server will know,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 686.64,
+            "end": 688.64,
+            "text": " which key value is corresponding,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 688.64,
+            "end": 690.64,
+            "text": " so key value will go to server,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 690.64,
+            "end": 691.64,
+            "text": " according to name,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 691.64,
+            "end": 693.64,
+            "text": " its name and value will go,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 693.64,
+            "end": 694.64,
+            "text": " so we will see this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 694.64,
+            "end": 695.64,
+            "text": " when we will do server side processing,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 695.64,
+            "end": 697.64,
+            "text": " what is placeholder,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 697.64,
+            "end": 699.64,
+            "text": " placeholder means what will be written inside,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 699.64,
+            "end": 700.64,
+            "text": " like here enter your username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 700.64,
+            "end": 701.64,
+            "text": " placeholder,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 701.64,
+            "end": 702.64,
+            "text": " if I click on this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 702.64,
+            "end": 704.64,
+            "text": " so enter your username is not written inside,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 704.64,
+            "end": 705.64,
+            "text": " I will write anything,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 705.64,
+            "end": 706.64,
+            "text": " see this came,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 706.64,
+            "end": 708.64,
+            "text": " but enter your username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 708.64,
+            "end": 709.64,
+            "text": " is telling me here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 709.64,
+            "end": 711.64,
+            "text": " that I have to put username inside,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 711.64,
+            "end": 713.64,
+            "text": " then what is required,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 713.64,
+            "end": 715.64,
+            "text": " you have to require it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 715.64,
+            "end": 717.64,
+            "text": " otherwise your form will not be submitted,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 717.64,
+            "end": 719.64,
+            "text": " so we will use this a lot,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 719.64,
+            "end": 721.64,
+            "text": " then after this we have autofocus,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 721.64,
+            "end": 723.64,
+            "text": " what does autofocus do,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 723.64,
+            "end": 725.64,
+            "text": " autofocus automatically focuses the cursor,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 725.64,
+            "end": 727.64,
+            "text": " so I will show you the magic of autofocus,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 727.64,
+            "end": 729.64,
+            "text": " so if you have written here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 729.64,
+            "end": 731.64,
+            "text": " autofocus inside input tag,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 731.64,
+            "end": 733.64,
+            "text": " so enter your username,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 733.64,
+            "end": 734.64,
+            "text": " I have written autofocus,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 734.64,
+            "end": 735.64,
+            "text": " now I will reload it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 735.64,
+            "end": 736.64,
+            "text": " so see if I type on this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 736.64,
+            "end": 738.64,
+            "text": " then automatically focus will be on it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 738.64,
+            "end": 740.64,
+            "text": " so by autofocus,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 740.64,
+            "end": 742.64,
+            "text": " whatever you type,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 742.64,
+            "end": 743.64,
+            "text": " will be typed here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 743.64,
+            "end": 745.64,
+            "text": " I hope you are understanding these things,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 745.64,
+            "end": 747.64,
+            "text": " now validation attributes,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 747.64,
+            "end": 749.64,
+            "text": " I have told you the requirement,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 749.64,
+            "end": 750.64,
+            "text": " you can give pattern,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 750.64,
+            "end": 752.64,
+            "text": " in which you can give regular expression pattern,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 752.64,
+            "end": 753.64,
+            "text": " now don't get confused,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 753.64,
+            "end": 755.64,
+            "text": " don't say what are you talking,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 755.64,
+            "end": 757.64,
+            "text": " we don't know regular expression,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 757.64,
+            "end": 758.64,
+            "text": " so I am sitting here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 758.64,
+            "end": 759.64,
+            "text": " I will teach you all things,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 759.64,
+            "end": 760.64,
+            "text": " but you understand that,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 760.64,
+            "end": 762.64,
+            "text": " we will accept only one particular pattern,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 762.64,
+            "end": 764.64,
+            "text": " if we have put pattern is equal to this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 764.64,
+            "end": 766.64,
+            "text": " then you can't put anything other than this pattern,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 766.64,
+            "end": 770.64,
+            "text": " so you should know this thing here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 770.64,
+            "end": 772.64,
+            "text": " so I hope you are enjoying this video,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 772.64,
+            "end": 773.64,
+            "text": " and with that,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 773.64,
+            "end": 774.64,
+            "text": " in comment section,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 774.64,
+            "end": 776.64,
+            "text": " do write sigma batch op,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 776.64,
+            "end": 777.64,
+            "text": " and in first video,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 777.64,
+            "end": 779.64,
+            "text": " please review this course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 779.64,
+            "end": 781.64,
+            "text": " because still many people ask me,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 781.64,
+            "end": 783.64,
+            "text": " should I do this course or not,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 783.64,
+            "end": 784.64,
+            "text": " it is free course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 784.64,
+            "end": 785.64,
+            "text": " so people don't value,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 785.64,
+            "end": 786.64,
+            "text": " they say this course is free,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 786.64,
+            "end": 788.64,
+            "text": " so we should watch it,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 788.64,
+            "end": 789.64,
+            "text": " or take any paid course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 789.64,
+            "end": 790.64,
+            "text": " and for those people also,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 790.64,
+            "end": 791.64,
+            "text": " I would like to give a note,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 791.64,
+            "end": 792.64,
+            "text": " who told me that,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 792.64,
+            "end": 794.64,
+            "text": " we have taken paid course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 794.64,
+            "end": 795.64,
+            "text": " now what to do,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 795.64,
+            "end": 796.64,
+            "text": " we should collect that money,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 796.64,
+            "end": 798.64,
+            "text": " or we should join sigma batch,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 798.64,
+            "end": 800.64,
+            "text": " you should join sigma batch,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 800.64,
+            "end": 801.64,
+            "text": " cut your losses,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 801.64,
+            "end": 802.64,
+            "text": " and join sigma batch,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 802.64,
+            "end": 805.64,
+            "text": " because what is the quality of this course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 805.64,
+            "end": 806.64,
+            "text": " I don't think,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 806.64,
+            "end": 807.64,
+            "text": " I need to tell you,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 807.64,
+            "end": 809.64,
+            "text": " so you should do this,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 809.64,
+            "end": 811.64,
+            "text": " you will get everything here,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 811.64,
+            "end": 812.64,
+            "text": " I am telling you,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 812.64,
+            "end": 813.64,
+            "text": " free means,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 813.64,
+            "end": 815.64,
+            "text": " I was going to sell you for 10,000 rupees,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 815.64,
+            "end": 816.64,
+            "text": " that was the amount,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 816.64,
+            "end": 817.64,
+            "text": " which we fixed,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 817.64,
+            "end": 819.64,
+            "text": " I was going to sell you for 10,000 rupees,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 819.64,
+            "end": 820.64,
+            "text": " this course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 820.64,
+            "end": 821.64,
+            "text": " and I think there is nothing wrong,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 821.64,
+            "end": 822.64,
+            "text": " in selling any course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 822.64,
+            "end": 823.64,
+            "text": " if anyone is selling,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 823.64,
+            "end": 824.64,
+            "text": " there is nothing wrong,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 824.64,
+            "end": 825.64,
+            "text": " in selling any course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 825.64,
+            "end": 826.64,
+            "text": " but the thing is,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 826.64,
+            "end": 827.64,
+            "text": " if you have bought any other course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 827.64,
+            "end": 828.64,
+            "text": " and you still feel,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 828.64,
+            "end": 830.64,
+            "text": " that sigma is a very good course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 830.64,
+            "end": 831.64,
+            "text": " which is there,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 831.64,
+            "end": 832.64,
+            "text": " then you should join,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 832.64,
+            "end": 833.64,
+            "text": " cut your losses and join,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 833.64,
+            "end": 835.64,
+            "text": " because once you make your career,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 835.64,
+            "end": 836.64,
+            "text": " then in the future,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 836.64,
+            "end": 837.64,
+            "text": " you will not need all these things,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 837.64,
+            "end": 838.64,
+            "text": " in the future,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 838.64,
+            "end": 839.64,
+            "text": " if you look back,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 839.64,
+            "end": 840.64,
+            "text": " then you will also say,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 840.64,
+            "end": 842.64,
+            "text": " yes, we took a paid course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 842.64,
+            "end": 843.64,
+            "text": " then we took a free course,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 843.64,
+            "end": 844.64,
+            "text": " from which we understood,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 844.64,
+            "end": 846.64,
+            "text": " and once you become a carrier,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 846.64,
+            "end": 847.64,
+            "text": " then all these things,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 847.64,
+            "end": 848.64,
+            "text": " will not matter in the future,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 848.64,
+            "end": 850.64,
+            "text": " so do what is right for you,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 850.64,
+            "end": 853.64,
+            "text": " and you work while understanding your right and wrong,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 853.64,
+            "end": 855.64,
+            "text": " I hope you are understanding things,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 855.64,
+            "end": 856.64,
+            "text": " so like the video,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 856.64,
+            "end": 857.64,
+            "text": " access the playlist,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 857.64,
+            "end": 858.64,
+            "text": " subscribe to the channel,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 858.64,
+            "end": 860.64,
+            "text": " and in the comment section below,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 860.64,
+            "end": 861.64,
+            "text": " writing sigma batch op,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 861.64,
+            "end": 863.64,
+            "text": " name your village and town,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 863.64,
+            "end": 864.64,
+            "text": " for now,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 864.64,
+            "end": 865.64,
+            "text": " that's all in this video,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 865.64,
+            "end": 867.64,
+            "text": " thank you so much for watching this video,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 867.64,
+            "end": 870.64,
+            "text": " and I will see you next time,"
+        },
+        {
+            "number": "7",
+            "title": "Forms and input tags in HTML",
+            "start": 870.64,
+            "end": 892.64,
+            "text": " music."
+        }
+    ],
+    "text": " In this video, we will know what are forms and what is the input tag in the form. Using the form is a very important element of some websites because through the form, you submit data from client to server. These are the forms that you see on contact pages, Google forms or enquiry forms. On flight or railway ticket, the date and time, where to go and all these details we put, these are also submitted through the HTML forms. In the last video, very few people liked it. I will request you to like this video with high energy so that we can maintain high energy throughout the course. So let's go to the computer screen, see about the forms, see about the input tags and see some best practices. Let's roll the intro. Intro So guys, I have come to my computer screen and now see I am going to make a folder here quickly whose name I am going to keep video 6 because this is the sixth video, I will do it separately, I will do open with code. I have already told you all this and here I am going to make it quickly index.html and by putting an exclamation mark in it, what will I do, I will wrap the view word, I will turn on the screen cast mode and you will see here, I will write forms, let's learn it. Okay, so I have set the title of this page here. And what happened by setting the title, that the title will be visible in the actual on our page. Here I want to tell you a very important setting, the show preview one, now many of you have also pointed out to me in the comment that you have to click so many times, can you do something? Yes, you can click on the gear below, click on settings and after clicking on settings, what you simply do, write live preview here, live preview and we can actually set it such that whenever we click, then what happens that it will open on the external browser. Okay, so now see I will close everything, as soon as I click here, it will open on the external browser and I come to my browser and the playlist of the Sigma web development course is being accessed by clicking on the star and here on the bookmark, but now I want to tell you that as soon as we click here, you see it opened, so if you want this, then do this, but sometimes what happens is that you will also prefer side by side view and when would you like to do that? When you are actually working on a design using HTML, CSS, so whenever you are working on design, definitely you will want to see live preview of it here, which is why this extension was made and it was made different from the live server so that you can see the preview on the side, now what we will do here, we will know about the forms, what is a form? You know the name, form means like a railway form, we fill it and it becomes our reservation, along with that, we fill the form of IIT JEE, fill the form of NEET, fill the form of any exam, so that our data can reach those who want it, okay, so this is the form, HTML is a form tag, now as soon as you write the form, you will hit enter, in this way, the first question will ask you, what is the action of your form, I will tell you a very quick difference between GET request and POST request, GET request is a very simple request, and POST request is sent in most of the cases, when we have to give a lot of data, like whenever our form will be POST, then in most of the cases, we will use POST request, and GET request is a very simple request, that we just have to tell the server something, and that's it, or we have to hit the server with a request, that's it, but if you didn't understand this thing, that should be fine, there is no problem, because we are going to do this in detail further, so form action is equal to POST, I have written here, now I can show some input tags in it, I will tell you what are input tags, that what elements will come in your form, like you can put a date, you can put in the form, that tell the name, you can say, tell the phone number, you can say, what is your age, it can be just a number, you will want to put such things in the form, so I want to tell you, that the input tag that you put in the form, and there is a label tag, which is used to label that input, so what I will do here, you see, the simplest input tag is, type is equal to text, so I will put the input type is equal to text here, and you see here, if I zoom out and show you, so see here, input type is equal to text, name is equal to username, placeholder, enter your username, and it will look something like this, that is, you can say here, enter your username, and the user in front of you, will have to enter the username, I write an H1 here, and I write here, say, form to apply for TA, for Sigma web dev TA, Sigma web development course TA, suppose we are hiring teaching assistants, for the Sigma web development course, so we can write something like this here, by the way, I have put the subtitles, if you have not accessed the playlist, then do access it, and along with that, I will show you one more thing, so these subtitles are quite funny, I will show you, write Sigma batch OP, and give your village land to me, means if any English person is watching this, or if any person is watching, who does not know Hindi at all, he will say, what happened so far, and give your village land to me, I find it quite easy, anyway, now you can see here, I have put the H1 here, which is our heading, this is our main heading, enter your username, this is our input tag, along with the input tag, we use the label tag, now whose label is this, so for is equal to, I will write its ID, means I will write its ID, username, and for is equal to, what I will do, I will put its ID in for is equal to, now what is this ID, I will tell you this later, for now, you just understand this, this is a unique identifier of an element, to identify this element uniquely, like your Aadhar number, it cannot be anyone else, in the same way, this ID username has been given to it, now it cannot be given to anyone else, this is the ID, I will tell you more in detail later, but now understand this, so I wrote label for is equal to username, wrote input here, and you can see here, that the label will come here, so here I am seeing, I have not put anything in the label, so I will put enter your username, and you can see, as soon as I put this here, you will get to see here, enter your username, after this you can enter your username, along with that, you can put anything here, enter your expertise, suppose I want to ask here, what is your gender, so I can do something like this here, and you see, enter your gender, and as soon as I did this, here I can ask you from male or female, what is it, now what happens here, sometimes we wrap it in div, what is div, div is our, our block element, and what are inline and block elements, I have not told you in this course yet, but I will tell you in the coming videos, so for now you just understand this, to give a new space, I am putting it in div, so as soon as I put it in div, it will come in new space, yes, there is also a br tag, there is also a br tag, with which line break comes, but I don't prefer br tag, and you will get to know why, why we don't want to bloat our html with br tag, you will get to know this in the coming videos, now you see here, enter your username, here male or female, what is it, now you see here, as soon as I click on female, this radio button is selected, I am clicking on male, this is selected, why is this happening, because the label of this, I have made it for is equal to female, and here I have put id female, you see, and with that you see, I have put the same name of both of them, here name is equal to gender, I have also put this input tag, and name is equal to gender, I have also put this input radio tag, and as soon as we have written type is equal to radio, it means this is a radio button, and if we have made its name the same, then only one of these can be selected at a time, means if I select this, then only this will happen, if I select this, then only this will happen, now I will show you one thing, if I make a mistake in the id in the label form, and here also in the form id, means I don't make a mistake in the first one, I make a mistake in the second one, so when I click on the female of the second one, see it will not be selected, I am clicking, it is not being selected, I am clicking on male, it is being selected, so to select the female, I will have to click on it here, you see, so what I should do, always for is equal to, the input tag, its id should be put, so you can see, here I have put the label for is equal to female, along with that we have an input tag, which is type is equal to check box, now see here, if I put the input of type is equal to check box, I will do this work by putting it in div, and by right clicking, as soon as I do the format document, our document will be very good, means its formatting, indents will be very good, now see here, here subscribe to newsletter, here I can check it, and the difference between radio button and check box is, you can check the check box, here if you want, male or female, or any of the options, you can select it like this, after this we have, text area and select tag, and I will show you what it is, so text area and select tag, it works like this, as soon as you copy the text area, and I will show you by putting it here, text area, so text area input type is equal to text, but it has rows and column attribute, which helps you to make its size small, now see here, the placeholder inside it, I have given, enter your comment here, so I have given enter your comment here, ideally, we will keep it empty, or we will not give new line in it, so I will paste it here, enter your comment here, and now it will reach to the left side, I will show you, so it has reached to the left side, enter your comment here, and any user can put his comment here, now see I have put the content of text area, enter your comment here, so ideally you will not want to do this, you will want to keep the text area empty, and you want to put a label, and you can say, label for is equal to comment, and definitely we will put id here, whenever we put for, so inside for, the element for which it is, its id, now see here, enter your comment, if I write here, so what will happen, enter your comment, if I write enter your comment, then enter your comment will come here, now you will say, this is not styled properly, so this style is not properly, because we will style it with CSS later, for now I will just put br tag, but I don't recommend br tag, I am telling you again, I don't recommend br tag, because br tag has problems, by the way you should know br tag, it is a line break tag, it has a line break, now you will think everything is fine, you will say what is the problem in br tag, but I will tell you, br tag is something that I don't recommend, it is not like that, you don't have to use it, but I don't recommend using it all the time, means what happens, people think the easiest thing is to put br tag, and keep adding new spaces, I oppose this thing a lot, so I will copy this, I will show you select tag, something like this, and you see here, as soon as I put select tag here, I put it inside div, so what happens in select, you get some options, the syntax of select is something like this, making apple, and you can use any one of the three, now you see here, any one of the three can be used, and what I did here, value is equal to apple, first I made select tag, gave name is equal to fruits, then option value is equal to apple, option value is equal to banana, option value is equal to cherry, when we will parse this form data, then I will tell you in javascript part, how to send this data to server, so about form, there are many things remaining, I will tell you, so stay tuned for that, this was about forms, I wanted to tell you all the elements of form, in this video, and with that I told you select tag, and all these things, about form, the rest of the attributes, like action, you can submit action on any page, where will the form handle, you can give that data here, then method is get request or post request, I will tell you the difference in these two, but I told you in a very rough way, that get request is a very simple request, post request is used when, big data is to be sent to server, because get request has a limit, in post request you can send a lot of data, in get request we don't even send passwords, we send with the help of post request, now here I told you the method, what happens in name, name is equal to username, means we mark it with name, if we mark with name, then server will know, which key value is corresponding, so key value will go to server, according to name, its name and value will go, so we will see this, when we will do server side processing, what is placeholder, placeholder means what will be written inside, like here enter your username, placeholder, if I click on this, so enter your username is not written inside, I will write anything, see this came, but enter your username, is telling me here, that I have to put username inside, then what is required, you have to require it, otherwise your form will not be submitted, so we will use this a lot, then after this we have autofocus, what does autofocus do, autofocus automatically focuses the cursor, so I will show you the magic of autofocus, so if you have written here, autofocus inside input tag, so enter your username, I have written autofocus, now I will reload it, so see if I type on this, then automatically focus will be on it, so by autofocus, whatever you type, will be typed here, I hope you are understanding these things, now validation attributes, I have told you the requirement, you can give pattern, in which you can give regular expression pattern, now don't get confused, don't say what are you talking, we don't know regular expression, so I am sitting here, I will teach you all things, but you understand that, we will accept only one particular pattern, if we have put pattern is equal to this, then you can't put anything other than this pattern, so you should know this thing here, so I hope you are enjoying this video, and with that, in comment section, do write sigma batch op, and in first video, please review this course, because still many people ask me, should I do this course or not, it is free course, so people don't value, they say this course is free, so we should watch it, or take any paid course, and for those people also, I would like to give a note, who told me that, we have taken paid course, now what to do, we should collect that money, or we should join sigma batch, you should join sigma batch, cut your losses, and join sigma batch, because what is the quality of this course, I don't think, I need to tell you, so you should do this, you will get everything here, I am telling you, free means, I was going to sell you for 10,000 rupees, that was the amount, which we fixed, I was going to sell you for 10,000 rupees, this course, and I think there is nothing wrong, in selling any course, if anyone is selling, there is nothing wrong, in selling any course, but the thing is, if you have bought any other course, and you still feel, that sigma is a very good course, which is there, then you should join, cut your losses and join, because once you make your career, then in the future, you will not need all these things, in the future, if you look back, then you will also say, yes, we took a paid course, then we took a free course, from which we understood, and once you become a carrier, then all these things, will not matter in the future, so do what is right for you, and you work while understanding your right and wrong, I hope you are understanding things, so like the video, access the playlist, subscribe to the channel, and in the comment section below, writing sigma batch op, name your village and town, for now, that's all in this video, thank you so much for watching this video, and I will see you next time, music."
+}

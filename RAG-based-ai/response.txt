@@ -1,0 +1,3 @@
+The label tag is taught in the 7th video, which is titled "Forms and input tags in HTML". You can find the relevant video by clicking on the number "7" and playing from the start time of 232.04 seconds.
+
+In this video, the label tag is discussed along with the input tag, and how they are used together to create a form. The teacher explains that the label tag is used to label the input tag, and provides an example of how to use them together.

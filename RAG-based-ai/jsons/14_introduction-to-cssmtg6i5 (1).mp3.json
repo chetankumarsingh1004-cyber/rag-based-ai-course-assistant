@@ -1,0 +1,1797 @@
+{
+    "chunks": [
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 0.0,
+            "end": 3.2800000000000002,
+            "text": " Guys, we are going to start CSS from today's video."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 3.2800000000000002,
+            "end": 5.28,
+            "text": " We have progressed a lot in this course."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 5.28,
+            "end": 7.28,
+            "text": " We have finished the whole HTML."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 7.28,
+            "end": 10.6,
+            "text": " And many of you showed a lot of enthusiasm."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 10.6,
+            "end": 13.280000000000001,
+            "text": " Don't decline your interest in this video at all."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 13.280000000000001,
+            "end": 15.76,
+            "text": " Like this video and with high energy,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 15.76,
+            "end": 18.84,
+            "text": " write Sigma batch OP in the comment section below."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 18.84,
+            "end": 21.76,
+            "text": " We have to maintain such high energy throughout the course."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 21.76,
+            "end": 24.32,
+            "text": " CSS stands for Cascading Style Sheets."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 24.32,
+            "end": 26.44,
+            "text": " And with the help of Cascading Style Sheets,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 26.44,
+            "end": 29.44,
+            "text": " we supplement HTML with some styles."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 29.44,
+            "end": 33.44,
+            "text": " HTML was never intended to create styled pages."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 33.44,
+            "end": 38.480000000000004,
+            "text": " HTML's work was to create a basic website structure."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 38.480000000000004,
+            "end": 41.760000000000005,
+            "text": " And CSS takes the responsibility of styling the page."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 41.760000000000005,
+            "end": 45.72,
+            "text": " CSS has selectors that help in selecting any element."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 45.72,
+            "end": 48.52,
+            "text": " I will tell you in this video what a selector is,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 48.52,
+            "end": 50.16,
+            "text": " how CSS is written."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 50.16,
+            "end": 53.44,
+            "text": " And in the coming videos, we are going to raise the bar like anything."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 53.44,
+            "end": 55.44,
+            "text": " We will make real-world websites."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 55.44,
+            "end": 59.64,
+            "text": " And such websites like Amazon, Flipkart, Netflix, YouTube,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 59.64,
+            "end": 62.76,
+            "text": " you will be capable of making all these websites."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 62.76,
+            "end": 64.75999999999999,
+            "text": " So, I am very excited."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 64.75999999999999,
+            "end": 66.36,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 66.36,
+            "end": 68.36,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 75.56,
+            "end": 77.56,
+            "text": " So, I have come to my computer screen."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 77.56,
+            "end": 79.56,
+            "text": " As always, I will make a folder here too."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 79.56,
+            "end": 82.68,
+            "text": " And I will make a folder in the name of video 14."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 82.68,
+            "end": 84.68,
+            "text": " It is very much fun in this course."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 84.92,
+            "end": 87.92,
+            "text": " Because honestly speaking, I have never made a course of this level."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 87.92,
+            "end": 91.44000000000001,
+            "text": " Now, here I will tell you about CSS first."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 91.44000000000001,
+            "end": 94.08000000000001,
+            "text": " Why will you use CSS?"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 94.08000000000001,
+            "end": 97.52000000000001,
+            "text": " HTML was never made to style web pages."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 97.52000000000001,
+            "end": 100.76,
+            "text": " HTML was always made to create a skeleton."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 100.76,
+            "end": 104.04,
+            "text": " There were many tags in HTML that were deprecated."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 104.04,
+            "end": 105.04,
+            "text": " Like font tag."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 105.04,
+            "end": 109.24000000000001,
+            "text": " Because HTML was responsible for creating a skeletal website."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 109.24000000000001,
+            "end": 110.24000000000001,
+            "text": " That's about it."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 110.24000000000001,
+            "end": 113.24000000000001,
+            "text": " After that, the work was to handle all CSS."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 113.28,
+            "end": 116.28,
+            "text": " Now, in this video, we will make real-world websites."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 116.28,
+            "end": 118.8,
+            "text": " And if you have not accessed the playlist, you can do that too."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 118.8,
+            "end": 120.8,
+            "text": " The source code is coming here."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 120.8,
+            "end": 123.47999999999999,
+            "text": " If you go to codewithhari.com."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 123.47999999999999,
+            "end": 126.24,
+            "text": " Then you can download HTML notes there."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 126.24,
+            "end": 128.24,
+            "text": " You will get to see additional things."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 128.24,
+            "end": 130.24,
+            "text": " So, as soon as you click on PDF notes,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 130.24,
+            "end": 132.64,
+            "text": " you will get HTML PDF notes."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 132.64,
+            "end": 136.64,
+            "text": " These are handwritten notes written by me."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 136.64,
+            "end": 138.04,
+            "text": " I have written with a lot of hard work."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 138.04,
+            "end": 140.04,
+            "text": " So, everyone must download it."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 140.04,
+            "end": 142.04,
+            "text": " And I will put its link in the description."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 142.04,
+            "end": 143.44,
+            "text": " I told you one thing here."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 143.44,
+            "end": 146.44,
+            "text": " If HTML is the body of a car,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 146.44,
+            "end": 148.44,
+            "text": " that is, the body of the car,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 148.44,
+            "end": 151.44,
+            "text": " then CSS is the car's paint, decoration, design,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 151.44,
+            "end": 154.23999999999998,
+            "text": " seats, interior, etc."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 154.23999999999998,
+            "end": 155.44,
+            "text": " And what is JavaScript?"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 155.44,
+            "end": 157.23999999999998,
+            "text": " Engine and internal logic."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 157.23999999999998,
+            "end": 160.23999999999998,
+            "text": " Anyway, we will talk about engine and internal logic later."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 160.23999999999998,
+            "end": 161.44,
+            "text": " We have completed HTML."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 161.44,
+            "end": 164.44,
+            "text": " Now we are talking about CSS."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 164.44,
+            "end": 167.04,
+            "text": " Now I will tell you some more examples."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 167.04,
+            "end": 168.64,
+            "text": " Like your human body."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 168.64,
+            "end": 170.04,
+            "text": " The human body has a skeleton."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 170.04,
+            "end": 172.04,
+            "text": " You can consider the skeleton as HTML."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 172.04,
+            "end": 174.04,
+            "text": " Skin, hair, etc."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 174.04,
+            "end": 176.04,
+            "text": " You can consider all this as CSS."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 176.04,
+            "end": 179.04,
+            "text": " And our brain, our nerves, our neurons,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 179.04,
+            "end": 182.04,
+            "text": " all of that constitutes our JavaScript."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 182.04,
+            "end": 185.04,
+            "text": " So, I hope this thing is clear to you."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 185.04,
+            "end": 188.04,
+            "text": " So, in total, HTML was never intended to style websites."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 188.04,
+            "end": 190.04,
+            "text": " CSS took this responsibility."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 190.04,
+            "end": 192.04,
+            "text": " CSS said, HTML, you are done."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 192.04,
+            "end": 193.04,
+            "text": " Now I have come."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 193.04,
+            "end": 196.04,
+            "text": " And now I will help you in styling."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 196.04,
+            "end": 199.04,
+            "text": " So, CSS took the responsibility of styling pages."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 199.04,
+            "end": 201.04,
+            "text": " So, you must download the HTML notes."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 201.04,
+            "end": 203.04,
+            "text": " Anyway, spoiler alert."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 203.04,
+            "end": 205.04,
+            "text": " CSS's notes are also very good."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 205.04,
+            "end": 206.04,
+            "text": " But listen to me first."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 206.04,
+            "end": 208.04,
+            "text": " Download it after that."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 208.04,
+            "end": 209.04,
+            "text": " I have given the spoiler."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 209.04,
+            "end": 210.04,
+            "text": " But don't download it now."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 210.04,
+            "end": 213.04,
+            "text": " I have taken a lot of time and effort to write this."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 213.04,
+            "end": 216.04,
+            "text": " So, you will get a lot of things."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 216.04,
+            "end": 217.04,
+            "text": " And it's fun."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 217.04,
+            "end": 219.04,
+            "text": " I have never made a course of this level."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 219.04,
+            "end": 220.04,
+            "text": " In total, this is the thing."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 220.04,
+            "end": 223.04,
+            "text": " So, if I click on the shift right and open with code,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 223.04,
+            "end": 227.04,
+            "text": " then this video14 folder will open in my VS code."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 227.04,
+            "end": 230.04,
+            "text": " Now, if I make a file index.html"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 230.04,
+            "end": 232.04,
+            "text": " and hit the exclamation mark"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 232.04,
+            "end": 234.04,
+            "text": " and put a boilerplate like this."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 234.04,
+            "end": 237.04,
+            "text": " Like we were doing in our HTML course."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 237.04,
+            "end": 240.04,
+            "text": " Similarly, if we do, just like HTML videos."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 240.04,
+            "end": 242.04,
+            "text": " And here I will write CSS in the title."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 242.04,
+            "end": 244.04,
+            "text": " And let's say I write a div in the body."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 244.04,
+            "end": 245.04,
+            "text": " And I write in it."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 245.04,
+            "end": 247.04,
+            "text": " Hey, I am Harry."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 247.04,
+            "end": 251.04,
+            "text": " And today I am in CSS mood."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 251.04,
+            "end": 252.04,
+            "text": " Okay, let's say I wrote this."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 252.04,
+            "end": 253.04,
+            "text": " And I will do a preview here."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 253.04,
+            "end": 254.04,
+            "text": " So, as soon as I click on the preview,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 254.04,
+            "end": 255.04,
+            "text": " you can see here."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 255.04,
+            "end": 256.03999999999996,
+            "text": " Hey, I am Harry."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 256.03999999999996,
+            "end": 257.03999999999996,
+            "text": " And today I am in CSS mood."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 257.03999999999996,
+            "end": 259.03999999999996,
+            "text": " So, what is CSS?"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 259.03999999999996,
+            "end": 261.03999999999996,
+            "text": " CSS, basically, you can add."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 261.03999999999996,
+            "end": 263.03999999999996,
+            "text": " By using style tag."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 263.03999999999996,
+            "end": 264.03999999999996,
+            "text": " There are two other ways."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 264.03999999999996,
+            "end": 266.03999999999996,
+            "text": " Which I will tell you in the coming videos."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 266.03999999999996,
+            "end": 268.03999999999996,
+            "text": " I will tell you a lot of things."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 268.03999999999996,
+            "end": 270.03999999999996,
+            "text": " Now, look here, if I say that,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 270.03999999999996,
+            "end": 272.03999999999996,
+            "text": " look, brother, the div is."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 272.03999999999996,
+            "end": 273.03999999999996,
+            "text": " The div is."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 273.03999999999996,
+            "end": 275.03999999999996,
+            "text": " Color it red."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 275.03999999999996,
+            "end": 276.03999999999996,
+            "text": " Suppose I say this."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 276.03999999999996,
+            "end": 277.03999999999996,
+            "text": " What did I say?"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 277.03999999999996,
+            "end": 279.03999999999996,
+            "text": " Color the div red."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 279.03999999999996,
+            "end": 281.03999999999996,
+            "text": " So, in this div,"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 281.03999999999996,
+            "end": 282.03999999999996,
+            "text": " what is this div?"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 282.03999999999996,
+            "end": 283.03999999999996,
+            "text": " This is a selector."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 283.04,
+            "end": 285.04,
+            "text": " And this is our declaration."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 285.04,
+            "end": 287.04,
+            "text": " So, selector and declaration."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 287.04,
+            "end": 288.04,
+            "text": " What is a selector?"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 288.04,
+            "end": 290.04,
+            "text": " Div, that is, all the divs of this page."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 290.04,
+            "end": 293.04,
+            "text": " The color of which is our key."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 293.04,
+            "end": 294.04,
+            "text": " This is our value."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 294.04,
+            "end": 295.04,
+            "text": " This is our property."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 295.04,
+            "end": 296.04,
+            "text": " This is the value of that property."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 296.04,
+            "end": 297.04,
+            "text": " Make the color red."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 297.04,
+            "end": 299.04,
+            "text": " Okay, so this is our declaration."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 299.04,
+            "end": 301.04,
+            "text": " And this is our selector."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 301.04,
+            "end": 303.04,
+            "text": " I hope you understand this."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 303.04,
+            "end": 305.04,
+            "text": " So, now I show you the page."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 305.04,
+            "end": 306.04,
+            "text": " So, look, its color has become."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 306.04,
+            "end": 307.04,
+            "text": " What? Red."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 307.04,
+            "end": 308.04,
+            "text": " Because I said that whatever is in this page."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 308.04,
+            "end": 310.04,
+            "text": " Div, make its color red."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 310.04,
+            "end": 312.04,
+            "text": " Okay, so if I make another div here."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 312.04,
+            "end": 314.04,
+            "text": " And if I write in it, I am good."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 314.04,
+            "end": 316.04,
+            "text": " So, the color of that I am good will also be red."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 316.04,
+            "end": 317.04,
+            "text": " As you can see."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 317.04,
+            "end": 320.04,
+            "text": " And if I put another declaration in it."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 320.04,
+            "end": 322.04,
+            "text": " And I write here, background yellow."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 322.04,
+            "end": 325.04,
+            "text": " So, here its background has also become yellow."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 325.04,
+            "end": 327.04,
+            "text": " Its background has also become yellow."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 327.04,
+            "end": 329.04,
+            "text": " Whoever matches this selector."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 329.04,
+            "end": 331.04,
+            "text": " The background of that element will become yellow."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 331.04,
+            "end": 333.04,
+            "text": " As you can see here."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 333.04,
+            "end": 334.04,
+            "text": " I said div."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 334.04,
+            "end": 335.04,
+            "text": " And here was this div."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 335.04,
+            "end": 336.04,
+            "text": " And this was a div."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 336.04,
+            "end": 338.04,
+            "text": " If I make a span here."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 338.04,
+            "end": 340.04,
+            "text": " And I write here, I am also good."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 340.04,
+            "end": 342.04,
+            "text": " Okay, so what will happen?"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 342.04,
+            "end": 344.04,
+            "text": " So, will this also be red?"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 344.04,
+            "end": 345.04,
+            "text": " No, its color will not be red."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 345.04,
+            "end": 350.04,
+            "text": " Because this selector and these declarations."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 350.04,
+            "end": 352.04,
+            "text": " Are not applicable on these elements."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 352.04,
+            "end": 354.04,
+            "text": " Okay, any element which is not div."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 354.04,
+            "end": 357.04,
+            "text": " Okay, if I put a paragraph here."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 357.04,
+            "end": 360.04,
+            "text": " And if I put here lorem 435."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 360.04,
+            "end": 362.04,
+            "text": " Oops, I think 435 is too much."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 362.04,
+            "end": 363.04,
+            "text": " 43 is enough."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 363.04,
+            "end": 365.04,
+            "text": " Okay, so here I have put a very big lorem."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 365.04,
+            "end": 367.04,
+            "text": " Which will make our page very big."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 367.04,
+            "end": 371.04,
+            "text": " In this, the declaration was not applied."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 371.04,
+            "end": 373.04,
+            "text": " It was not applied in this either."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 373.04,
+            "end": 374.04,
+            "text": " I just said div."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 374.04,
+            "end": 377.04,
+            "text": " That's why all these conditions in div."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 377.04,
+            "end": 378.04,
+            "text": " That has been applied."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 378.04,
+            "end": 380.04,
+            "text": " Now I can also put a comma here."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 380.04,
+            "end": 382.04,
+            "text": " And select multiple elements."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 382.04,
+            "end": 383.04,
+            "text": " I can say div and span."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 383.04,
+            "end": 384.04,
+            "text": " Do this in both."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 384.04,
+            "end": 385.04,
+            "text": " So, div and span."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 385.04,
+            "end": 386.04,
+            "text": " Both will be red."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 386.04,
+            "end": 388.04,
+            "text": " And here the background color will be yellow."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 388.04,
+            "end": 390.04,
+            "text": " What is div and span?"
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 390.04,
+            "end": 391.04,
+            "text": " These are my selectors."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 391.04,
+            "end": 393.04,
+            "text": " So, I have applied these declarations."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 393.04,
+            "end": 394.04,
+            "text": " In multiple selectors."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 394.04,
+            "end": 396.04,
+            "text": " This is property."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 396.04,
+            "end": 397.04,
+            "text": " Background color is a property."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 397.04,
+            "end": 398.04,
+            "text": " Whose value is yellow."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 398.04,
+            "end": 399.04,
+            "text": " Color is a property."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 399.04,
+            "end": 400.04,
+            "text": " Whose value is red."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 400.04,
+            "end": 402.04,
+            "text": " Okay, so here you can see."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 402.04,
+            "end": 404.04,
+            "text": " Wherever there will be div."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 404.04,
+            "end": 406.04,
+            "text": " Wherever there will be span."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 406.04,
+            "end": 408.04,
+            "text": " This thing will be applied there."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 408.04,
+            "end": 411.04,
+            "text": " And that's pretty much how CSS works."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 411.04,
+            "end": 412.04,
+            "text": " That's it."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 412.04,
+            "end": 414.04,
+            "text": " Now what we will be learning in the coming videos."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 414.04,
+            "end": 416.04,
+            "text": " That this happens with this property."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 416.04,
+            "end": 418.04,
+            "text": " And this happens with this selector."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 418.04,
+            "end": 421.04,
+            "text": " I will be telling you about different types of selectors."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 421.04,
+            "end": 422.04,
+            "text": " That's it."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 422.04,
+            "end": 423.04,
+            "text": " That's about it."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 423.04,
+            "end": 424.04,
+            "text": " It's as simple as that."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 424.04,
+            "end": 426.04,
+            "text": " And by using these selectors."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 426.04,
+            "end": 427.04,
+            "text": " We can make a website like Amazon."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 427.04,
+            "end": 429.04,
+            "text": " We can make a website like Flipkart."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 429.04,
+            "end": 431.04,
+            "text": " We can make a website like Facebook."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 431.04,
+            "end": 433.04,
+            "text": " And we can make a website like Instagram."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 433.04,
+            "end": 435.04,
+            "text": " We can make all of these."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 435.04,
+            "end": 438.04,
+            "text": " And nowadays there are such technologies in the market."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 438.04,
+            "end": 440.04,
+            "text": " With which you can do this type of coding."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 440.04,
+            "end": 442.04,
+            "text": " You can also make mobile apps."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 442.04,
+            "end": 444.04,
+            "text": " We will explore all those things."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 444.04,
+            "end": 447.04,
+            "text": " This course is going to be of a very extensive level."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 447.04,
+            "end": 448.04,
+            "text": " You will enjoy it too."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 448.04,
+            "end": 450.04,
+            "text": " We will be touching so many things."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 450.04,
+            "end": 454.04,
+            "text": " I gave you an exercise in video number 12."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 454.04,
+            "end": 456.04,
+            "text": " So if you have not posted your answer."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 456.04,
+            "end": 458.04,
+            "text": " Then do post your answer as soon as possible."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 458.04,
+            "end": 460.04,
+            "text": " Because I am going to give a shoutout."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 460.04,
+            "end": 462.04,
+            "text": " Whoever will post their answer in the comment section."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 462.04,
+            "end": 464.04,
+            "text": " So make sure that you go here in video 12."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 464.04,
+            "end": 467.04,
+            "text": " And solve the exercise of pure HTML player."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 467.04,
+            "end": 469.04,
+            "text": " Because it will be fun if there is two-way interaction."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 469.04,
+            "end": 471.04,
+            "text": " There will be talks from both sides."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 471.04,
+            "end": 473.04,
+            "text": " I will give you a shoutout from here."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 473.04,
+            "end": 475.04,
+            "text": " You will do the solution from there."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 475.04,
+            "end": 476.04,
+            "text": " Then it will be fun."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 476.04,
+            "end": 477.04,
+            "text": " So do solve this."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 477.04,
+            "end": 479.04,
+            "text": " Now I want to tell you about replit."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 479.04,
+            "end": 480.04,
+            "text": " Many people say that we have a phone."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 480.04,
+            "end": 481.04,
+            "text": " We don't have a laptop."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 481.04,
+            "end": 483.04,
+            "text": " Many people have a problem."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 483.04,
+            "end": 485.04,
+            "text": " Replit is an amazing platform."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 485.04,
+            "end": 486.04,
+            "text": " You can try it out."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 486.04,
+            "end": 489.04,
+            "text": " You just have to sign up here."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 489.04,
+            "end": 492.04,
+            "text": " And you will be able to write HTML, CSS and JavaScript."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 492.04,
+            "end": 494.04,
+            "text": " And it works very well."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 494.04,
+            "end": 497.04,
+            "text": " I have used it for my production rate projects."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 497.04,
+            "end": 500.04,
+            "text": " And I have also made many videos on this channel."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 500.04,
+            "end": 501.04,
+            "text": " On replit."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 501.04,
+            "end": 504.04,
+            "text": " So in fact we did 100 days of code on replit."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 504.04,
+            "end": 505.04,
+            "text": " So you can use this."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 505.04,
+            "end": 506.04,
+            "text": " If you don't have a laptop."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 506.04,
+            "end": 507.04,
+            "text": " You code on the phone."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 507.04,
+            "end": 509.04,
+            "text": " It will be a good experience for you."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 509.04,
+            "end": 511.04,
+            "text": " So write in the comment section."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 511.04,
+            "end": 513.04,
+            "text": " If you are enjoying this course or not."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 513.04,
+            "end": 515.04,
+            "text": " Because I want your comment."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 515.04,
+            "end": 516.04,
+            "text": " In the comment section."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 516.04,
+            "end": 518.04,
+            "text": " That is it fun."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 518.04,
+            "end": 520.04,
+            "text": " Do access this playlist."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 520.04,
+            "end": 521.04,
+            "text": " Access the source code."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 521.04,
+            "end": 523.04,
+            "text": " I have updated the source code of all the videos."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 523.04,
+            "end": 525.04,
+            "text": " And name your village and town."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 525.04,
+            "end": 527.04,
+            "text": " That's all for this video."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 527.04,
+            "end": 529.04,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 529.04,
+            "end": 532.04,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "14",
+            "title": "introduction-to-cssmtg6i5 (1)",
+            "start": 532.04,
+            "end": 554.04,
+            "text": " Outro Music."
+        }
+    ],
+    "text": " Guys, we are going to start CSS from today's video. We have progressed a lot in this course. We have finished the whole HTML. And many of you showed a lot of enthusiasm. Don't decline your interest in this video at all. Like this video and with high energy, write Sigma batch OP in the comment section below. We have to maintain such high energy throughout the course. CSS stands for Cascading Style Sheets. And with the help of Cascading Style Sheets, we supplement HTML with some styles. HTML was never intended to create styled pages. HTML's work was to create a basic website structure. And CSS takes the responsibility of styling the page. CSS has selectors that help in selecting any element. I will tell you in this video what a selector is, how CSS is written. And in the coming videos, we are going to raise the bar like anything. We will make real-world websites. And such websites like Amazon, Flipkart, Netflix, YouTube, you will be capable of making all these websites. So, I am very excited. Let's go to the computer screen. Let's roll the intro. So, I have come to my computer screen. As always, I will make a folder here too. And I will make a folder in the name of video 14. It is very much fun in this course. Because honestly speaking, I have never made a course of this level. Now, here I will tell you about CSS first. Why will you use CSS? HTML was never made to style web pages. HTML was always made to create a skeleton. There were many tags in HTML that were deprecated. Like font tag. Because HTML was responsible for creating a skeletal website. That's about it. After that, the work was to handle all CSS. Now, in this video, we will make real-world websites. And if you have not accessed the playlist, you can do that too. The source code is coming here. If you go to codewithhari.com. Then you can download HTML notes there. You will get to see additional things. So, as soon as you click on PDF notes, you will get HTML PDF notes. These are handwritten notes written by me. I have written with a lot of hard work. So, everyone must download it. And I will put its link in the description. I told you one thing here. If HTML is the body of a car, that is, the body of the car, then CSS is the car's paint, decoration, design, seats, interior, etc. And what is JavaScript? Engine and internal logic. Anyway, we will talk about engine and internal logic later. We have completed HTML. Now we are talking about CSS. Now I will tell you some more examples. Like your human body. The human body has a skeleton. You can consider the skeleton as HTML. Skin, hair, etc. You can consider all this as CSS. And our brain, our nerves, our neurons, all of that constitutes our JavaScript. So, I hope this thing is clear to you. So, in total, HTML was never intended to style websites. CSS took this responsibility. CSS said, HTML, you are done. Now I have come. And now I will help you in styling. So, CSS took the responsibility of styling pages. So, you must download the HTML notes. Anyway, spoiler alert. CSS's notes are also very good. But listen to me first. Download it after that. I have given the spoiler. But don't download it now. I have taken a lot of time and effort to write this. So, you will get a lot of things. And it's fun. I have never made a course of this level. In total, this is the thing. So, if I click on the shift right and open with code, then this video14 folder will open in my VS code. Now, if I make a file index.html and hit the exclamation mark and put a boilerplate like this. Like we were doing in our HTML course. Similarly, if we do, just like HTML videos. And here I will write CSS in the title. And let's say I write a div in the body. And I write in it. Hey, I am Harry. And today I am in CSS mood. Okay, let's say I wrote this. And I will do a preview here. So, as soon as I click on the preview, you can see here. Hey, I am Harry. And today I am in CSS mood. So, what is CSS? CSS, basically, you can add. By using style tag. There are two other ways. Which I will tell you in the coming videos. I will tell you a lot of things. Now, look here, if I say that, look, brother, the div is. The div is. Color it red. Suppose I say this. What did I say? Color the div red. So, in this div, what is this div? This is a selector. And this is our declaration. So, selector and declaration. What is a selector? Div, that is, all the divs of this page. The color of which is our key. This is our value. This is our property. This is the value of that property. Make the color red. Okay, so this is our declaration. And this is our selector. I hope you understand this. So, now I show you the page. So, look, its color has become. What? Red. Because I said that whatever is in this page. Div, make its color red. Okay, so if I make another div here. And if I write in it, I am good. So, the color of that I am good will also be red. As you can see. And if I put another declaration in it. And I write here, background yellow. So, here its background has also become yellow. Its background has also become yellow. Whoever matches this selector. The background of that element will become yellow. As you can see here. I said div. And here was this div. And this was a div. If I make a span here. And I write here, I am also good. Okay, so what will happen? So, will this also be red? No, its color will not be red. Because this selector and these declarations. Are not applicable on these elements. Okay, any element which is not div. Okay, if I put a paragraph here. And if I put here lorem 435. Oops, I think 435 is too much. 43 is enough. Okay, so here I have put a very big lorem. Which will make our page very big. In this, the declaration was not applied. It was not applied in this either. I just said div. That's why all these conditions in div. That has been applied. Now I can also put a comma here. And select multiple elements. I can say div and span. Do this in both. So, div and span. Both will be red. And here the background color will be yellow. What is div and span? These are my selectors. So, I have applied these declarations. In multiple selectors. This is property. Background color is a property. Whose value is yellow. Color is a property. Whose value is red. Okay, so here you can see. Wherever there will be div. Wherever there will be span. This thing will be applied there. And that's pretty much how CSS works. That's it. Now what we will be learning in the coming videos. That this happens with this property. And this happens with this selector. I will be telling you about different types of selectors. That's it. That's about it. It's as simple as that. And by using these selectors. We can make a website like Amazon. We can make a website like Flipkart. We can make a website like Facebook. And we can make a website like Instagram. We can make all of these. And nowadays there are such technologies in the market. With which you can do this type of coding. You can also make mobile apps. We will explore all those things. This course is going to be of a very extensive level. You will enjoy it too. We will be touching so many things. I gave you an exercise in video number 12. So if you have not posted your answer. Then do post your answer as soon as possible. Because I am going to give a shoutout. Whoever will post their answer in the comment section. So make sure that you go here in video 12. And solve the exercise of pure HTML player. Because it will be fun if there is two-way interaction. There will be talks from both sides. I will give you a shoutout from here. You will do the solution from there. Then it will be fun. So do solve this. Now I want to tell you about replit. Many people say that we have a phone. We don't have a laptop. Many people have a problem. Replit is an amazing platform. You can try it out. You just have to sign up here. And you will be able to write HTML, CSS and JavaScript. And it works very well. I have used it for my production rate projects. And I have also made many videos on this channel. On replit. So in fact we did 100 days of code on replit. So you can use this. If you don't have a laptop. You code on the phone. It will be a good experience for you. So write in the comment section. If you are enjoying this course or not. Because I want your comment. In the comment section. That is it fun. Do access this playlist. Access the source code. I have updated the source code of all the videos. And name your village and town. That's all for this video. Thank you so much for watching this video. And I will see you next time. Outro Music."
+}

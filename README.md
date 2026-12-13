@@ -18,6 +18,10 @@ The output is limited to:
 - Relevant video number
 - Starting timestamp of the requested topic
 
+# Demo images and videos
+GitHub - https://github.com/chetankumarsingh1004-cyber/rag-based-ai-course-assistant/tree/main/images%20and%20videos
+
+
 # Key Features
 
 - **Topic-Based Search:** Search for any topic covered in the course.
@@ -76,5 +80,6 @@ B.Tech – Artificial Intelligence and Data Science
 GitHub: https://github.com/chetankumarsingh-cyber
 
 ---
+
 
 ⭐ If you find this project useful, consider giving the repository a star!
